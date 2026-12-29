@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Pennsylvania by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=PA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Pennsylvania by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=PA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Johnstown](../cities/johnstown-pa.md) (17), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (14), [Philadelphia](../cities/philadelphia-pa.md) (10), [Danville](../cities/danville-pa.md) (8), [Scranton](../cities/scranton-pa.md) (8), [Roaring Spring](../cities/roaring-spring-pa.md) (5)
 

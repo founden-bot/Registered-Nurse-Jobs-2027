@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "772 open registered nurse jobs in South Dakota, at Avera Health, Sanford Health, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "772 open registered nurse jobs in South Dakota, at Avera Health, Sanford Health, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in South Dakota by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Rapid City](../cities/rapid-city-sd.md) (14), [Chamberlain](../cities/chamberlain-sd.md) (6), [Mitchell](../cities/mitchell-sd.md) (6), [Aberdeen](../cities/aberdeen-sd.md) (5)
 

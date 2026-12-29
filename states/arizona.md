@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Arizona by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AZ&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AZ&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (13), [Phoenix](../cities/phoenix-az.md) (8), [Prescott](../cities/prescott-az.md) (7), [Sierra Vista](../cities/sierra-vista-az.md) (7), [Gilbert](../cities/gilbert-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Flagstaff](../cities/flagstaff-az.md) (5), [Mesa](../cities/mesa-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5), [Tucson](../cities/tucson-az.md) (5)
 

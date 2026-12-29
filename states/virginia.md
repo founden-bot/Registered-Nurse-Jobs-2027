@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Virginia (2027)"
-description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Virginia (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Virginia by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Richmond](../cities/richmond-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (7), [Norfolk](../cities/norfolk-va.md) (6), [Roanoke](../cities/roanoke-va.md) (5), [Salem](../cities/salem-va.md) (5), [South Hill](../cities/south-hill-va.md) (5)
 

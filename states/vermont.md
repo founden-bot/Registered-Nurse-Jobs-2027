@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Vermont (2027)"
-description: "529 open registered nurse jobs in Vermont, at UVM Health, Central Vermont Medical Center, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "529 open registered nurse jobs in Vermont, at UVM Health, Central Vermont Medical Center, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Vermont (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Vermont by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Burlington](../cities/burlington-vt.md) (25), [Berlin](../cities/berlin-vt.md) (13), [Springfield](../cities/springfield-vt.md) (8), [Newport](../cities/newport-vt.md) (6), [Morrisville](../cities/morrisville-vt.md) (5), [Rutland](../cities/rutland-vt.md) (5)
 

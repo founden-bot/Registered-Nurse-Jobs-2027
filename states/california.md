@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in California (2027)"
-description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in California (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in California by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in California by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Los Angeles](../cities/los-angeles-ca.md) (8), [Apple Valley](../cities/apple-valley-ca.md) (7), [Eureka](../cities/eureka-ca.md) (6), [Tracy](../cities/tracy-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (5), [Mission Viejo](../cities/mission-viejo-ca.md) (5), [Santa Monica](../cities/santa-monica-ca.md) (5), [Santa Rosa](../cities/santa-rosa-ca.md) (5)
 

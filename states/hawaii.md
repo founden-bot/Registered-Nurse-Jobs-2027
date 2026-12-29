@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Hawaii (2027)"
-description: "401 open registered nurse jobs in Hawaii, at Pulse Healthcare Services, Coast Medical Service, American Traveler and others, with the pay each posting states. Updated every day."
+description: "401 open registered nurse jobs in Hawaii, at Advantis Medical, American Traveler, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Hawaii (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Hawaii by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=HI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=HI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hilo](../cities/hilo-hi.md) (18), [Honolulu](../cities/honolulu-hi.md) (7), [Wailuku](../cities/wailuku-hi.md) (7), [Kealakekua](../cities/kealakekua-hi.md) (5)
 

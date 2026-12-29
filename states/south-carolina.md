@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Carolina (2027)"
-description: "2,216 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "2,216 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Carolina (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in South Carolina by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SC&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SC&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Columbia](../cities/columbia-sc.md) (13), [Florence](../cities/florence-sc.md) (11), [Charleston](../cities/charleston-sc.md) (9), [Beaufort](../cities/beaufort-sc.md) (6), [Mullins](../cities/mullins-sc.md) (6)
 

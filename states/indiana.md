@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Indiana by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=IN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Indiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=IN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Indianapolis](../cities/indianapolis-in.md) (21), [Fort Wayne](../cities/fort-wayne-in.md) (12), [Lafayette](../cities/lafayette-in.md) (11), [Bloomington](../cities/bloomington-in.md) (8), [Evansville](../cities/evansville-in.md) (5), [Fishers](../cities/fishers-in.md) (5), [Muncie](../cities/muncie-in.md) (5), [Newburgh](../cities/newburgh-in.md) (5)
 

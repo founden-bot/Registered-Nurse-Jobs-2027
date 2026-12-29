@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,205 open registered nurse jobs in Colorado, at Pulse Healthcare Services, UnitedHealth Group, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "2,205 open registered nurse jobs in Colorado, at Advantis Medical, Lucid Staffing Solutions, Nursa and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Colorado by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Colorado by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Aurora](../cities/aurora-co.md) (9), [Denver](../cities/denver-co.md) (9), [Lakewood](../cities/lakewood-co.md) (9), [Pueblo](../cities/pueblo-co.md) (7)
 

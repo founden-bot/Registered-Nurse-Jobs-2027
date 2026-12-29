@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Missouri by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Kansas City](../cities/kansas-city-mo.md) (29), [St. Louis](../cities/st-louis-mo.md) (28), [Lee's Summit](../cities/lee-s-summit-mo.md) (13), [Springfield](../cities/springfield-mo.md) (12)
 

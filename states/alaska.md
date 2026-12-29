@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "590 open registered nurse jobs in Alaska, at Providence, Pulse Healthcare Services, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "590 open registered nurse jobs in Alaska, at Providence, Advantis Medical, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Alaska by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (20), [Kodiak](../cities/kodiak-ak.md) (8), [Soldotna](../cities/soldotna-ak.md) (8), [Juneau](../cities/juneau-ak.md) (7), [Sitka](../cities/sitka-ak.md) (5)
 

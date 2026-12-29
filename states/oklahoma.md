@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oklahoma (2027)"
-description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Oklahoma by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/tulsa-ok.md) (13), [Kingfisher](../cities/kingfisher-ok.md) (5)
 

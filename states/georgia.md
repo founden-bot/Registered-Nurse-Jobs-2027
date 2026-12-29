@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Georgia (2027)"
-description: "3,941 open registered nurse jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, Wellstar Health System and others, with the pay each posting states. Updated every day."
+description: "3,941 open registered nurse jobs in Georgia, at UnitedHealth Group, Wellstar Health System, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Georgia (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Georgia by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=GA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Georgia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=GA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Statesboro](../cities/statesboro-ga.md) (10), [Atlanta](../cities/atlanta-ga.md) (8), [Augusta](../cities/augusta-ga.md) (8), [Lawrenceville](../cities/lawrenceville-ga.md) (5)
 

@@ -95,7 +95,7 @@ The counts are of the jobs on this list whose title names the work.
 - [Nurse interview questions, with answers](https://nursingjobs.now/nurse-interview-questions?utm_source=github&utm_medium=rn-jobs-list)
 - [Travel contract or staff job: what each pays](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=rn-jobs-list)
 - [Free practice tests: ACLS, telemetry, stroke scale and more](https://nursingjobs.now/nursing-exam-prep?utm_source=github&utm_medium=rn-jobs-list)
-- [New jobs by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&utm_source=github&utm_medium=rn-jobs-list)
+- [New jobs by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&utm_source=github&utm_medium=rn-jobs-list)
 - No real employer asks you to pay for a job, or to buy equipment with a check it sends you.
 
 ## Other lists

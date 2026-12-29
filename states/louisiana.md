@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Louisiana (2027)"
-description: "1,630 open registered nurse jobs in Louisiana, at Ochsner Health, CHRISTUS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "1,630 open registered nurse jobs in Louisiana, at CHRISTUS Health, Ochsner Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Louisiana (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Louisiana by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=LA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=LA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Shreveport](../cities/shreveport-la.md) (27), [New Orleans](../cities/new-orleans-la.md) (14), [Alexandria](../cities/alexandria-la.md) (12), [Lake Charles](../cities/lake-charles-la.md) (12), [DeRidder](../cities/deridder-la.md) (7), [Marrero](../cities/marrero-la.md) (7), [Baton Rouge](../cities/baton-rouge-la.md) (6), [Lafayette](../cities/lafayette-la.md) (6), [Slidell](../cities/slidell-la.md) (5)
 

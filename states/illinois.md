@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Illinois by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=IL&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=IL&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Springfield](../cities/springfield-il.md) (22), [Chicago](../cities/chicago-il.md) (18), [Naperville](../cities/naperville-il.md) (12), [Evanston](../cities/evanston-il.md) (11), [Rockford](../cities/rockford-il.md) (10), [Elmhurst](../cities/elmhurst-il.md) (7), [Arlington Heights](../cities/arlington-heights-il.md) (6), [Urbana](../cities/urbana-il.md) (6)
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, Compassus, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, Advantis Medical, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Alabama by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AL&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Alabama by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AL&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Birmingham](../cities/birmingham-al.md) (10), [Montgomery](../cities/montgomery-al.md) (8), [Florence](../cities/florence-al.md) (7), [Gadsden](../cities/gadsden-al.md) (6)
 

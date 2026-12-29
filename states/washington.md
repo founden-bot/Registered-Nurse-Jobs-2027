@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Washington by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Seattle](../cities/seattle-wa.md) (15), [Spokane](../cities/spokane-wa.md) (14), [Tacoma](../cities/tacoma-wa.md) (9), [Yakima](../cities/yakima-wa.md) (7), [Richland](../cities/richland-wa.md) (6), [Everett](../cities/everett-wa.md) (5), [Kennewick](../cities/kennewick-wa.md) (5), [Wenatchee](../cities/wenatchee-wa.md) (5)
 

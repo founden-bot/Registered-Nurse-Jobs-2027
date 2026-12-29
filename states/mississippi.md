@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Mississippi by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Natchez](../cities/natchez-ms.md) (15), [Jackson](../cities/jackson-ms.md) (14), [Southaven](../cities/southaven-ms.md) (10), [Flowood](../cities/flowood-ms.md) (7), [Starkville](../cities/starkville-ms.md) (7), [Meridian](../cities/meridian-ms.md) (6)
 

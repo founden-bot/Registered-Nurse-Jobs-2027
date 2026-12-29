@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Maryland by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Baltimore](../cities/baltimore-md.md) (21), [Elkton](../cities/elkton-md.md) (8), [Randallstown](../cities/randallstown-md.md) (5)
 

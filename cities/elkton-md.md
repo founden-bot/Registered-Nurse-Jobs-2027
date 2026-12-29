@@ -9,7 +9,7 @@ description: "8 open registered nurse jobs in Elkton, Maryland, with the pay eac
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[This list in Maryland](../states/maryland.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
+[This list in Maryland](../states/maryland.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|

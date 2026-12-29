@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arkansas (2027)"
-description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arkansas (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Arkansas by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Fort Smith](../cities/fort-smith-ar.md) (23), [Little Rock](../cities/little-rock-ar.md) (15), [Rogers](../cities/rogers-ar.md) (10), [Hot Springs](../cities/hot-springs-ar.md) (7)
 

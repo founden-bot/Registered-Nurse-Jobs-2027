@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Wisconsin by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Wisconsin by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Appleton](../cities/appleton-wi.md) (18), [Milwaukee](../cities/milwaukee-wi.md) (16), [Neenah](../cities/neenah-wi.md) (11), [Waupaca](../cities/waupaca-wi.md) (6), [Madison](../cities/madison-wi.md) (5)
 

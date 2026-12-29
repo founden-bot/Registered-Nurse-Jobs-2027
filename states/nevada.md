@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, Advantis Medical, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, Advantis Medical, Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Nevada by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NV&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NV&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Reno](../cities/reno-nv.md) (20), [Elko](../cities/elko-nv.md) (17), [Las Vegas](../cities/las-vegas-nv.md) (7)
 

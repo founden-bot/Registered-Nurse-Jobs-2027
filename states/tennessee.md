@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Tennessee (2027)"
-description: "2,764 open registered nurse jobs in Tennessee, at UnitedHealth Group, Maxim Healthcare Services, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
+description: "2,764 open registered nurse jobs in Tennessee, at UnitedHealth Group, Baptist Memorial Health Care, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Tennessee (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Tennessee by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=TN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=TN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Memphis](../cities/memphis-tn.md) (27), [Nashville](../cities/nashville-tn.md) (14), [Columbia](../cities/columbia-tn.md) (8), [Athens](../cities/athens-tn.md) (7), [Clarksville](../cities/clarksville-tn.md) (6), [Knoxville](../cities/knoxville-tn.md) (5)
 

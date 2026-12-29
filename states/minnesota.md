@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, Moments Hospice, HealthPartners and others, with the pay each posting states. Updated every day."
+description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)
@@ -9,7 +9,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New registered nurse jobs in Minnesota by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New registered nurse jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Minneapolis](../cities/minneapolis-mn.md) (10), [Brainerd](../cities/brainerd-mn.md) (8), [Maple Grove](../cities/maple-grove-mn.md) (5), [Robbinsdale](../cities/robbinsdale-mn.md) (5), [Shakopee](../cities/shakopee-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
 
