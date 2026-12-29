@@ -1,11 +1,11 @@
 ---
 title: "OR Nurse Jobs (2027)"
-description: "108 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "109 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # OR Nurse Jobs (2027)
 
-**108 open jobs whose title names this work, in 45 states. Updated Dec 29, 2026.**
+**109 open jobs whose title names this work, in 45 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -35,6 +35,7 @@ description: "108 open jobs whose title says OR nurse, with the place and the pa
 | Mercy | [RN FA - Registered Nurse First Assistant - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-fa-registered-nurse-first-assistant-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | LifePoint Health | [Registered Nurse (RN) - Surgery (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-or?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 3 |
 | Cone Health | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Greensboro and Burlington, NC |  | Dec 2 |
+| Mercy | [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
 | ThedaCare | [Registered Nurse (RN) - Trauma/Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-trauma-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Dec 1 |
 | ThedaCare | [Registered Nurse (RN) - Trauma/Surgical Services (Every Weekend Program)](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-trauma-surgical-services-every-weekend-program?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Dec 1 |
 | LifePoint Health | [Registered Nurse (RN) Operating Room (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-or?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |

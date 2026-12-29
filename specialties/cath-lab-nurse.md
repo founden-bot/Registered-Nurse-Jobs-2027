@@ -1,11 +1,11 @@
 ---
 title: "Cath Lab Nurse Jobs (2027)"
-description: "44 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "45 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Cath Lab Nurse Jobs (2027)
 
-**44 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 29, 2026.**
+**45 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -29,6 +29,7 @@ description: "44 open jobs whose title says Cath lab nurse, with the place and t
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
 | Saint Luke's Health System | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 1 |
 | Mercy | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
+| Saint Luke's Health System | [Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Lee's Summit and Kansas City, MO |  | Nov 16 |
 | CHRISTUS Health | [Registered Nurse - Radiology Interventional - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-radiology-interventional-alexandria-la?utm_source=github&utm_medium=rn-jobs-list) | Alexandria, LA |  | Nov 6 |
 | CHRISTUS Health | [RN, Registered Nurse - Cath Lab - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/rn-registered-nurse-cath-lab-alamogordo-nm?utm_source=github&utm_medium=rn-jobs-list) | Alamogordo, NM |  | Oct 6 |
 | Supplemental Health Care | [Travel Interventional Radiology Registered Nurse - Philadelphia, PA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-interventional-radiology-registered-nurse-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | Philadelphia, PA | $2115-$2344/wk | Dec 29 |

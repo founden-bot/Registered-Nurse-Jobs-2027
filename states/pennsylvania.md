@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Pennsylvania (2027)"
-description: "4,008 open registered nurse jobs in Pennsylvania, at Geisinger, Maxim Healthcare Services, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "4,008 open registered nurse jobs in Pennsylvania, at Geisinger, LifePoint Health, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Pennsylvania (2027)
@@ -11,15 +11,18 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Pennsylvania by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=PA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Johnstown](../cities/johnstown-pa.md) (17), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (14), [Philadelphia](../cities/philadelphia-pa.md) (10), [Danville](../cities/danville-pa.md) (8), [Scranton](../cities/scranton-pa.md) (8), [Roaring Spring](../cities/roaring-spring-pa.md) (5)
+By city: [Johnstown](../cities/johnstown-pa.md) (19), [Wilkes-Barre](../cities/wilkes-barre-pa.md) (14), [Philadelphia](../cities/philadelphia-pa.md) (10), [Danville](../cities/danville-pa.md) (8), [Scranton](../cities/scranton-pa.md) (8), [Roaring Spring](../cities/roaring-spring-pa.md) (7)
 
-**4,008 open in Pennsylvania. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.95 and $49.17, with $45.71 in the middle. The 110 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
+**4,008 open in Pennsylvania. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.95 and $49.17, with $45.71 in the middle. The 112 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Herndon and Norristown, PA |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) | Johnstown and Lancaster, PA |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Johnstown and Roaring Spring, PA |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Johnstown and Roaring Spring, PA |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Johnstown and Roaring Spring, PA |  | Dec 28 |
 | Geisinger | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | York, PA |  | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Butler, Uniontown and 1 more, PA |  | Dec 28 |
@@ -121,7 +124,6 @@ By city: [Johnstown](../cities/johnstown-pa.md) (17), [Wilkes-Barre](../cities/w
 | Trinity Health | [RN - CCU - Nights](https://nursingjobs.now/jobs/trinity-health/rn-ccu-nights?utm_source=github&utm_medium=rn-jobs-list) | Langhorne, PA |  | Dec 29 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Roaring Spring, PA | $1,365-$4,126/wk | Dec 28 |
 | AMN Healthcare | [Registered Nurse – Psychiatric](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-psychiatric?utm_source=github&utm_medium=rn-jobs-list) | Danville and Indiana, PA | $1,407-$2,888/wk | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Johnstown and Roaring Spring, PA |  | Dec 28 |
 | Supplemental Health Care | [Travel Emergency Room Registered Nurse (ER RN) - Roaring Spring, PA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-emergency-room-registered-nurse-er-rn-roaring-spring-pa?utm_source=github&utm_medium=rn-jobs-list) | Roaring Spring, PA | $1766-$1938/wk | Dec 28 |
 | AMN Healthcare | [Registered Nurse – Assisted Living Nurse - Long-Term Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-assisted-living-nurse-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Natrona Heights, Johnstown and 1 more, PA | $1,708-$2,937/wk | Dec 28 |
 | OneStaff Medical | [Travel Registered Nurse RN OR Scrub & Circulate - Philadelphia, PA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-or-scrub-circulate-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | Philadelphia, PA | $2,144-$2,489/wk | Dec 28 |

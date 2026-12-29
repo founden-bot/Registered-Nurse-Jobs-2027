@@ -1,11 +1,11 @@
 ---
 title: "Oncology Nurse Jobs (2027)"
-description: "23 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+description: "24 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Oncology Nurse Jobs (2027)
 
-**23 open jobs whose title names this work, in 37 states. Updated Dec 29, 2026.**
+**24 open jobs whose title names this work, in 37 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -22,6 +22,7 @@ description: "23 open jobs whose title says Oncology nurse, with the place and t
 | Dana-Farber Cancer Institute | [Registered Nurse (RN) Inpatient Oncology Float Pool](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Boston and Cambridge, MA | $44.14 - $109.51/hour | Dec 16 |
 | Rochester Regional Health | [Registered Nurse - Inpatient Oncology/Hematology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-oncology-hematology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.82 - $53.47/hour | Dec 7 |
 | Dana-Farber Cancer Institute | [Registered Nurse Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Boston, MA | $44.14 - $109.51/hour | Nov 20 |
+| Saint Luke's Health System | [Oncology Clinic RN](https://nursingjobs.now/jobs/saint-lukes-health-system/oncology-clinic-rn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Nov 20 |
 | Hospital Sisters Health System | [Neurology, Oncology, & Surgical Registered Nurse RN](https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-oncology-surgical-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Endeavor Health | [Clinical Nurse Coordinator-Oncology-Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $45.21 - $70.08/hour | Nov 9 |
 | RWJBarnabas Health | [Registered Nurse (RN) Cancer Ctr - Office Practice](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-cancer-ctr-office-practice?utm_source=github&utm_medium=rn-jobs-list) | Livingston Township, NJ | $47.85-$76.27/hr | Oct 30 |

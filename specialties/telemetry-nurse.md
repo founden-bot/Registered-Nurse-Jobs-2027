@@ -1,11 +1,11 @@
 ---
 title: "Tele Nurse Jobs (2027)"
-description: "147 open jobs whose title says Tele nurse, with the place and the pay each posting states. Updated every day."
+description: "150 open jobs whose title says Tele nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Tele Nurse Jobs (2027)
 
-**147 open jobs whose title names this work, in 48 states and Washington, DC. Updated Dec 29, 2026.**
+**150 open jobs whose title names this work, in 48 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -20,6 +20,7 @@ description: "147 open jobs whose title says Tele nurse, with the place and the 
 | CHRISTUS Health | [Registered Nurse - IMC Cardiac - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-imc-cardiac-lake-charles-la?utm_source=github&utm_medium=rn-jobs-list) | Lake Charles, LA |  | Dec 22 |
 | Geisinger | [RN- Registered Nurse- Advanced Acute Care Teaching Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-teaching-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | Geisinger | [RN- Registered Nurse- Progressive Care Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
+| Mercy | [RN - Cardiac Telemetry - Full Time - Nights](https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | ChristianaCare | [Registered Nurse (RN) - Full Time - 36 hours per week - Night shift - $20,000 Sign on Bonus - 3D Transitional Medical (Stepdown) Unit](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-full-time-36-hours-per-week-night-shift-20-000-sign-on-bonus-3d?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 21 |
 | LifePoint Health | [Registered Nurse (RN) New Grad Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-new-grad-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 21 |
 | Mercy | [Registered Nurse - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 21 |
@@ -59,6 +60,7 @@ description: "147 open jobs whose title says Tele nurse, with the place and the 
 | Saint Luke's Health System | [Registered Nurse - Medical Intermediate](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-medical-intermediate?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 1 |
 | Methodist Health System (Dallas) | [RN - Surgery Telemetry - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-surgery-telemetry-days-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 25 |
 | Providence | [RN - Telemetry 5 South - FT Night](https://nursingjobs.now/jobs/providence/rn-telemetry-5-south-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Burbank, CA | $57.8-$87.29/hr | Nov 25 |
+| Saint Luke's Health System | [Registered Nurse- Medical Telemetry](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-medical-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Nov 25 |
 | CHRISTUS Health | [Registered Nurse - IMC Telemetry - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-imc-telemetry-shreveport-la?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA |  | Nov 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - FT - Medical Intermediate Care (IMC)](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-medical-intermediate-care-imc?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Nov 24 |
 | LifePoint Health | [Registered Nurse - RN - Intermediate Medical Care - IMC](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-intermediate-medical-care-imc?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 23 |
@@ -66,6 +68,7 @@ description: "147 open jobs whose title says Tele nurse, with the place and the 
 | Hospital Sisters Health System | [Intermediate Care Unit Registered Nurse (RN)](https://nursingjobs.now/jobs/hospital-sisters-health-system/intermediate-care-unit-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Stepdown - Adults / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-stepdown-adults-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Stepdown - Pediatrics / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-stepdown-pediatrics-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
+| Saint Luke's Health System | [RN, Medical Telemetry - FT, Nights](https://nursingjobs.now/jobs/saint-lukes-health-system/rn-medical-telemetry-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Lee's Summit, MO |  | Nov 10 |
 | ChristianaCare | [Registered Nurse (RN) - Surgical Step-Down - Day/Midnight Rotation](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-day-midnight-rotation?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 23 |
 | Methodist Health System (Dallas) | [Registered Nurse - Intermediate Care Unit - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-intermediate-care-unit-prn?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Oct 16 |
 | Ochsner Health | [Registered Nurse (RN)-ICU Stepdown - Nights Sign on Avail](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-rn-icu-stepdown-nights-sign-on-avail?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Oct 13 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arkansas (2027)"
-description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arkansas (2027)
@@ -11,13 +11,12 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Fort Smith](../cities/fort-smith-ar.md) (22), [Little Rock](../cities/little-rock-ar.md) (15), [Rogers](../cities/rogers-ar.md) (11), [Hot Springs](../cities/hot-springs-ar.md) (7)
+By city: [Fort Smith](../cities/fort-smith-ar.md) (22), [Little Rock](../cities/little-rock-ar.md) (15), [Rogers](../cities/rogers-ar.md) (10), [Hot Springs](../cities/hot-springs-ar.md) (7)
 
 **936 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.00 and $43.46, with $39.07 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Mercy | [Co-worker Health RN (Part-time - NW ARKANSAS)](https://nursingjobs.now/jobs/mercy/co-worker-health-rn-part-time-nw-arkansas?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 28 |
 | Mercy | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Mercy | [Registered Nurse - PACU](https://nursingjobs.now/jobs/mercy/registered-nurse-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Cabot and Mena, AR | $30.83-$62.57/hr | Dec 28 |
@@ -26,7 +25,6 @@ By city: [Fort Smith](../cities/fort-smith-ar.md) (22), [Little Rock](../cities/
 | Mercy | [Registered Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | Mercy | [Registered Nurse - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | UnitedHealth Group | [Weekend RN - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-full-time?utm_source=github&utm_medium=rn-jobs-list) | Calico Rock, Mountain Home and 1 more, AR | $63,376-$100,656/yr | Dec 21 |
-| Mercy | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 18 |
 | Mercy | [Registered Nurse - Medical 4 (4200/4300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 18 |
 | Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | Mercy | [Registered Nurse - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
@@ -52,6 +50,8 @@ By city: [Fort Smith](../cities/fort-smith-ar.md) (22), [Little Rock](../cities/
 | Mercy | [Registered Nurse - Ortho](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 9 |
 | Mercy | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Paris and Fort Smith, AR |  | Dec 4 |
 | Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
+| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 4 |
+| Mercy | [Registered Nurse (Non-Exempt) (10013N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list) | Ozark, AR |  | Dec 3 |
 | Baptist Memorial Health Care | [RN-PRN II - Med/Surg - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-crittenden?utm_source=github&utm_medium=rn-jobs-list) | West Memphis, AR |  | Sep 17 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Bentonville and Russellville, AR | $2,418-$3,788/wk | Dec 29 |
 | TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | Forrest City, AR | $2,401-$5,132/wk | Dec 29 |

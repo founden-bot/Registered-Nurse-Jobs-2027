@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,205 open registered nurse jobs in Colorado, at Nursa, Gifted Healthcare, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "2,205 open registered nurse jobs in Colorado, at Nursa, Gifted Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)

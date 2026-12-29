@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in St. Louis, MO (2027)"
-description: "29 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "30 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in St. Louis, MO (2027)
 
-**29 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**30 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -26,6 +26,7 @@ description: "29 open registered nurse jobs in St. Louis, Missouri, with the pay
 | Mercy | [Interventional Care RN](https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [Nurse Educator / Clinician - Diabetes - RN](https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [RN - Registered Nurse - St Louis Float Pool - Full-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-full-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
+| Mercy | [RN - Registered Nurse - St Louis Float Pool - Part-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-part-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [RN Clayton Clarkson Surgery Center](https://nursingjobs.now/jobs/mercy/rn-clayton-clarkson-surgery-center?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 29 |
 | Advantis Medical | [Telemetry Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/telemetry-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,469-$3,259/wk | Dec 29 |

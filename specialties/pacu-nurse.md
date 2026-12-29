@@ -1,11 +1,11 @@
 ---
 title: "PACU Nurse Jobs (2027)"
-description: "33 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
+description: "32 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # PACU Nurse Jobs (2027)
 
-**33 open jobs whose title names this work, in 21 states and Washington, DC. Updated Dec 29, 2026.**
+**32 open jobs whose title names this work, in 21 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,7 +14,6 @@ description: "33 open jobs whose title says PACU nurse, with the place and the p
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | IU Health | [Registered Nurse - Pre Op PACU](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 28 |
-| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 28 |
 | Mercy | [Registered Nurse - PACU](https://nursingjobs.now/jobs/mercy/registered-nurse-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | CHRISTUS Health | [RN, Registered Nurse - Post Surgical PACU - Mount Pleasant, TX](https://nursingjobs.now/jobs/christus-health/rn-registered-nurse-post-surgical-pacu-mount-pleasant-tx?utm_source=github&utm_medium=rn-jobs-list) | Mount Pleasant, TX |  | Dec 23 |
 | Providence | [RN - Pre-Op Phase II](https://nursingjobs.now/jobs/providence/rn-pre-op-phase-ii?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 23 |

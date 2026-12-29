@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 
 # Mercy: registered nurse jobs (2027)
 
-**95 open registered nurse jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**94 open registered nurse jobs at Mercy, from its own job site. Updated Dec 29, 2026.** [Mercy on NursingJobs.Now](https://nursingjobs.now/employers/mercy?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,10 +13,8 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Co-worker Health RN (Part-time - NW ARKANSAS)](https://nursingjobs.now/jobs/mercy/co-worker-health-rn-part-time-nw-arkansas?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 28 |
 | [RN - Children's Neurology](https://nursingjobs.now/jobs/mercy/rn-children-s-neurology?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |
 | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
-| [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 28 |
 | [RN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/rn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |
 | [RN - Registered Nurse - Inpatient/Outpatient Endoscopy](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-inpatient-outpatient-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
@@ -38,7 +36,7 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [Registered Nurse - FT/Days - Med Surg - Mercy Perry](https://nursingjobs.now/jobs/mercy/registered-nurse-ft-days-med-surg-mercy-perry?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 23 |
 | [Registered Nurse - ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 23 |
 | [Primary Care Nurse RN or LPN - Mercy Clinic Old Tesson](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-or-lpn-mercy-clinic-old-tesson?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
-| [RN - ED - Full Time (11am-11pm)](https://nursingjobs.now/jobs/mercy/rn-ed-full-time-11am-11pm?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
+| [RN - Cardiac Telemetry - Full Time - Nights](https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | [RN - ED - Part Time- Mids (1pm-1:30am)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | [RN - Interventional Care Unit Part Time](https://nursingjobs.now/jobs/mercy/rn-interventional-care-unit-part-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
@@ -51,11 +49,11 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [Registered Nurse - Med Surg Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 21 |
 | [Registered Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 21 |
 | [Registered Nurse - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 21 |
-| [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 18 |
 | [IP Skin, Wound, & Ostomy Registered Nurse (Nights)](https://nursingjobs.now/jobs/mercy/ip-skin-wound-ostomy-registered-nurse-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 18 |
 | [Interventional Care RN](https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | [Nurse Educator / Clinician - Diabetes - RN](https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | [RN - Registered Nurse - St Louis Float Pool - Full-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-full-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
+| [RN - Registered Nurse - St Louis Float Pool - Part-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-part-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | [RN Clayton Clarkson Surgery Center](https://nursingjobs.now/jobs/mercy/rn-clayton-clarkson-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | [Registered Nurse (RN) – Cardiovascular Pre-Op - Part-Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-cardiovascular-pre-op-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 18 |
 | [Registered Nurse - Medical 4 (4200/4300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 18 |
@@ -87,7 +85,6 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [RN Full Time - Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-full-time-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 9 |
 | [Registered Nurse - Cardiac (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-cardiac-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 9 |
 | [Registered Nurse - Ortho](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 9 |
-| [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 9 |
 | [RN ICU (Nights) - Full Time](https://nursingjobs.now/jobs/mercy/rn-icu-nights-full-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 8 |
 | [RN Care Manager II-IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 7 |
 | [Ada Behavioral Health - Registered Nurse - Full Time/Days - UP TO $15,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/mercy/ada-behavioral-health-registered-nurse-full-time-days-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 4 |
@@ -95,16 +92,18 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [RN Med Surg - Full Time Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-med-surg-full-time-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 4 |
 | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Paris and Fort Smith, AR |  | Dec 4 |
 | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
+| [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 4 |
 | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
 | [Registered Nurse- Medical Surgical Unit- Full Time (New Grads Welcome to Apply) $10,000-15,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-full-time-new-grads-welcome-to-apply-10-000-15-000?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | [Registered Nurse- Ortho/Neuro/Spine- Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-neuro-spine-full-time?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | [Registered Nurse-Ortho/Spine- Full Time-Days](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-spine-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | [RN - ED / Part Time, 1p-1a (Edmond I-35)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-1p-1a-edmond-i-35?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
-| [Registered Nurse (Non-Exempt) (10013N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
+| [Registered Nurse (Non-Exempt) (10013N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list) | Ozark, AR |  | Dec 3 |
 | [Resource RN - Registered Nurse - Interventional GI / Endoscopy](https://nursingjobs.now/jobs/mercy/resource-rn-registered-nurse-interventional-gi-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
-| [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
+| [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
 | [Registered Nurse - Inpatient Physical Rehab - Part Time](https://nursingjobs.now/jobs/mercy/registered-nurse-inpatient-physical-rehab-part-time?utm_source=github&utm_medium=rn-jobs-list) | Ardmore, OK |  | Dec 2 |
 | [Registered Nurse 5th Floor Med/Surg - Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-5th-floor-med-surg-full-time?utm_source=github&utm_medium=rn-jobs-list) | Ardmore, OK |  | Dec 2 |
 | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
+| [RN, Wound Care Ostomy - Full time](https://nursingjobs.now/jobs/mercy/rn-wound-care-ostomy-full-time?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Nov 25 |
 | [RN Labor & Delivery](https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 17 |
 | [RN Emergency Department Part-Time](https://nursingjobs.now/jobs/mercy/rn-emergency-department-part-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Sep 18 |

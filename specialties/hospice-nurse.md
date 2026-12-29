@@ -1,11 +1,11 @@
 ---
 title: "Hospice Nurse Jobs (2027)"
-description: "68 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
+description: "67 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Hospice Nurse Jobs (2027)
 
-**68 open jobs whose title names this work, in 34 states and Washington, DC. Updated Dec 29, 2026.**
+**67 open jobs whose title names this work, in 34 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -45,7 +45,6 @@ description: "68 open jobs whose title says Hospice nurse, with the place and th
 | VITAS Healthcare | [Hospice Admissions RN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-admissions-rn?utm_source=github&utm_medium=rn-jobs-list) | Palmdale, Fresno and 13 more, CA |  | Dec 14 |
 | UnitedHealth Group | [Hospice RN Per Diem- Mederi Caretenders](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-per-diem-mederi-caretenders?utm_source=github&utm_medium=rn-jobs-list) | Melbourne, FL | $37.40 to $56.10 per hour | Dec 11 |
 | UnitedHealth Group | [Registered Nurse - Nights - Hospice IPU](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-nights-hospice-ipu?utm_source=github&utm_medium=rn-jobs-list) | Collierville, TN | $37.00 to $49.00 per hour | Dec 11 |
-| Saint Luke's Health System | [Registered Nurse - Weekend Work - Hospice](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-weekend-work-hospice?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 10 |
 | UnitedHealth Group | [Admission RN - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/admission-rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Gallatin, TN | $37.40 to $38.00 per hour | Dec 10 |
 | UnitedHealth Group | [RN Hospice Admission Nurse / Sebring](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admission-nurse-sebring?utm_source=github&utm_medium=rn-jobs-list) | Sebring, FL | $80,000 - $85,000/year | Dec 10 |
 | UnitedHealth Group | [RN Hospice Nurse Case Manager - Millinocket](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-case-manager-millinocket?utm_source=github&utm_medium=rn-jobs-list) | Bangor, ME | $75,620 - $113,430/year | Dec 10 |

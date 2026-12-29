@@ -11,14 +11,15 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AZ&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (13), [Phoenix](../cities/phoenix-az.md) (8), [Prescott](../cities/prescott-az.md) (7), [Sierra Vista](../cities/sierra-vista-az.md) (7), [Gilbert](../cities/gilbert-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Flagstaff](../cities/flagstaff-az.md) (5), [Mesa](../cities/mesa-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5), [Tucson](../cities/tucson-az.md) (5)
+By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (14), [Phoenix](../cities/phoenix-az.md) (8), [Sierra Vista](../cities/sierra-vista-az.md) (8), [Prescott](../cities/prescott-az.md) (7), [Gilbert](../cities/gilbert-az.md) (6), [Chandler](../cities/chandler-az.md) (5), [Flagstaff](../cities/flagstaff-az.md) (5), [Mesa](../cities/mesa-az.md) (5), [Prescott Valley](../cities/prescott-valley-az.md) (5), [Tucson](../cities/tucson-az.md) (5)
 
-**2,666 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.27 and $51.47, with $46.82 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
+**2,666 open in Arizona. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.27 and $51.47, with $46.82 in the middle. The 69 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Tucson, Safford and 2 more, AZ |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 28 |
+| LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, Sierra Vista and 1 more, AZ |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Lake Havasu City, AZ |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, Tucson and 1 more, AZ |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, Avondale and 2 more, AZ |  | Dec 27 |

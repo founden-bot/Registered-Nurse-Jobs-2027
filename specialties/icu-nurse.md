@@ -1,11 +1,11 @@
 ---
 title: "ICU Nurse Jobs (2027)"
-description: "178 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "179 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ICU Nurse Jobs (2027)
 
-**178 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
+**179 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -51,6 +51,7 @@ description: "178 open jobs whose title says ICU nurse, with the place and the p
 | Providence | [RN - ICU](https://nursingjobs.now/jobs/providence/rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Richland and Spokane, WA | $36.08-$84.68/hr | Dec 7 |
 | UVM Health | [Registered Nurse - Inpatient Medical Intensive Care Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-medical-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 7 |
 | Providence | [RN - Cardiac ICU](https://nursingjobs.now/jobs/providence/rn-cardiac-icu?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 5 |
+| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 4 |
 | Methodist Health System (Dallas) | [MSWT ICU PRN RN- Day Shift](https://nursingjobs.now/jobs/methodist-health-system-dallas/mswt-icu-prn-rn-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 4 |
 | Endeavor Health | [RN - Cardiac Neuro ICU (CNICU) - Days](https://nursingjobs.now/jobs/endeavor-health/rn-cardiac-neuro-icu-cnicu-days?utm_source=github&utm_medium=rn-jobs-list) | Naperville, IL | $37.25 - $57.74/hour | Dec 3 |
 | Endeavor Health | [RN - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Chicago, Evanston and 1 more, IL | $37.25 - $57.74/hour | Dec 3 |
@@ -162,4 +163,3 @@ description: "178 open jobs whose title says ICU nurse, with the place and the p
 | Malone Healthcare | [ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 28 |
 | Malone Healthcare | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,838-$2,958/wk | Dec 28 |
 | Mayo Clinic | [Registered Nurse - Medical ICU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Rochester, MN | $43.84-$66.84/hr | Dec 28 |
-| Nomad Health | [Travel Nurse - Surgical ICU (SICU) $2,123/wk - Shreveport, LA](https://nursingjobs.now/jobs/nomad-health/travel-nurse-surgical-icu-sicu-2-123-wk-shreveport-la?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA | $2123/wk | Dec 28 |

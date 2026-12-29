@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wyoming (2027)"
-description: "274 open registered nurse jobs in Wyoming, at Malone Healthcare, Pulse Healthcare Services, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "274 open registered nurse jobs in Wyoming, at TotalMed, Malone Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wyoming (2027)

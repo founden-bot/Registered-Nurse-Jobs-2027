@@ -1,11 +1,11 @@
 ---
 title: "ER Nurse Jobs (2027)"
-description: "200 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "197 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ER Nurse Jobs (2027)
 
-**200 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
+**197 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -18,13 +18,12 @@ description: "200 open jobs whose title says ER nurse, with the place and the pa
 | Mercy | [Registered Nurse - Full Time Nights Aurora ER](https://nursingjobs.now/jobs/mercy/registered-nurse-full-time-nights-aurora-er?utm_source=github&utm_medium=rn-jobs-list) | Aurora, MO |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Department](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Hickory, Sylva and 1 more, NC |  | Dec 26 |
 | Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Oregon City and Newberg, OR | $36.08-$80.78/hr | Dec 24 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Overland Park, Garnett and 1 more, KS |  | Dec 24 |
+| Saint Luke's Health System | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Lee's Summit and Kansas City, MO |  | Dec 24 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Dec 23 |
 | IU Health | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/iu-health/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Fishers, Indianapolis and 3 more, IN |  | Dec 23 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Seattle, Richland and 1 more, WA | $42.89-$93.51/hr | Dec 23 |
 | CHRISTUS Health | [RN, Registered Nurse - Emergency Department ($10,000 Sign On Bonus for 1+years ER experience) - Longview, TX](https://nursingjobs.now/jobs/christus-health/rn-registered-nurse-emergency-department-10-000-sign-on-bonus-for-1-years-er-experience?utm_source=github&utm_medium=rn-jobs-list) | Longview, TX |  | Dec 22 |
 | Geisinger | [RN- Registered Nurse- ED](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-ed?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 22 |
-| Mercy | [RN - ED - Full Time (11am-11pm)](https://nursingjobs.now/jobs/mercy/rn-ed-full-time-11am-11pm?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Mercy | [RN - ED - Part Time- Mids (1pm-1:30am)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-days?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 22 |
 | Cone Health | [ARMC ED RN WEO 30K SOBO 11a-11p/7a-7p](https://nursingjobs.now/jobs/cone-health/armc-ed-rn-weo-30k-sobo-11a-11p-7a-7p?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Dec 21 |
@@ -53,7 +52,6 @@ description: "200 open jobs whose title says ER nurse, with the place and the pa
 | Baptist Memorial Health Care | [RN- Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Starkville, New Albany and 1 more, MS |  | Dec 8 |
 | Sanford Health | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73-$63.85/hr | Dec 7 |
 | Saint Luke's Health System | [Registered Nurse- Emergency Department Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 4 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department, Weekend Work](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-weekend-work?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 4 |
 | Mercy | [RN - ED / Part Time, 1p-1a (Edmond I-35)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-1p-1a-edmond-i-35?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
 | Rochester Regional Health | [Registered Nurse - Emergency Department - Batavia, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-batavia-ny?utm_source=github&utm_medium=rn-jobs-list) | Batavia, NY | $40.94 - $54.59/hour | Dec 3 |
 | Rochester Regional Health | [Registered Nurse - Emergency Department - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 3 |
@@ -65,7 +63,6 @@ description: "200 open jobs whose title says ER nurse, with the place and the pa
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 1-1 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-1-1-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 24 |
 | ChristianaCare | [Registered Nurse (RN)- Christiana Emergency Department - Midnights -$20,000 Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-christiana-emergency-department-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 23 |
 | Saint Luke's Health System | [Registered Nurse- Community Hospital ED](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-community-hospital-ed?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Roeland Park, KS |  | Nov 20 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department, PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list) | Iola, KS |  | Nov 18 |
 | Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 3-3 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-3-3-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 16 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Emergency Department / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-emergency-department-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 14 |
@@ -163,3 +160,6 @@ description: "200 open jobs whose title says ER nurse, with the place and the pa
 | HealthPartners | [Registered Nurse, Emergency Center](https://nursingjobs.now/jobs/healthpartners/registered-nurse-emergency-center?utm_source=github&utm_medium=rn-jobs-list) | St. Louis Park, MN |  | Dec 28 |
 | Hudson Regional Health | [ED REGISTERED NURSE - Day & Night Shift](https://nursingjobs.now/jobs/hudson-regional-health/ed-registered-nurse-day-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Hoboken, NJ | $62.13-$65.34/hr | Dec 28 |
 | Hudson Regional Health | [ED REGISTERED NURSE - Day Shift](https://nursingjobs.now/jobs/hudson-regional-health/ed-registered-nurse-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Hoboken, NJ | $51.25-$73/hr | Dec 28 |
+| INTEGRIS Health | [Registered Nurse / Emergency Department](https://nursingjobs.now/jobs/integris-health/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Del City, Oklahoma City and 5 more, OK |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Florence and Muscle Shoals, AL |  | Dec 28 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Hot Springs, AR | $1,365-$4,126/wk | Dec 28 |

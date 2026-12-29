@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Statesboro](../cities/statesboro-ga.md) (10), [Atlanta](../cities/atlanta-ga.md) (8), [Augusta](../cities/augusta-ga.md) (8), [Lawrenceville](../cities/lawrenceville-ga.md) (5)
 
-**3,941 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.00 and $47.75, with $44.38 in the middle. The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/georgia?utm_source=github&utm_medium=rn-jobs-list).
+**3,941 open in Georgia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.00 and $47.75, with $44.38 in the middle. The 69 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/georgia?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -41,7 +41,9 @@ By city: [Statesboro](../cities/statesboro-ga.md) (10), [Atlanta](../cities/atla
 | UnitedHealth Group | [RN Home Health Tifton GA FT](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-tifton-ga-ft?utm_source=github&utm_medium=rn-jobs-list) | Tifton, GA | $30.83 - $46.25 hourly | Dec 2 |
 | Upson Regional Medical Center | [Charge Nurse](https://nursingjobs.now/jobs/upson-regional-medical-center/charge-nurse?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA |  | Nov 18 |
 | Upson Regional Medical Center | [RN Nurse Resident - January 2027 Residency](https://nursingjobs.now/jobs/upson-regional-medical-center/rn-nurse-resident-january-2027-residency?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA |  | Nov 16 |
+| Wellstar Health System | [RN Float MedSurg Nights](https://nursingjobs.now/jobs/wellstar-health-system/rn-float-medsurg-nights?utm_source=github&utm_medium=rn-jobs-list) | Hiram, GA |  | Oct 21 |
 | Morgan Medical Center | [Emergency Department Registered Nurse PT 1pm-1am](https://nursingjobs.now/jobs/morgan-medical-center/emergency-department-registered-nurse-pt-1pm-1am?utm_source=github&utm_medium=rn-jobs-list) | Madison, GA |  | Sep 4 |
+| Wellstar Health System | [RN Support Team MedSurg FT Nights](https://nursingjobs.now/jobs/wellstar-health-system/rn-support-team-medsurg-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Hiram, GA |  | Sep 2 |
 | Morgan Medical Center | [PACU RN Full Time Days](https://nursingjobs.now/jobs/morgan-medical-center/pacu-rn-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Madison, GA |  | Jun 12 |
 | Morgan Medical Center | [Med Surg Registered Nurse FT Nights](https://nursingjobs.now/jobs/morgan-medical-center/med-surg-registered-nurse-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Madison, GA |  | May 26 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Albany, GA - Albany, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-albany-ga-albany-ga?utm_source=github&utm_medium=rn-jobs-list) | Albany, GA |  | Dec 29 |

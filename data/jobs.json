@@ -1161,6 +1161,7 @@
    "where": "Muscle Shoals, AL",
    "states": [
     "AL",
+    "AZ",
     "IA",
     "MI",
     "MT",
@@ -2059,6 +2060,7 @@
    "states": [
     "AZ",
     "NV",
+    "PA",
     "UT"
    ],
    "specialty": "ICU nurse",
@@ -2750,16 +2752,6 @@
    "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Co-worker Health RN (Part-time - NW ARKANSAS)",
-   "employer": "Mercy",
-   "where": "Rogers, AR",
-   "states": [
-    "AR"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/mercy/co-worker-health-rn-part-time-nw-arkansas?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Endoscopy",
    "employer": "Mercy",
    "where": "Fort Smith, AR",
@@ -2824,17 +2816,6 @@
    "pay": "$63,376–$100,656/yr",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-full-time?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Charge RN - ICU Stepdown (3300) Days",
-   "employer": "Mercy",
-   "where": "Fort Smith, AR",
-   "states": [
-    "AR"
-   ],
-   "specialty": "Charge nurse",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Medical 4 (4200/4300) Days",
@@ -3100,6 +3081,28 @@
    "specialty": "NICU nurse",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Surgical ICU (Nights)",
+   "employer": "Mercy",
+   "where": "Fort Smith, AR",
+   "states": [
+    "AR"
+   ],
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (Non-Exempt) (10013N)",
+   "employer": "Mercy",
+   "where": "Ozark, AR",
+   "states": [
+    "AR",
+    "OK"
+   ],
+   "posted_on": "2026-12-03",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN-PRN II - Med/Surg - Crittenden",
@@ -3656,17 +3659,6 @@
    "specialty": "L&D nurse",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/providence/rn-obstetrics-full-time-night?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN Private Duty Nurse - Weekends",
-   "employer": "Maxim Healthcare Services",
-   "where": "Cypress, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$50/hour",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nurse-weekends?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - Weekends Homecare (Experienced Only)",
@@ -6737,6 +6729,17 @@
    "url": "https://nursingjobs.now/jobs/upson-regional-medical-center/rn-nurse-resident-january-2027-residency?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "RN Float MedSurg Nights",
+   "employer": "Wellstar Health System",
+   "where": "Hiram, GA",
+   "states": [
+    "GA"
+   ],
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-10-21",
+   "url": "https://nursingjobs.now/jobs/wellstar-health-system/rn-float-medsurg-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Emergency Department Registered Nurse PT 1pm-1am",
    "employer": "Morgan Medical Center",
    "where": "Madison, GA",
@@ -6746,6 +6749,17 @@
    "specialty": "ER nurse",
    "posted_on": "2026-09-04",
    "url": "https://nursingjobs.now/jobs/morgan-medical-center/emergency-department-registered-nurse-pt-1pm-1am?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN Support Team MedSurg FT Nights",
+   "employer": "Wellstar Health System",
+   "where": "Hiram, GA",
+   "states": [
+    "GA"
+   ],
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-09-02",
+   "url": "https://nursingjobs.now/jobs/wellstar-health-system/rn-support-team-medsurg-ft-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "PACU RN Full Time Days",
@@ -9509,18 +9523,6 @@
    "url": "https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-labor-and-delivery-l-d-charles-city-ia?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse- Emergency Department",
-   "employer": "Saint Luke's Health System",
-   "where": "Overland Park, Garnett and 1 more, KS",
-   "states": [
-    "KS",
-    "MO"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Emergency Dept. (Nights)",
    "employer": "Mercy",
    "where": "Pittsburg, KS",
@@ -9576,17 +9578,6 @@
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-community-hospital-ed?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse- Emergency Department, PRN",
-   "employer": "Saint Luke's Health System",
-   "where": "Iola, KS",
-   "states": [
-    "KS"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Labor & Delivery",
    "employer": "Mercy",
    "where": "Pittsburg, KS",
@@ -9596,17 +9587,6 @@
    "specialty": "L&D nurse",
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - PRN - Home Health",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas",
-   "states": [
-    "KS"
-   ],
-   "specialty": "Home health RN",
-   "posted_on": "2026-11-06",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-prn-home-health?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Emergency Department Part-Time",
@@ -13561,17 +13541,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-children-s-neurology?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Pre-OP/Post-OP - PRN - Mercy Jefferson",
-   "employer": "Mercy",
-   "where": "Festus, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "PACU nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities",
    "employer": "Mercy",
    "where": "St. Louis, MO",
@@ -13592,6 +13561,17 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-day-shift-35-40-per-hour?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse- Emergency Department",
+   "employer": "Saint Luke's Health System",
+   "where": "Lee's Summit and Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Women's Health",
@@ -13743,15 +13723,15 @@
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - ED - Full Time (11am-11pm)",
+   "title": "RN - Cardiac Telemetry - Full Time - Nights",
    "employer": "Mercy",
    "where": "Washington, MO",
    "states": [
     "MO"
    ],
-   "specialty": "ER nurse",
+   "specialty": "Tele nurse",
    "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-ed-full-time-11am-11pm?utm_source=github&utm_medium=rn-jobs-list"
+   "url": "https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - ED - Part Time- Mids (1pm-1:30am)",
@@ -13929,6 +13909,16 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-full-time?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "RN - Registered Nurse - St Louis Float Pool - Part-Time",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-part-time?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Registered Nurse - Labor & Delivery",
    "employer": "Saint Luke's Health System",
    "where": "Kansas City and Lee's Summit, MO",
@@ -13940,49 +13930,6 @@
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - LDRP Float",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "L&D nurse",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-ldrp-float?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - NICU Float",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "NICU nurse",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-nicu-float?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse- Nuclear Medicine Cardiac Stress Lab",
-   "employer": "Saint Luke's Health System",
-   "where": "Chillicothe, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-nuclear-medicine-cardiac-stress-lab?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse- Wound Care",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Wound nurse",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-wound-care?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Main OR",
    "employer": "Saint Luke's Health System",
    "where": "Kansas City and Lee's Summit, MO",
@@ -13992,16 +13939,6 @@
    "specialty": "OR nurse",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-main-or?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - MSTICU",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-msticu?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Pediatric Behavioral Health",
@@ -14060,38 +13997,6 @@
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-critical-care-float?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Home Health - PRN",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-home-health-prn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Plastic Surgery Specialty",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-plastic-surgery-specialty?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Weekend Work - Hospice",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Hospice nurse",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-weekend-work-hospice?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - PreOp/PACU",
    "employer": "Saint Luke's Health System",
    "where": "Lee's Summit and Kansas City, MO",
@@ -14101,27 +14006,6 @@
    "specialty": "PACU nurse",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-preop-pacu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Primary Care Blue Springs",
-   "employer": "Saint Luke's Health System",
-   "where": "Blue Springs, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-primary-care-blue-springs?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Surgical Care Unit",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-surgical-care-unit?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN, Medical Specialty - Nights - Weekend Work Program",
@@ -14197,17 +14081,6 @@
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-float?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse- Emergency Department, Weekend Work",
-   "employer": "Saint Luke's Health System",
-   "where": "Kansas City, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-weekend-work?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Cath Lab",
    "employer": "Saint Luke's Health System",
    "where": "Kansas City, MO",
@@ -14238,6 +14111,123 @@
    ],
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Float",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-float?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse- Med Surg Intermediate Float",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-med-surg-intermediate-float?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse- Medical Telemetry",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-medical-telemetry?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Postpartum & Newborn",
+   "employer": "Saint Luke's Health System",
+   "where": "Lee's Summit, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Mother-baby nurse",
+   "posted_on": "2026-11-24",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-postpartum-newborn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Labor & Delivery (Weekends)",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "L&D nurse",
+   "posted_on": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-labor-delivery-weekends?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Oncology Clinic RN",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Oncology nurse",
+   "posted_on": "2026-11-20",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/oncology-clinic-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Interventional Radiology",
+   "employer": "Saint Luke's Health System",
+   "where": "Lee's Summit and Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Cath lab nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN, Medical Telemetry - FT, Nights",
+   "employer": "Saint Luke's Health System",
+   "where": "Lee's Summit, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-11-10",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/rn-medical-telemetry-ft-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - WWP - Home Health",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Home health RN",
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-wwp-home-health?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN, WWP - BSP",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/rn-wwp-bsp?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Renal Transplant WWP",
+   "employer": "Saint Luke's Health System",
+   "where": "Kansas City, MO",
+   "states": [
+    "MO"
+   ],
+   "posted_on": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-renal-transplant-wwp?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Charge Nurse",
@@ -16887,7 +16877,8 @@
    "employer": "LifePoint Health",
    "where": "Hickory and Concord, NC",
    "states": [
-    "NC"
+    "NC",
+    "PA"
    ],
    "specialty": "Cath lab nurse",
    "posted_on": "2026-12-28",
@@ -18594,17 +18585,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)",
-   "employer": "Mercy",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Full Time - Days/ER - Mercy Hospital Kingfisher",
    "employer": "Mercy",
    "where": "Kingfisher, OK",
@@ -18711,16 +18691,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-med-surg-full-time-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse (Non-Exempt) (10013N)",
-   "employer": "Mercy",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Resource RN - Registered Nurse - Interventional GI / Endoscopy",
    "employer": "Mercy",
    "where": "Oklahoma City, OK",
@@ -18742,17 +18712,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-ed-part-time-1p-1a-edmond-i-35?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Nurse Resident - Labor & Birth / Nights",
-   "employer": "Mercy",
-   "where": "Oklahoma City, OK",
-   "states": [
-    "OK"
-   ],
-   "specialty": "L&D nurse",
-   "posted_on": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse 5th Floor Med/Surg - Full Time",
    "employer": "Mercy",
    "where": "Ardmore, OK",
@@ -18772,6 +18731,28 @@
    ],
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-inpatient-physical-rehab-part-time?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN Circulator - Registered Nurse - Main Operating Room - Weekends",
+   "employer": "Mercy",
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "specialty": "OR nurse",
+   "posted_on": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN, Wound Care Ostomy - Full time",
+   "employer": "Mercy",
+   "where": "Oklahoma City, OK",
+   "states": [
+    "OK"
+   ],
+   "specialty": "Wound nurse",
+   "posted_on": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/mercy/rn-wound-care-ostomy-full-time?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Travel Case Management Registered Nurse (RN) job in Oklahoma City, OK - Oklahoma City, OK",

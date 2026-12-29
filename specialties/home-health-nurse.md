@@ -1,11 +1,11 @@
 ---
 title: "Home Health RN Jobs (2027)"
-description: "159 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
+description: "158 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Home Health RN Jobs (2027)
 
-**159 open jobs whose title names this work, in 43 states. Updated Dec 29, 2026.**
+**158 open jobs whose title names this work, in 43 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -103,7 +103,6 @@ description: "159 open jobs whose title says Home health RN, with the place and 
 | Maxim Healthcare Services | [RN Homecare / 1.1 PDN](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-pdn?utm_source=github&utm_medium=rn-jobs-list) | Kingsport, TN | $28 - $34 / per hour | Dec 10 |
 | Maxim Healthcare Services | [RN Private Duty - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-homecare?utm_source=github&utm_medium=rn-jobs-list) | Greensboro and Tifton, GA | $27-$35/hr | Dec 10 |
 | Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=rn-jobs-list) | San Francisco and Oakland, CA | $40 - $50 / per hour | Dec 10 |
-| Saint Luke's Health System | [Registered Nurse - Home Health - PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-home-health-prn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 10 |
 | AMOREM | [On Call Registered Nurse Home Care](https://nursingjobs.now/jobs/amorem/on-call-registered-nurse-home-care?utm_source=github&utm_medium=rn-jobs-list) | Valdese, NC |  | Dec 9 |
 | Maxim Healthcare Services | [RN Homecare - $28/hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-28-hour?utm_source=github&utm_medium=rn-jobs-list) | Seward, NE | $28/hour | Dec 9 |
 | Maxim Healthcare Services | [RN Homecare - East Moline, IL](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-east-moline-il?utm_source=github&utm_medium=rn-jobs-list) | East Moline, IL | $ 35 - 38 / hour | Dec 9 |
@@ -150,7 +149,7 @@ description: "159 open jobs whose title says Home health RN, with the place and 
 | UnitedHealth Group | [Registered Nurse Home Health (Leesburg)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-leesburg?utm_source=github&utm_medium=rn-jobs-list) | Leesburg, FL | $34.46 - $51.69 hourly | Nov 30 |
 | Masonicare | [RN Homecare Weekend Admission Nurse (SIGN-ON BONUS)](https://nursingjobs.now/jobs/masonicare/rn-homecare-weekend-admission-nurse-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Wallingford, CT | $40-$54/hr | Nov 20 |
 | BAYADA Home Health Care | [Infant Home Care RN](https://nursingjobs.now/jobs/bayada/infant-home-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $41-$43/hr | Nov 12 |
-| Saint Luke's Health System | [Registered Nurse - PRN - Home Health](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-prn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Kansas |  | Nov 6 |
+| Saint Luke's Health System | [Registered Nurse - WWP - Home Health](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-wwp-home-health?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Nov 6 |
 | ARMStaffing | [Travel RN Home Health - Silver Spring, MD - $2361 Est. Wkly - Silver Spring, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-home-health-silver-spring-md-2361-est-wkly-silver-spring-md?utm_source=github&utm_medium=rn-jobs-list) | Silver Spring, MD | $2361.5/wk | Dec 29 |
 | Interim HealthCare of The Upstate | [Registered Nurse (RN) - Home Health](https://nursingjobs.now/jobs/interim-healthcare-of-the-upstate/registered-nurse-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Easley, SC | $70000-$90000/yr | Dec 29 |
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK |  | Dec 29 |
@@ -163,3 +162,4 @@ description: "159 open jobs whose title says Home health RN, with the place and 
 | American Traveler | [Travel RN - Home Health - Silver Springs, MD](https://nursingjobs.now/jobs/american-traveler/travel-rn-home-health-silver-springs-md?utm_source=github&utm_medium=rn-jobs-list) | Silver Springs, MD | $2378.02/wk | Dec 28 |
 | Compassus | [Home Health Licensed Practical/Vocational Nurse](https://nursingjobs.now/jobs/compassus/home-health-licensed-practical-vocational-nurse?utm_source=github&utm_medium=rn-jobs-list) | Columbia, MO |  | Dec 28 |
 | Compassus | [Home Health Registered Nurse](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK |  | Dec 28 |
+| Compassus | [Home Health Registered Nurse - Baylor](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse-baylor?utm_source=github&utm_medium=rn-jobs-list) | Columbia, MO |  | Dec 28 |

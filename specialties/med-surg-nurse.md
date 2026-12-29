@@ -1,11 +1,11 @@
 ---
 title: "Med-Surg Nurse Jobs (2027)"
-description: "201 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
+description: "202 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Med-Surg Nurse Jobs (2027)
 
-**201 open jobs whose title names this work, in 46 states and Washington, DC. Updated Dec 29, 2026.**
+**202 open jobs whose title names this work, in 47 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -48,7 +48,6 @@ description: "201 open jobs whose title says Med-surg nurse, with the place and 
 | IU Health | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/iu-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne, Portland and 1 more, IN |  | Dec 14 |
 | LifePoint Health | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Clyde, Sylva and 1 more, NC |  | Dec 10 |
 | Baptist Memorial Health Care | [RN Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Collierville and Somerville, TN |  | Dec 9 |
-| Mercy | [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 9 |
 | IU Health | [Registered Nurse - Med Surg (PT/Days)](https://nursingjobs.now/jobs/iu-health/registered-nurse-med-surg-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Paoli, IN |  | Dec 8 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | Baptist Memorial Health Care | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Somerville, TN |  | Dec 4 |
@@ -88,12 +87,14 @@ description: "201 open jobs whose title says Med-surg nurse, with the place and 
 | LifePoint Health | [Registered Nurse (RN) - Palliative Care/Med Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-palliative-care-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Oct 26 |
 | Baptist Memorial Health Care | [RN-Clinical Resident Nurse 3 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Oct 23 |
 | Baptist Memorial Health Care | [RN-Seasonal Nurse No Benefits 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-seasonal-nurse-no-benefits-3-south-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Oct 23 |
+| Wellstar Health System | [RN Float MedSurg Nights](https://nursingjobs.now/jobs/wellstar-health-system/rn-float-medsurg-nights?utm_source=github&utm_medium=rn-jobs-list) | Hiram, GA |  | Oct 21 |
 | ChristianaCare | [Registered Nurse Med/Surg Float Pool OVERNIGHTS ONLY (full-time/flex or part-time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-med-surg-float-pool-overnights-only-full-time-flex-or-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 14 |
 | MUSC Health | [Resource Registered Nurse / MedSurg Unit](https://nursingjobs.now/jobs/musc-health/resource-registered-nurse-medsurg-unit?utm_source=github&utm_medium=rn-jobs-list) | Lancaster, SC |  | Oct 9 |
 | Baptist Memorial Health Care | [RN-Clinical Resident Nurse 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-3-south-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Sep 28 |
 | Baptist Memorial Health Care | [RN-Seasonal Nurse No Benefits 5 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-seasonal-nurse-no-benefits-5-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Sep 22 |
 | Baptist Memorial Health Care | [RN-PRN II - Med/Surg - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-crittenden?utm_source=github&utm_medium=rn-jobs-list) | West Memphis, AR |  | Sep 17 |
 | CHRISTUS Health | [CN I, Clinical Nurse I - Acute Med/Surg - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/cn-i-clinical-nurse-i-acute-med-surg-santa-fe-nm?utm_source=github&utm_medium=rn-jobs-list) | Santa Fe, NM |  | Sep 4 |
+| Wellstar Health System | [RN Support Team MedSurg FT Nights](https://nursingjobs.now/jobs/wellstar-health-system/rn-support-team-medsurg-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Hiram, GA |  | Sep 2 |
 | Ochsner Health | [RN - Med/Surg - Post Op - Full Time - Days](https://nursingjobs.now/jobs/ochsner-health/rn-med-surg-post-op-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Aug 25 |
 | Cone Health | [RN Med Surg Days Alamance Regional 8K Sign On](https://nursingjobs.now/jobs/cone-health/rn-med-surg-days-alamance-regional-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Aug 21 |
 | Baptist Memorial Health Care | [RN 5PT Med/Surg 7P-7A (FT)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-5pt-med-surg-7p-7a-ft?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Aug 20 |
@@ -162,4 +163,3 @@ description: "201 open jobs whose title says Med-surg nurse, with the place and 
 | American Traveler | [Travel RN - Med/Surg - Orthopedics - Sioux Falls, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $2455/wk | Dec 28 |
 | American Traveler | [Travel RN - Med/Surg Float Pool - Hilo, HI](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-hilo-hi?utm_source=github&utm_medium=rn-jobs-list) | Hilo, HI | $2,042-$2,338/wk | Dec 28 |
 | American Traveler | [Travel RN - Med/Surg Float Pool - Lebanon, NH](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-lebanon-nh?utm_source=github&utm_medium=rn-jobs-list) | Lebanon, NH | $2,095-$3,570/wk | Dec 28 |
-| American Traveler | [Travel RN - Med/Surg Float Pool - Montgomery, AL](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-float-pool-montgomery-al?utm_source=github&utm_medium=rn-jobs-list) | Montgomery, AL | $2,131-$2,686/wk | Dec 28 |

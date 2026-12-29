@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Johnstown, PA (2027)"
-description: "17 open registered nurse jobs in Johnstown, Pennsylvania, with the pay each posting states. Updated every day."
+description: "19 open registered nurse jobs in Johnstown, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Johnstown, PA (2027)
 
-**17 open registered nurse jobs in Johnstown, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
+**19 open registered nurse jobs in Johnstown, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,7 +13,10 @@ description: "17 open registered nurse jobs in Johnstown, Pennsylvania, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Emergency Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) - Women's Services Mother/Baby/Peds](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-women-s-services-mother-baby-peds?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 23 |
 | LifePoint Health | [Registered Nurse (RN) - Electrophysiology (EP)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-electrophysiology-ep?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
@@ -29,4 +32,3 @@ description: "17 open registered nurse jobs in Johnstown, Pennsylvania, with the
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | AMN Healthcare | [Registered Nurse – Assisted Living Nurse - Long-Term Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-assisted-living-nurse-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | $1,708-$2,937/wk | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |

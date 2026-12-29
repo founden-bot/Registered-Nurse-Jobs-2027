@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,573 open registered nurse jobs in Kansas, at Mercy, Saint Luke's Health System, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,573 open registered nurse jobs in Kansas, at Mercy, Gifted Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)
@@ -13,21 +13,18 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Wichita](../cities/wichita-ks.md) (21), [Kansas City](../cities/kansas-city-ks.md) (5), [Pittsburg](../cities/pittsburg-ks.md) (5)
 
-**1,573 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.62 and $46.94, with $46.94 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
+**1,573 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.62 and $46.94, with $46.94 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Topeka and Fort Riley North, KS |  | Dec 29 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Overland Park, Garnett and 1 more, KS |  | Dec 24 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lenexa, KS |  | Dec 15 |
 | Mercy | [RN Emergency Dept. (Nights)](https://nursingjobs.now/jobs/mercy/rn-emergency-dept-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 14 |
 | UnitedHealth Group | [10k SOB Full-Time Registered Nurse Kansas City](https://nursingjobs.now/jobs/unitedhealth-group/10k-sob-full-time-registered-nurse-kansas-city?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS | $34.46 - $51.69 hourly | Dec 14 |
 | Mercy | [RN ICU (Nights) - Full Time](https://nursingjobs.now/jobs/mercy/rn-icu-nights-full-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 8 |
 | Mercy | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
 | Saint Luke's Health System | [Registered Nurse- Community Hospital ED](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-community-hospital-ed?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Roeland Park, KS |  | Nov 20 |
-| Saint Luke's Health System | [Registered Nurse- Emergency Department, PRN](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list) | Iola, KS |  | Nov 18 |
 | Mercy | [RN Labor & Delivery](https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 17 |
-| Saint Luke's Health System | [Registered Nurse - PRN - Home Health](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-prn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Kansas |  | Nov 6 |
 | Mercy | [RN Emergency Department Part-Time](https://nursingjobs.now/jobs/mercy/rn-emergency-department-part-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Sep 18 |
 | Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Wichita, KS - Wichita, KS](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-wichita-ks-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | Wichita, KS |  | Dec 29 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Wichita, KS - Wichita, KS](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-wichita-ks-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | Wichita, KS |  | Dec 29 |

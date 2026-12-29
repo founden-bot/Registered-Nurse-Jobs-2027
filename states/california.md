@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in California (2027)"
-description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in California (2027)
@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Apple Valley](../cities/apple-valley-ca.md) (6), [Los Angeles](../cities/los-angeles-ca.md) (6), [Mission Viejo](../cities/mission-viejo-ca.md) (6), [Santa Rosa](../cities/santa-rosa-ca.md) (6), [Tracy](../cities/tracy-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (5)
 
-**6,880 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.67 and $78.50, with $68.97 in the middle. The 82 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
+**6,880 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.67 and $78.50, with $68.97 in the middle. The 81 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,7 +42,6 @@ By city: [Apple Valley](../cities/apple-valley-ca.md) (6), [Los Angeles](../citi
 | Maxim Healthcare Services | [Pediatric RN Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-weekends?utm_source=github&utm_medium=rn-jobs-list) | Sunnyvale, CA | $40 - $45 / per hour | Dec 10 |
 | Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=rn-jobs-list) | San Francisco and Oakland, CA | $40 - $50 / per hour | Dec 10 |
 | Providence | [RN - Obstetrics - Full Time Night](https://nursingjobs.now/jobs/providence/rn-obstetrics-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 9 |
-| Maxim Healthcare Services | [RN Private Duty Nurse - Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nurse-weekends?utm_source=github&utm_medium=rn-jobs-list) | Cypress, CA | $50/hour | Dec 9 |
 | Maxim Healthcare Services | [RN - Weekends Homecare (Experienced Only)](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-weekends-homecare-experienced-only?utm_source=github&utm_medium=rn-jobs-list) | Garden Grove, CA | $45 - $50/hour | Dec 8 |
 | Providence | [RN - Ortho - Per Diem - Night](https://nursingjobs.now/jobs/providence/rn-ortho-per-diem-night?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 7 |
 | Maxim Healthcare Services | [RN - Auburn](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-auburn?utm_source=github&utm_medium=rn-jobs-list) | Auburn, CA | $38 - $50 / per hour | Dec 4 |

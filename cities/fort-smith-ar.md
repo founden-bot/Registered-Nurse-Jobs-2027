@@ -17,7 +17,6 @@ description: "22 open registered nurse jobs in Fort Smith, Arkansas, with the pa
 | Mercy | [Registered Nurse - PACU](https://nursingjobs.now/jobs/mercy/registered-nurse-pacu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Mercy | [Registered Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 21 |
 | Mercy | [Registered Nurse - Medical Telemetry (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-telemetry-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 21 |
-| Mercy | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [Registered Nurse - Medical 4 (4200/4300) Days](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
 | Mercy | [RN - ICU Stepdown (3300) Nights](https://nursingjobs.now/jobs/mercy/rn-icu-stepdown-3300-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
@@ -32,6 +31,7 @@ description: "22 open registered nurse jobs in Fort Smith, Arkansas, with the pa
 | Mercy | [Registered Nurse - Med Tele (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
 | Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
 | Mercy | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
 | Advantis Medical | [Telemetry Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/telemetry-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,469-$3,259/wk | Dec 29 |
 | CHS (Community Health Systems) | [Remote Ambulatory Telephone Nurse - RN - Patient Access Center](https://nursingjobs.now/jobs/chs-community-health-systems/remote-ambulatory-telephone-nurse-rn-patient-access-center?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |

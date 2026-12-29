@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Lake Havasu City, AZ (2027)"
-description: "13 open registered nurse jobs in Lake Havasu City, Arizona, with the pay each posting states. Updated every day."
+description: "14 open registered nurse jobs in Lake Havasu City, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Lake Havasu City, AZ (2027)
 
-**13 open registered nurse jobs in Lake Havasu City, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
+**14 open registered nurse jobs in Lake Havasu City, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -15,6 +15,7 @@ description: "13 open registered nurse jobs in Lake Havasu City, Arizona, with t
 |---|---|---|---|
 | LifePoint Health | [Registered Nurse (RN) - (ICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| LifePoint Health | [Registered Nurse - RN - Medical-Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Case Manager - RN - Registered Nurse](https://nursingjobs.now/jobs/lifepoint-health/case-manager-rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 24 |
 | LifePoint Health | [Registered Nurse (RN) Outpatient Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-outpatient-wound-care?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 24 |
 | LifePoint Health | [Registered Nurse - RN - Emergency](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |

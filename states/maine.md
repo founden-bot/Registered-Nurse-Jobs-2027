@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maine (2027)"
-description: "791 open registered nurse jobs in Maine, at UnitedHealth Group, Supplemental Health Care, AMN Healthcare and others, with the pay each posting states. Updated every day."
+description: "791 open registered nurse jobs in Maine, at UnitedHealth Group, Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maine (2027)

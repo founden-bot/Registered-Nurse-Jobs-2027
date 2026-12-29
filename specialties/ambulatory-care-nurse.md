@@ -1,11 +1,11 @@
 ---
 title: "Clinic RN Jobs (2027)"
-description: "59 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "58 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Clinic RN Jobs (2027)
 
-**59 open jobs whose title names this work, in 22 states and Washington, DC. Updated Dec 29, 2026.**
+**58 open jobs whose title names this work, in 22 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -37,7 +37,6 @@ description: "59 open jobs whose title says Clinic RN, with the place and the pa
 | Providence | [Clinic RN - NEUROLOGY](https://nursingjobs.now/jobs/providence/clinic-rn-neurology?utm_source=github&utm_medium=rn-jobs-list) | Richland, WA | $39.19-$60.84/hr | Dec 11 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - Family Practice](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) | Appleton and Menasha, WI |  | Dec 11 |
 | Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 9 |
-| Saint Luke's Health System | [Registered Nurse - Primary Care Blue Springs](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-primary-care-blue-springs?utm_source=github&utm_medium=rn-jobs-list) | Blue Springs, MO |  | Dec 9 |
 | IU Health | [Registered Nurse - Ambulatory - EOHS - SCR - FT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-eohs-scr-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 8 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - Urgent Care - West Lafayette - PT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-west-lafayette-pt-days?utm_source=github&utm_medium=rn-jobs-list) | West Lafayette, IN |  | Dec 8 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Shawano, Appleton and 2 more, WI |  | Dec 1 |

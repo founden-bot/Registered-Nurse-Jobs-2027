@@ -1,11 +1,11 @@
 ---
 title: "Charge Nurse Jobs (2027)"
-description: "14 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
+description: "13 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Charge Nurse Jobs (2027)
 
-**14 open jobs whose title names this work, in 9 states. Updated Dec 29, 2026.**
+**13 open jobs whose title names this work, in 9 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,7 +14,6 @@ description: "14 open jobs whose title says Charge nurse, with the place and the
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Charge RN Pre & Post Op](https://nursingjobs.now/jobs/mercy/charge-rn-pre-post-op?utm_source=github&utm_medium=rn-jobs-list) | Joplin, MO |  | Dec 23 |
-| Mercy | [Charge RN - ICU Stepdown (3300) Days](https://nursingjobs.now/jobs/mercy/charge-rn-icu-stepdown-3300-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 18 |
 | LifePoint Health | [Charge (RN) Neuro Sciences](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-sciences?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
 | Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | Upson Regional Medical Center | [Charge Nurse](https://nursingjobs.now/jobs/upson-regional-medical-center/charge-nurse?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA |  | Nov 18 |
