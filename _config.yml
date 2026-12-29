@@ -1,0 +1,11 @@
+title: "Registered Nurse (RN) Jobs by State, 2027"
+description: "Registered nurse (RN) jobs in every US state, 2027, by state, specialty and hospital, with the pay each posting states. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Registered-Nurse-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

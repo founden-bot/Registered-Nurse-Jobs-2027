@@ -1,0 +1,21 @@
+---
+title: "RN Jobs in Gadsden, AL (2027)"
+description: "6 open registered nurse jobs in Gadsden, Alabama, with the pay each posting states. Updated every day."
+---
+
+# RN Jobs in Gadsden, AL (2027)
+
+**6 open registered nurse jobs in Gadsden, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/occupations/registered-nurse/alabama?utm_source=github&utm_medium=rn-jobs-list).
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[This list in Alabama](../states/alabama.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AL&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
+
+| Employer | Job | Pay in the posting | Posted on |
+|---|---|---|---|
+| Advantis Medical | [ICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/icu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,324-$3,146/wk | Dec 29 |
+| Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,618-$3,149/wk | Dec 29 |
+| Coast Medical Service | [RN: Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/coast-medical-service/rn-intensive-care-unit-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Coast Medical Service | [RN: Stepdown (PCU)](https://nursingjobs.now/jobs/coast-medical-service/rn-stepdown-pcu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Pulse Healthcare Services | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,367-$3,931/wk | Dec 29 |
