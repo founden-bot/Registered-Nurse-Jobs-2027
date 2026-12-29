@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in District of Columbia (2027)"
-description: "428 open registered nurse jobs in District of Columbia, at TotalMed, Prime Time Healthcare, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "428 open registered nurse jobs in District of Columbia, at Atlas MedStaff, Stone Harbor Staffing Group (Tidepoint), Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in District of Columbia (2027)

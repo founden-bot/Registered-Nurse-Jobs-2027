@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kentucky (2027)"
-description: "1,812 open registered nurse jobs in Kentucky, at Maxim Healthcare Services, UnitedHealth Group, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,812 open registered nurse jobs in Kentucky, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kentucky (2027)

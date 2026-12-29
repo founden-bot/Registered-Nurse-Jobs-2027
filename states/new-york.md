@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New York (2027)"
-description: "4,269 open registered nurse jobs in New York, at Rochester Regional Health, Glens Falls Hospital, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "4,269 open registered nurse jobs in New York, at Rochester Regional Health, UnitedHealth Group, Glens Falls Hospital and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New York (2027)

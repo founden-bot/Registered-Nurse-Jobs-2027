@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Florida (2027)"
-description: "7,130 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "7,130 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Florida (2027)

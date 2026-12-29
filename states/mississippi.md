@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Atlas MedStaff and others, with the pay each posting states. Updated every day."
+description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)

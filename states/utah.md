@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Utah (2027)"
-description: "389 open registered nurse jobs in Utah, at Nursa, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "389 open registered nurse jobs in Utah, at Lucid Staffing Solutions, Malone Healthcare, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Utah (2027)

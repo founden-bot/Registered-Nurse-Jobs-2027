@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Iowa (2027)"
-description: "2,044 open registered nurse jobs in Iowa, at TotalMed, OneStaff Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "2,044 open registered nurse jobs in Iowa, at Lucid Staffing Solutions, Pulse Healthcare Services, Sanford Health and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Iowa (2027)
