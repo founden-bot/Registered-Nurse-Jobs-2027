@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, Lucid Staffing Solutions, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, CHS (Community Health Systems), Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)

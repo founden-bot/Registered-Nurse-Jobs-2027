@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Virginia (2027)"
-description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Virginia (2027)

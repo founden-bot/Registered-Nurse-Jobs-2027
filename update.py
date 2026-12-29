@@ -38,6 +38,7 @@ LISTS = {
         "alert": "alert=registered-nurse%2Frole", "wages": ("What registered nurses earn, state by state", "/salaries/registered-nurse"),
         "guides": [
             ("Which specialties pay the most", "/highest-paying-nursing-specialties"),
+            ("Changing specialty? Jobs that train you for the OR, ICU or ER", "/paid-training-healthcare-jobs/nurses"),
             ("Sign-on bonuses compared, with what you pay back if you leave", "/sign-on-bonus-comparison"),
             ("The nurse license compact, state by state", "/nurse-compact-states"),
             ("Nurse interview questions, with answers", "/nurse-interview-questions"),
@@ -79,6 +80,7 @@ LISTS = {
         "before": "A CNA certificate is kept on one state's nurse aide registry, and most states let you move it to theirs. Many hospitals hire patient care technicians who are in nursing school or train them on the job, so read what the posting asks for.",
         "alert": "kind=nursing-assistants", "wages": ("What nursing assistants earn, state by state", "/salaries/certified-nursing-assistant"),
         "guides": [
+            ("No certificate yet? Employers that train you and pay you meanwhile", "/paid-training-healthcare-jobs/nursing-assistants"),
             ("Hospitals that hire nursing assistants", "/hospitals-hiring-cnas"),
             ("How to get your CNA certificate, state by state", "/cna-certification-by-state"),
             ("Free CNA practice test, with answers", "/cna-practice-test"),
@@ -105,7 +107,7 @@ LISTS = {
 OTHERS = [
     ("rn", None), ("np", None), ("travel-jobs", None), ("lpn", None), ("cna", None),
     (None, ("New grad nurse jobs and residencies", "2027-New-Grad-Nurse-Jobs")), (None, ("Nurse externships and student nurse jobs", "Summer-2027-Nurse-Externships")),
-    (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),
+    (None, ("Paid RN training programs (Periop 101, ICU, ER)", "RN-Specialty-Training-Programs-2027")), (None, ("Paid CNA training", "Paid-CNA-Training-by-State-2027")), (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),
 ]
 
 

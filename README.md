@@ -90,6 +90,7 @@ The counts are of the jobs on this list whose title names the work.
 
 - [What registered nurses earn, state by state](https://nursingjobs.now/salaries/registered-nurse?utm_source=github&utm_medium=rn-jobs-list)
 - [Which specialties pay the most](https://nursingjobs.now/highest-paying-nursing-specialties?utm_source=github&utm_medium=rn-jobs-list)
+- [Changing specialty? Jobs that train you for the OR, ICU or ER](https://nursingjobs.now/paid-training-healthcare-jobs/nurses?utm_source=github&utm_medium=rn-jobs-list)
 - [Sign-on bonuses compared, with what you pay back if you leave](https://nursingjobs.now/sign-on-bonus-comparison?utm_source=github&utm_medium=rn-jobs-list)
 - [The nurse license compact, state by state](https://nursingjobs.now/nurse-compact-states?utm_source=github&utm_medium=rn-jobs-list)
 - [Nurse interview questions, with answers](https://nursingjobs.now/nurse-interview-questions?utm_source=github&utm_medium=rn-jobs-list)
@@ -106,6 +107,8 @@ The counts are of the jobs on this list whose title names the work.
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
+- [Paid RN training programs (Periop 101, ICU, ER)](https://github.com/founden-bot/RN-Specialty-Training-Programs-2027)
+- [Paid CNA training](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 - [Remote nursing jobs](https://github.com/founden-bot/Remote-Nursing-Jobs)
 - [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events)
 
