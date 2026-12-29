@@ -30,7 +30,7 @@ description: "37 open registered nurse jobs in Oklahoma City, Oklahoma, with the
 | Mercy | [RN - ED / Part Time, 1p-1a (Edmond I-35)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-1p-1a-edmond-i-35?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 3 |
 | Mercy | [Registered Nurse (Non-Exempt) (10013N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 3 |
 | Mercy | [Resource RN - Registered Nurse - Interventional GI / Endoscopy](https://nursingjobs.now/jobs/mercy/resource-rn-registered-nurse-interventional-gi-endoscopy?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 3 |
-| Mercy | [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 2 |
+| Mercy | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 2 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 29 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,618-$3,149/wk | Dec 29 |
 | Gifted Healthcare | [Travel Case Management Registered Nurse (RN) job in Oklahoma City, OK - Oklahoma City, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-case-management-registered-nurse-rn-job-in-oklahoma-city-ok-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

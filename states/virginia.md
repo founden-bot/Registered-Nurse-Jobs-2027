@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Virginia (2027)"
-description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Virginia (2027)
@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Richmond](../cities/richmond-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (7), [Norfolk](../cities/norfolk-va.md) (6), [Roanoke](../cities/roanoke-va.md) (5), [Salem](../cities/salem-va.md) (5), [South Hill](../cities/south-hill-va.md) (5)
+By city: [Richmond](../cities/richmond-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (7), [Norfolk](../cities/norfolk-va.md) (6), [Roanoke](../cities/roanoke-va.md) (5), [Salem](../cities/salem-va.md) (5)
 
-**3,679 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.09 and $51.47, with $46.13 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/virginia?utm_source=github&utm_medium=rn-jobs-list).
+**3,679 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.09 and $51.47, with $46.13 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/virginia?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -52,7 +52,6 @@ By city: [Richmond](../cities/richmond-va.md) (12), [Chesapeake](../cities/chesa
 | UnitedHealth Group | [RN Hospice Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Williamsburg, VA | $75,620 - $113,430/year | Dec 1 |
 | Mary Washington Healthcare | [Registered Nurse (RN)-Cardiac Care-Full Time Nights](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-cardiac-care-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Stafford and Fredericksburg, VA | $36.26-$52.80/hr | Nov 30 |
 | Mary Washington Healthcare | [Registered Nurse (RN) - Observation - FT - Nights](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-observation-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Fredericksburg, VA | $40.59 - $51.65 Hourly | Nov 30 |
-| VCU Health | [Registered Nurse (RN) - Acute Care - Nights](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-acute-care-nights?utm_source=github&utm_medium=rn-jobs-list) | South Hill, VA | $34.00 - $49.50/hour | Nov 6 |
 | VCU Health | [Registered Nurse (RN) - ICU - Nights](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | South Hill, VA | $34.00 - $49.50/hour | Oct 5 |
 | Mary Washington Healthcare | [Registered Nurse (RN) - Staffing Office/Float Pool (ICU/Critical Care), Full Time, Nights](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-staffing-office-float-pool-icu-critical-care-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Fredericksburg, VA | $54.00 - $54.00/hour | Sep 3 |
 | Valor Healthcare | [Certified Occupational Health Registered Nurse](https://nursingjobs.now/jobs/valor-healthcare/certified-occupational-health-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Blackstone, VA |  | Jun 16 |

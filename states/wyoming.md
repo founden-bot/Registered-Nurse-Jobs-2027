@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wyoming (2027)"
-description: "274 open registered nurse jobs in Wyoming, at Advantis Medical, Atlas MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
+description: "274 open registered nurse jobs in Wyoming, at Coast Medical Service, Atlas MedStaff, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wyoming (2027)

@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 # Maxim Healthcare Services: registered nurse jobs (2027)
 
-**217 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**218 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,6 +13,11 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN Homecare - Indian Orchard](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-indian-orchard?utm_source=github&utm_medium=rn-jobs-list) | Ludlow, MA | $50-53/hr | Dec 29 |
+| [RN Homecare - NOC](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-noc?utm_source=github&utm_medium=rn-jobs-list) | Monterey, CA | $40 - $65 / per hour | Dec 29 |
+| [Registered Nurse - Ventilator Experience - Kissimmee](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-kissimmee?utm_source=github&utm_medium=rn-jobs-list) | Kissimmee, FL | $30 - $33 / per hour | Dec 29 |
+| [Registered Nurse - Ventilator Experience - Windermere](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-windermere?utm_source=github&utm_medium=rn-jobs-list) | Windermere, FL | $30 - $33 / per hour | Dec 29 |
+| [Registered Nurse -Bilingual (Portuguese) Orlando](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-bilingual-portuguese-orlando?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL | $30 - $33 / per hour | Dec 29 |
 | [Pediatric Home Health RN / 1.1 Patient Care](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-home-health-rn-1-1-patient-care?utm_source=github&utm_medium=rn-jobs-list) | Fort Lauderdale, FL | $25 - $28/hour | Dec 28 |
 | [RN - Akron Home Healthcare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-akron-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Ravenna, OH | $30 - $37 / per hour | Dec 28 |
 | [RN - Pediatric Home Health](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-home-health?utm_source=github&utm_medium=rn-jobs-list) | Winchester, KY | $30-$35/hr | Dec 28 |
@@ -158,8 +163,3 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [RN Homecare - $28/hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-28-hour?utm_source=github&utm_medium=rn-jobs-list) | Seward, NE | $28/hour | Dec 9 |
 | [RN Homecare - East Moline, IL](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-east-moline-il?utm_source=github&utm_medium=rn-jobs-list) | East Moline, IL | $ 35 - 38 / hour | Dec 9 |
 | [RN Homecare - Part Time Weekdays](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-part-time-weekdays?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 9 |
-| [RN Homecare and School Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-and-school-nursing?utm_source=github&utm_medium=rn-jobs-list) | Danville, KY | $29/hr | Dec 9 |
-| [RN Private Duty Nurse - Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nurse-weekends?utm_source=github&utm_medium=rn-jobs-list) | Cypress, CA | $50/hour | Dec 9 |
-| [Registered Nurse - Pediatric Home Health RN - Flexible Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-pediatric-home-health-rn-flexible-shifts?utm_source=github&utm_medium=rn-jobs-list) | Cleveland Heights, OH | $30 - $40 / per hour | Dec 9 |
-| [Full-Time Float RN - Home and School Care](https://nursingjobs.now/jobs/maxim-healthcare-services/full-time-float-rn-home-and-school-care?utm_source=github&utm_medium=rn-jobs-list) | Fairfax, VA | $50-$54/hour | Dec 8 |
-| [Home Health, Fallon RN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-rn?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV | $40 - $45/hour | Dec 8 |

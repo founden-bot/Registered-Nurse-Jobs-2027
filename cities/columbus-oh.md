@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Columbus, OH (2027)"
-description: "22 open registered nurse jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
+description: "21 open registered nurse jobs in Columbus, Ohio, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Columbus, OH (2027)
 
-**22 open registered nurse jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
+**21 open registered nurse jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,7 +13,6 @@ description: "22 open registered nurse jobs in Columbus, Ohio, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| OhioHealth | [Staff RN - Med Surg Tele](https://nursingjobs.now/jobs/ohiohealth/staff-rn-med-surg-tele?utm_source=github&utm_medium=rn-jobs-list) | $34.68 - $43.81 Per hour | Dec 18 |
 | OhioHealth | [Staff RN-Medical Surgical (Night Shift)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-medical-surgical-night-shift?utm_source=github&utm_medium=rn-jobs-list) | $34.68 - $43.81 Per hour | Dec 18 |
 | Maxim Healthcare Services | [RN Homecare weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekends?utm_source=github&utm_medium=rn-jobs-list) | $30-$45/hr | Dec 17 |
 | ARMStaffing | [Travel RN ER - Columbus, OH - $2364 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-columbus-oh-2364-est-wkly-columbus-oh?utm_source=github&utm_medium=rn-jobs-list) | $2364.8/wk | Dec 29 |

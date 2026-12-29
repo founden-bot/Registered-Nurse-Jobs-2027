@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Jersey (2027)"
-description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Virtua Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Jersey (2027)
@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Newark](../cities/newark-nj.md) (9), [New Brunswick](../cities/new-brunswick-nj.md) (5)
 
-**2,930 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $49.18 and $57.68, with $55.62 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-jersey?utm_source=github&utm_medium=rn-jobs-list).
+**2,930 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $49.18 and $57.68, with $55.62 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-jersey?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -29,8 +29,6 @@ By city: [Newark](../cities/newark-nj.md) (9), [New Brunswick](../cities/new-bru
 | Virtua Health | [Registered Nurse (RN), Home Health Care - Per Diem](https://nursingjobs.now/jobs/virtua-health/registered-nurse-rn-home-health-care-per-diem?utm_source=github&utm_medium=rn-jobs-list) | Marlton, NJ |  | Dec 8 |
 | Virtua Health | [Weekend Premium Registered Nurse (RN), Home Health - Part Time](https://nursingjobs.now/jobs/virtua-health/weekend-premium-registered-nurse-rn-home-health-part-time?utm_source=github&utm_medium=rn-jobs-list) | Marlton, NJ |  | Dec 2 |
 | RWJBarnabas Health | [Registered Nurse (RN) Cancer Ctr - Office Practice](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-cancer-ctr-office-practice?utm_source=github&utm_medium=rn-jobs-list) | Livingston Township, NJ | $47.85-$76.27/hr | Oct 30 |
-| Virtua Health | [Assistant Nurse Manager of Administrative Nursing Supervisors and Float Pool](https://nursingjobs.now/jobs/virtua-health/assistant-nurse-manager-of-administrative-nursing-supervisors-and-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Marlton, NJ |  | Sep 18 |
-| Virtua Health | [Registered Nurse, Med Surg Float Pool, Full-time Nights, Willingboro](https://nursingjobs.now/jobs/virtua-health/registered-nurse-med-surg-float-pool-full-time-nights-willingboro?utm_source=github&utm_medium=rn-jobs-list) | Willingboro Township, NJ |  | Jul 23 |
 | Gifted Healthcare | [Travel Local PICU Registered Nurse (RN) job in Newark, NJ - Newark, NJ](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-picu-registered-nurse-rn-job-in-newark-nj-newark-nj?utm_source=github&utm_medium=rn-jobs-list) | Newark, NJ |  | Dec 29 |
 | Gifted Healthcare | [Travel Local Stepdown Registered Nurse (RN) job in Somerville, NJ - Somerville, NJ](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-stepdown-registered-nurse-rn-job-in-somerville-nj-somerville-nj?utm_source=github&utm_medium=rn-jobs-list) | Somerville, NJ |  | Dec 29 |
 | Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Newark, NJ - Newark, NJ](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-newark-nj-newark-nj?utm_source=github&utm_medium=rn-jobs-list) | Newark, NJ |  | Dec 29 |

@@ -1,11 +1,11 @@
 ---
 title: "ICU Nurse Jobs (2027)"
-description: "180 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "178 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ICU Nurse Jobs (2027)
 
-**180 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
+**178 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -18,29 +18,25 @@ description: "180 open jobs whose title says ICU nurse, with the place and the p
 | Ochsner Health | [RN Critical Care- OLGMC ICU- Full Time](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-olgmc-icu-full-time?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Dec 28 |
 | Geisinger | [RN- Registered Nurse- ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
 | Providence | [RN - Cardiac ICU - Department Only](https://nursingjobs.now/jobs/providence/rn-cardiac-icu-department-only?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 23 |
-| Providence | [RN - ICU - Full time - Night](https://nursingjobs.now/jobs/providence/rn-icu-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 23 |
 | Saint Luke's Health System | [Registered Nurse - CVICU](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 23 |
 | Saint Luke's Health System | [Registered Nurse - ICU](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 23 |
 | CHRISTUS Health | [Registered Nurse - ICU General - Longview, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-general-longview-tx?utm_source=github&utm_medium=rn-jobs-list) | Longview, TX |  | Dec 22 |
 | CHRISTUS Health | [Registered Nurse - ICU Neurology - Tyler, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neurology-tyler-tx?utm_source=github&utm_medium=rn-jobs-list) | Tyler, TX |  | Dec 22 |
-| Providence | [RN - Intensive Care](https://nursingjobs.now/jobs/providence/rn-intensive-care?utm_source=github&utm_medium=rn-jobs-list) | Colville, WA | $41.99-$75.97/hr | Dec 22 |
 | Providence | [RN - SICU - FT Night](https://nursingjobs.now/jobs/providence/rn-sicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Dec 22 |
 | Mercy | [RN or Graduate Nurse Resident - ICU (FT, Nights)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-icu-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Cape Girardeau, MO |  | Dec 21 |
-| Providence | [RN - ICU - Part time - Night](https://nursingjobs.now/jobs/providence/rn-icu-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Fullerton, CA | $54.05-$83.9/hr | Dec 21 |
+| Providence | [Multi Campus Float Pool RN - Intensive Care Unit](https://nursingjobs.now/jobs/providence/multi-campus-float-pool-rn-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 21 |
 | CHRISTUS Health | [Registered Nurse - ICU Neurology - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neurology-san-antonio-tx?utm_source=github&utm_medium=rn-jobs-list) | San Antonio, TX |  | Dec 19 |
 | Providence | [RN - ICU - FT Night Shift](https://nursingjobs.now/jobs/providence/rn-icu-ft-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Eureka, CA | $56.25-$95/hr | Dec 18 |
 | Geisinger | [RN - Registered Nurse - Medical ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-medical-icu?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 17 |
-| Cone Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Greensboro and Burlington, NC |  | Dec 16 |
 | Mercy | [Registered Nurse - Critical Care Float Pool (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-critical-care-float-pool-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 16 |
 | Mercy | [Registered Nurse - Intensive Care Unit](https://nursingjobs.now/jobs/mercy/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 16 |
 | Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
 | Mercy | [Registered Nurse - Surgical ICU 7P](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-7p?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 15 |
+| Providence | [RN - Pediatric ICU](https://nursingjobs.now/jobs/providence/rn-pediatric-icu?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 15 |
 | Central Vermont Medical Center | [Registered Nurse - ICU](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 14 |
 | Mercy | [RN - ICU / Nights](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | Mercy | [Registered Nurse - Medical ICU Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 11 |
 | Saint Luke's Health System | [Registered Nurse - Critical Care - Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-critical-care-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 10 |
-| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
-| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care (Part Time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
 | LifePoint Health | [Registered Nurse (RN) Cardiovascular Intensive Care Unit (CVICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cardiovascular-intensive-care-unit-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 9 |
 | Ochsner Health | [Neuro ICU Staff RN](https://nursingjobs.now/jobs/ochsner-health/neuro-icu-staff-rn?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 9 |
 | Ochsner Health | [RN Cardiac ICU - OMC Jeff Hwy Full Time - Shift of Greatest Need](https://nursingjobs.now/jobs/ochsner-health/rn-cardiac-icu-omc-jeff-hwy-full-time-shift-of-greatest-need?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 9 |
@@ -52,14 +48,16 @@ description: "180 open jobs whose title says ICU nurse, with the place and the p
 | Rochester Regional Health | [Registered Nurse - Cardiothoracic ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiothoracic-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 9 |
 | Mercy | [RN ICU (Nights) - Full Time](https://nursingjobs.now/jobs/mercy/rn-icu-nights-full-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 8 |
 | CHRISTUS Health | [Registered Nurse - ICU CardioVascular - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-cardiovascular-shreveport-la?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA |  | Dec 7 |
+| Providence | [RN - ICU](https://nursingjobs.now/jobs/providence/rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Richland and Spokane, WA | $36.08-$84.68/hr | Dec 7 |
 | UVM Health | [Registered Nurse - Inpatient Medical Intensive Care Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-medical-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 7 |
-| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 4 |
+| Providence | [RN - Cardiac ICU](https://nursingjobs.now/jobs/providence/rn-cardiac-icu?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 5 |
 | Methodist Health System (Dallas) | [MSWT ICU PRN RN- Day Shift](https://nursingjobs.now/jobs/methodist-health-system-dallas/mswt-icu-prn-rn-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 4 |
 | Endeavor Health | [RN - Cardiac Neuro ICU (CNICU) - Days](https://nursingjobs.now/jobs/endeavor-health/rn-cardiac-neuro-icu-cnicu-days?utm_source=github&utm_medium=rn-jobs-list) | Naperville, IL | $37.25 - $57.74/hour | Dec 3 |
 | Endeavor Health | [RN - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Chicago, Evanston and 1 more, IL | $37.25 - $57.74/hour | Dec 3 |
 | Ochsner Health | [RN-Critical Care - OUHC ICU - Part Time (Days)](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-ouhc-icu-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Dec 3 |
 | Ochsner Health | [RN-Critical Care SMH Nights SMH ICU Full Time](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-smh-nights-smh-icu-full-time?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Dec 2 |
 | Ochsner Health | [RN-Critical Care - OMC Baton Rouge ICU - Full Time, Nights (7P-7A)](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-omc-baton-rouge-icu-full-time-nights-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA |  | Dec 1 |
+| Providence | [Acute Care RN - Cardiac ICU Night](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu-night?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 1 |
 | Methodist Health System (Dallas) | [Registered Nurse - FT - Days - Critical Care - Resource Float Pool](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-days-critical-care-resource-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 30 |
 | Endeavor Health | [RN - CVICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-cvicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 29 |
 | LifePoint Health | [Registered Nurse (RN) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-intensive-care-unit-micu?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 19 |
@@ -163,3 +161,5 @@ description: "180 open jobs whose title says ICU nurse, with the place and the p
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): PICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-picu?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT | $1,759-$3,426/wk | Dec 28 |
 | Malone Healthcare | [ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 28 |
 | Malone Healthcare | [PICU - RN](https://nursingjobs.now/jobs/malone-healthcare/picu-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,838-$2,958/wk | Dec 28 |
+| Mayo Clinic | [Registered Nurse - Medical ICU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Rochester, MN | $43.84-$66.84/hr | Dec 28 |
+| Nomad Health | [Travel Nurse - Surgical ICU (SICU) $2,123/wk - Shreveport, LA](https://nursingjobs.now/jobs/nomad-health/travel-nurse-surgical-icu-sicu-2-123-wk-shreveport-la?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA | $2123/wk | Dec 28 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "703 open registered nurse jobs in Montana, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "703 open registered nurse jobs in Montana, at Lucid Staffing Solutions, Coast Medical Service, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Ohio (2027)"
-description: "4,703 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "4,703 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Lucid Staffing Solutions, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Ohio (2027)
@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Ohio by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OH&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (22), [Cleveland](../cities/cleveland-oh.md) (9), [Dayton](../cities/dayton-oh.md) (8), [Cincinnati](../cities/cincinnati-oh.md) (5)
+By city: [Columbus](../cities/columbus-oh.md) (21), [Cleveland](../cities/cleveland-oh.md) (9), [Dayton](../cities/dayton-oh.md) (8), [Cincinnati](../cities/cincinnati-oh.md) (5)
 
-**4,703 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.50 and $41.00, with $39.25 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
+**4,703 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.50 and $41.00, with $39.25 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -41,7 +41,6 @@ By city: [Columbus](../cities/columbus-oh.md) (22), [Cleveland](../cities/clevel
 | Maxim Healthcare Services | [RN Homecare - Adult](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-adult?utm_source=github&utm_medium=rn-jobs-list) | Pickerington, OH | $30-$48/hr | Dec 22 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Wheelersburg and Circleville, OH | $27-$50/hr | Dec 21 |
 | Maxim Healthcare Services | [RN Homecare - Pediatric Days](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-pediatric-days?utm_source=github&utm_medium=rn-jobs-list) | Newark, OH | $30 - $40 / hour | Dec 18 |
-| OhioHealth | [Staff RN - Med Surg Tele](https://nursingjobs.now/jobs/ohiohealth/staff-rn-med-surg-tele?utm_source=github&utm_medium=rn-jobs-list) | Pickerington and Columbus, OH | $34.68 - $43.81 Per hour | Dec 18 |
 | OhioHealth | [Staff RN-Medical Surgical (Night Shift)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-medical-surgical-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Columbus, OH | $34.68 - $43.81 Per hour | Dec 18 |
 | Maxim Healthcare Services | [RN Homecare weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekends?utm_source=github&utm_medium=rn-jobs-list) | Columbus and Poland, OH | $30-$45/hr | Dec 17 |
 | Maxim Healthcare Services | [RN Homecare - Pediatric](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-pediatric?utm_source=github&utm_medium=rn-jobs-list) | Little Hocking, OH | $30 - $35 / per hour | Dec 16 |

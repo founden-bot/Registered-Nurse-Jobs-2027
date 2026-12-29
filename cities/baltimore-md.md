@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Baltimore, MD (2027)"
-description: "21 open registered nurse jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
+description: "20 open registered nurse jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Baltimore, MD (2027)
 
-**21 open registered nurse jobs in Baltimore, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
+**20 open registered nurse jobs in Baltimore, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,7 +13,6 @@ description: "21 open registered nurse jobs in Baltimore, Maryland, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Registered Nurse On-Call - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-on-call-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 2 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,618-$3,149/wk | Dec 29 |
 | Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Coast Medical Service | [RN: Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/coast-medical-service/rn-intensive-care-unit-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

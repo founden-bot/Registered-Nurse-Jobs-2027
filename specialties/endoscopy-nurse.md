@@ -1,11 +1,11 @@
 ---
 title: "Endo Nurse Jobs (2027)"
-description: "18 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
+description: "17 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Endo Nurse Jobs (2027)
 
-**18 open jobs whose title names this work, in 14 states. Updated Dec 29, 2026.**
+**17 open jobs whose title names this work, in 14 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -17,7 +17,6 @@ description: "18 open jobs whose title says Endo nurse, with the place and the p
 | Mercy | [RN - Registered Nurse - Inpatient/Outpatient Endoscopy](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-inpatient-outpatient-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | Mercy | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Providence | [Clinic RN - GI Liver and Pancreas Clinic](https://nursingjobs.now/jobs/providence/clinic-rn-gi-liver-and-pancreas-clinic?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $37.41-$58.08/hr | Dec 28 |
-| Providence | [Acute Care RN - Endoscopy](https://nursingjobs.now/jobs/providence/acute-care-rn-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $36.08-$79.03/hr | Dec 22 |
 | CHRISTUS Health | [Registered Nurse - Surg Endoscopy GI - Beaumont, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-surg-endoscopy-gi-beaumont-tx?utm_source=github&utm_medium=rn-jobs-list) | Beaumont, TX |  | Dec 18 |
 | CHRISTUS Health | [Registered Nurse - Surg Endoscopy GI - Corpus Christi, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-surg-endoscopy-gi-corpus-christi-tx?utm_source=github&utm_medium=rn-jobs-list) | Corpus Christi, TX |  | Dec 18 |
 | Endeavor Health | [Registered Nurse - GI Lab - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-gi-lab-days?utm_source=github&utm_medium=rn-jobs-list) | Evanston, Glenview and 2 more, IL | $37.25 - $57.74/hour | Dec 10 |

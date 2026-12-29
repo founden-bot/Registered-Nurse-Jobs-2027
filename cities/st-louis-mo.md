@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in St. Louis, MO (2027)"
-description: "28 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "29 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in St. Louis, MO (2027)
 
-**28 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**29 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -23,9 +23,10 @@ description: "28 open registered nurse jobs in St. Louis, Missouri, with the pay
 | Mercy | [Registered Nurse, RN, Ortho, FT, Nights, Weekend](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-ortho-ft-nights-weekend?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
 | UnitedHealth Group | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
 | Mercy | [Registered Nurse (RN) - Ob/Gyn, Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-ob-gyn-full-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 21 |
-| Mercy | [Graduate Nurse Resident (Non-Exempt)](https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [Interventional Care RN](https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Mercy | [Nurse Educator / Clinician - Diabetes - RN](https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
+| Mercy | [RN - Registered Nurse - St Louis Float Pool - Full-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-full-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
+| Mercy | [RN Clayton Clarkson Surgery Center](https://nursingjobs.now/jobs/mercy/rn-clayton-clarkson-surgery-center?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 29 |
 | Advantis Medical | [Telemetry Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/telemetry-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,469-$3,259/wk | Dec 29 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

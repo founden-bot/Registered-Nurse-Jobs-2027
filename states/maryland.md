@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)
@@ -11,16 +11,15 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Baltimore](../cities/baltimore-md.md) (21), [Elkton](../cities/elkton-md.md) (8), [Randallstown](../cities/randallstown-md.md) (5)
+By city: [Baltimore](../cities/baltimore-md.md) (20), [Elkton](../cities/elkton-md.md) (7), [Randallstown](../cities/randallstown-md.md) (5)
 
-**1,808 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
+**1,808 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Salisbury, MD | $30.83-$62.57/hr | Dec 28 |
 | ChristianaCare | [Registered Nurse (RN) - Surgical Specialty Unit - Full-Time Night Shift - 36 hours per week - Union Hospital - Maryland](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-specialty-unit-full-time-night-shift-36-hours-per-week-union?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 22 |
 | BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Forest Hill, Owings Mills and 16 more, MD |  | Dec 21 |
-| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | UnitedHealth Group | [Registered Nurse - Admission](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-admission?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $83,580 - $125,370/year | Dec 21 |
 | Maxim Healthcare Services | [RN Homecare - Weekend - Day Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekend-day-shifts?utm_source=github&utm_medium=rn-jobs-list) | Abingdon, MD |  | Dec 16 |
 | UnitedHealth Group | [Registered Nurse - Baltimore City (West side)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-baltimore-city-west-side?utm_source=github&utm_medium=rn-jobs-list) | Glen Burnie, MD | $38.09 - $57.13 hourly | Dec 16 |
@@ -28,10 +27,12 @@ By city: [Baltimore](../cities/baltimore-md.md) (21), [Elkton](../cities/elkton-
 | ChristianaCare | [Registered Nurse (RN) - Progressive Care Unit (PCU) - Part Time - Night Shift - 12 Hours Per Week - Union Hospital (Maryland)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-progressive-care-unit-pcu-part-time-night-shift-12-hours-per-week?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 15 |
 | UnitedHealth Group | [Registered Nurse - Baltimore County](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-baltimore-county?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $38.09 - $57.13 hourly | Dec 7 |
 | UnitedHealth Group | [Registered Nurse - Hospice - Weekends](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice-weekends?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $83,580 - $125,370/year | Dec 4 |
+| University of Maryland Medical System | [Registered Nurse (RN), NEST Fetal Monitoring Surveillance Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-nest-fetal-monitoring-surveillance-center?utm_source=github&utm_medium=rn-jobs-list) | Linthicum Heights, MD |  | Dec 4 |
 | ChristianaCare | [Registered Nurse (RN) Cecil Campus Float Pool part-time Night shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cecil-campus-float-pool-part-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 3 |
 | ChristianaCare | [Registered Nurse (RN) - Night Shift - Surgical Specialty Unit - Part-Time - 24 hours per week - Union Hospital - Maryland](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-night-shift-surgical-specialty-unit-part-time-24-hours-per-week-union?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Nov 30 |
-| BAYADA Home Health Care | [Registered Nurse On-Call - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-on-call-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Baltimore and Towson, MD |  | Nov 2 |
 | ChristianaCare | [Registered Nurse (RN) Cecil Campus Float Pool Part-time Weekends](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cecil-campus-float-pool-part-time-weekends?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Oct 27 |
+| University of Maryland Medical System | [Nursing Professional Development Practitioner I - Registered Nurse (Emergency Department)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/nursing-professional-development-practitioner-i-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Easton and Chestertown, MD | $42.64 - $64.00/hr | Sep 9 |
+| University of Maryland Medical System | [Administrative Supervisor (RN)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/administrative-supervisor-rn?utm_source=github&utm_medium=rn-jobs-list) | Easton, MD | $44.76 - $67.19/hr | Mar 26 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Baltimore, MD - Baltimore, MD](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-baltimore-md-baltimore-md?utm_source=github&utm_medium=rn-jobs-list) | Baltimore, MD |  | Dec 29 |
 | Gifted Healthcare | [Travel Oncology Registered Nurse (RN) job in Baltimore, MD - Baltimore, MD](https://nursingjobs.now/jobs/gifted-healthcare/travel-oncology-registered-nurse-rn-job-in-baltimore-md-baltimore-md?utm_source=github&utm_medium=rn-jobs-list) | Baltimore, MD |  | Dec 29 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Baltimore, MD | $2,422-$3,588/wk | Dec 29 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Mexico (2027)"
-description: "1,149 open registered nurse jobs in New Mexico, at CHRISTUS Health, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,149 open registered nurse jobs in New Mexico, at CHRISTUS Health, Lucid Staffing Solutions, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Mexico (2027)

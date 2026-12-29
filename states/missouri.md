@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Missouri (2027)"
-description: "3,420 open registered nurse jobs in Missouri, at Mercy, Saint Luke's Health System, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "3,420 open registered nurse jobs in Missouri, at Saint Luke's Health System, Mercy, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missouri (2027)
@@ -11,9 +11,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Kansas City](../cities/kansas-city-mo.md) (29), [St. Louis](../cities/st-louis-mo.md) (28), [Lee's Summit](../cities/lee-s-summit-mo.md) (13), [Springfield](../cities/springfield-mo.md) (12)
+By city: [Kansas City](../cities/kansas-city-mo.md) (29), [St. Louis](../cities/st-louis-mo.md) (29), [Lee's Summit](../cities/lee-s-summit-mo.md) (13), [Springfield](../cities/springfield-mo.md) (12)
 
-**3,420 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 111 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**3,420 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 110 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -39,7 +39,6 @@ By city: [Kansas City](../cities/kansas-city-mo.md) (29), [St. Louis](../cities/
 | Mercy | [Primary Care Nurse RN or LPN - Mercy Clinic Old Tesson](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-or-lpn-mercy-clinic-old-tesson?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Mercy | [Registered Nurse, RN, Ortho, FT, Nights, Weekend](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-ortho-ft-nights-weekend?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
-| Mercy | [RN - Cardiac Telemetry - Full Time - Nights](https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Mercy | [RN - ED - Full Time (11am-11pm)](https://nursingjobs.now/jobs/mercy/rn-ed-full-time-11am-11pm?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Mercy | [RN - ED - Part Time- Mids (1pm-1:30am)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Mercy | [RN - Interventional Care Unit Part Time](https://nursingjobs.now/jobs/mercy/rn-interventional-care-unit-part-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
@@ -51,13 +50,13 @@ By city: [Kansas City](../cities/kansas-city-mo.md) (29), [St. Louis](../cities/
 | Mercy | [RN Peds](https://nursingjobs.now/jobs/mercy/rn-peds?utm_source=github&utm_medium=rn-jobs-list) | Joplin, MO |  | Dec 21 |
 | Saint Luke's Health System | [Registered Nurse - Primary Care](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-primary-care?utm_source=github&utm_medium=rn-jobs-list) | Independence, MO |  | Dec 21 |
 | UnitedHealth Group | [Part-Time Registered Nurse Poplar Bluff, MO](https://nursingjobs.now/jobs/unitedhealth-group/part-time-registered-nurse-poplar-bluff-mo?utm_source=github&utm_medium=rn-jobs-list) | Poplar Bluff, MO | $30.83 - $46.25 hourly | Dec 21 |
-| The University of Kansas Health System | [Patient Companion - Nursing Resource Office](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/patient-companion-nursing-resource-office?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| Mercy | [Graduate Nurse Resident (Non-Exempt)](https://nursingjobs.now/jobs/mercy/graduate-nurse-resident-non-exempt?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | Mercy | [Interventional Care RN](https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | Mercy | [IP Skin, Wound, & Ostomy Registered Nurse (Nights)](https://nursingjobs.now/jobs/mercy/ip-skin-wound-ostomy-registered-nurse-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 18 |
 | Mercy | [Nurse Educator / Clinician - Diabetes - RN](https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | Mercy | [Registered Nurse Inpatient Skin, Wound & Ostomy Team (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-inpatient-skin-wound-ostomy-team-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 18 |
 | Mercy | [Registered Nurse (RN) – Cardiovascular Pre-Op - Part-Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-cardiovascular-pre-op-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 18 |
+| Mercy | [RN Clayton Clarkson Surgery Center](https://nursingjobs.now/jobs/mercy/rn-clayton-clarkson-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
+| Mercy | [RN - Registered Nurse - St Louis Float Pool - Full-Time](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-st-louis-float-pool-full-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | Saint Luke's Health System | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 18 |
 | Saint Luke's Health System | [Registered Nurse - LDRP Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-ldrp-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 18 |
 | Saint Luke's Health System | [Registered Nurse - NICU Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-nicu-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 18 |

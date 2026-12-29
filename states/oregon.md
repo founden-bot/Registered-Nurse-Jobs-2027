@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oregon (2027)"
-description: "1,347 open registered nurse jobs in Oregon, at Providence, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,347 open registered nurse jobs in Oregon, at Providence, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oregon (2027)
@@ -11,47 +11,40 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (33), [Medford](../cities/medford-or.md) (11), [Salem](../cities/salem-or.md) (6), [Corvallis](../cities/corvallis-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (28), [Medford](../cities/medford-or.md) (9), [Salem](../cities/salem-or.md) (6), [Corvallis](../cities/corvallis-or.md) (5)
 
-**1,347 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.58 and $71.86, with $67.79 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
+**1,347 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.58 and $71.86, with $67.79 in the middle. The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Salem, Portland and 3 more, OR |  | Dec 29 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Eugene, Salem and 1 more, OR | $30.83-$62.57/hr | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR |  | Dec 28 |
-| Providence | [RN - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Milwaukie, Portland and 1 more, OR | $36.08-$105.50/hr | Dec 25 |
-| Providence | [Senior Infusion RN - Infusion](https://nursingjobs.now/jobs/providence/senior-infusion-rn-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 24 |
 | Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Oregon City and Newberg, OR | $36.08-$80.78/hr | Dec 24 |
 | Providence | [Acute Care RN](https://nursingjobs.now/jobs/providence/acute-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $41.79-$84.50/hr | Dec 24 |
-| Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $42.89-$93.51/hr | Dec 23 |
 | Providence | [RN - Cardiac ICU - Department Only](https://nursingjobs.now/jobs/providence/rn-cardiac-icu-department-only?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 23 |
-| Providence | [Acute Care Resident RN](https://nursingjobs.now/jobs/providence/acute-care-resident-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 23 |
 | Providence | [Clinical Program Coordinator RN](https://nursingjobs.now/jobs/providence/clinical-program-coordinator-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $53.19-$82.58/hr | Dec 23 |
 | Providence | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 23 |
 | Providence | [Clinic RN](https://nursingjobs.now/jobs/providence/clinic-rn?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $37.41-$60.84/hr | Dec 23 |
-| Providence | [RN Supervisor - Long Term Care](https://nursingjobs.now/jobs/providence/rn-supervisor-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 22 |
 | Providence | [RN - NICU](https://nursingjobs.now/jobs/providence/rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $36.08-$84.68/hr | Dec 22 |
 | UnitedHealth Group | [Hospice RN Nurse](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-nurse?utm_source=github&utm_medium=rn-jobs-list) | Roseburg, OR | $100,000 - $114,400/year | Dec 22 |
 | UnitedHealth Group | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Clackamas, OR |  | Dec 22 |
 | Providence | [Care Manager RN](https://nursingjobs.now/jobs/providence/care-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$84.50/hr | Dec 21 |
-| Providence | [Clinic RN - Urology](https://nursingjobs.now/jobs/providence/clinic-rn-urology?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $39.19-$65.27/hr | Dec 21 |
-| Providence | [VAD Coordinator RN](https://nursingjobs.now/jobs/providence/vad-coordinator-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $53.19-$82.58/hr | Dec 19 |
-| Providence | [RN - Medical Telemetry 2W Full Time with Multiple Shifts](https://nursingjobs.now/jobs/providence/rn-medical-telemetry-2w-full-time-with-multiple-shifts?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $53.41-$80.45/hr | Dec 18 |
 | Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $38.09-$93.51/hr | Dec 17 |
 | Providence | [RN - Emergency Services Full Time with Multiple Shifts](https://nursingjobs.now/jobs/providence/rn-emergency-services-full-time-with-multiple-shifts?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $53.41-$80.45/hr | Dec 17 |
-| Providence | [Oncology Nurse Navigator RN - Breast Cancer Program](https://nursingjobs.now/jobs/providence/oncology-nurse-navigator-rn-breast-cancer-program?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 17 |
 | Providence | [RN Psych Adult](https://nursingjobs.now/jobs/providence/rn-psych-adult?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 17 |
-| Providence | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $45.04-$94.06/hr | Dec 17 |
-| Providence | [RN - Cardiology](https://nursingjobs.now/jobs/providence/rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 16 |
-| Providence | [RN - Medical Surgical 0.9 Night](https://nursingjobs.now/jobs/providence/rn-medical-surgical-0-9-night?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 16 |
 | Providence | [Navigator RN - Shared Infusion](https://nursingjobs.now/jobs/providence/navigator-rn-shared-infusion?utm_source=github&utm_medium=rn-jobs-list) | Newberg, OR | $50.14-$77.83/hr | Dec 15 |
 | Providence | [Clinic RN - Full Time](https://nursingjobs.now/jobs/providence/clinic-rn-full-time?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $39.19-$60.84/hr | Dec 15 |
 | Providence | [RN - IV Therapy](https://nursingjobs.now/jobs/providence/rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 14 |
-| Providence | [Clinic RN - Primary Care](https://nursingjobs.now/jobs/providence/clinic-rn-primary-care?utm_source=github&utm_medium=rn-jobs-list) | Hillsboro, OR | $37.41-$65.27/hr | Dec 12 |
 | Providence | [RN - Orthopedics](https://nursingjobs.now/jobs/providence/rn-orthopedics?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.69-$94.06/hr | Dec 11 |
 | Providence | [Quality Assurance RN](https://nursingjobs.now/jobs/providence/quality-assurance-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 11 |
-| Providence | [Acute Care RN - Arrhythmia](https://nursingjobs.now/jobs/providence/acute-care-rn-arrhythmia?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 11 |
+| Providence | [Advanced Specialty Staff RN-Medical Forensics](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-medical-forensics?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 8 |
+| Providence | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 8 |
+| Providence | [RN Coordinator - Infusion](https://nursingjobs.now/jobs/providence/rn-coordinator-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 1 |
+| Providence | [Acute Care RN - Cardiac ICU Night](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu-night?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 1 |
+| Providence | [Clinic RN - General Cardiology](https://nursingjobs.now/jobs/providence/clinic-rn-general-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Newberg, OR | $42.04-$65.27/hr | Nov 25 |
+| Providence | [Acute Care Fellow RN - Medical Surgical](https://nursingjobs.now/jobs/providence/acute-care-fellow-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Nov 18 |
+| Providence | [RN - LVAD Cardiac Transplant](https://nursingjobs.now/jobs/providence/rn-lvad-cardiac-transplant?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Nov 5 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $2,422-$3,588/wk | Dec 29 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Hermiston, Medford and 1 more, OR | $2,424-$4,064/wk | Dec 29 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Portland and Medford, OR | $2,418-$3,788/wk | Dec 29 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Florida (2027)"
-description: "7,130 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "7,130 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Florida (2027)
@@ -17,6 +17,9 @@ By city: [Inverness](../cities/inverness-fl.md) (10), [Ocala](../cities/ocala-fl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [Registered Nurse -Bilingual (Portuguese) Orlando](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-bilingual-portuguese-orlando?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL | $30 - $33 / per hour | Dec 29 |
+| Maxim Healthcare Services | [Registered Nurse - Ventilator Experience - Kissimmee](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-kissimmee?utm_source=github&utm_medium=rn-jobs-list) | Kissimmee, FL | $30 - $33 / per hour | Dec 29 |
+| Maxim Healthcare Services | [Registered Nurse - Ventilator Experience - Windermere](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-windermere?utm_source=github&utm_medium=rn-jobs-list) | Windermere, FL | $30 - $33 / per hour | Dec 29 |
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Daytona Beach, Panama City and 7 more, FL |  | Dec 29 |
 | Maxim Healthcare Services | [Pediatric Home Health RN / 1.1 Patient Care](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-home-health-rn-1-1-patient-care?utm_source=github&utm_medium=rn-jobs-list) | Fort Lauderdale, FL | $25 - $28/hour | Dec 28 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Altamonte Springs and Port Charlotte, FL | $30.83-$62.57/hr | Dec 28 |
@@ -74,9 +77,6 @@ By city: [Inverness](../cities/inverness-fl.md) (10), [Ocala](../cities/ocala-fl
 | ARMStaffing | [Travel RN CVICU - Inverness, FL - $1686 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1686-est-wkly-inverness-fl?utm_source=github&utm_medium=rn-jobs-list) | Inverness, FL | $1686.8/wk | Dec 29 |
 | ARMStaffing | [Travel RN CVICU - Inverness, FL - $1695 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1695-est-wkly-inverness-fl?utm_source=github&utm_medium=rn-jobs-list) | Inverness, FL | $1695.55/wk | Dec 29 |
 | ARMStaffing | [Travel RN CVICU - Inverness, FL - $1812 Est. Wkly - Inverness, FL](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-inverness-fl-1812-est-wkly-inverness-fl?utm_source=github&utm_medium=rn-jobs-list) | Inverness, FL | $1812.8/wk | Dec 29 |
-| Maxim Healthcare Services | [Registered Nurse -Bilingual (Portuguese) Orlando](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-bilingual-portuguese-orlando?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL | $30 - $33 / per hour | Dec 29 |
-| Maxim Healthcare Services | [Registered Nurse - Ventilator Experience - Kissimmee](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-kissimmee?utm_source=github&utm_medium=rn-jobs-list) | Kissimmee, FL | $30 - $33 / per hour | Dec 29 |
-| Maxim Healthcare Services | [Registered Nurse - Ventilator Experience - Windermere](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-ventilator-experience-windermere?utm_source=github&utm_medium=rn-jobs-list) | Windermere, FL | $30 - $33 / per hour | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Sebring, Vero Beach and 18 more, FL | $1,367-$3,931/wk | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Melbourne, FL | $1,472-$4,049/wk | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PCU - 5E Cardiac Med Unit](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-pcu-5e-cardiac-med-unit?utm_source=github&utm_medium=rn-jobs-list) | Fort Myers, FL | $2,046-$2,296/wk | Dec 29 |

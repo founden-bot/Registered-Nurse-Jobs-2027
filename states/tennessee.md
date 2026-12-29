@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Memphis](../cities/memphis-tn.md) (27), [Nashville](../cities/nashville-tn.md) (14), [Columbia](../cities/columbia-tn.md) (8), [Athens](../cities/athens-tn.md) (7), [Clarksville](../cities/clarksville-tn.md) (6), [Knoxville](../cities/knoxville-tn.md) (5)
 
-**2,764 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.02 and $50.45, with $46.30 in the middle. The 99 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/tennessee?utm_source=github&utm_medium=rn-jobs-list).
+**2,764 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.02 and $50.45, with $46.30 in the middle. The 97 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/tennessee?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -24,7 +24,6 @@ By city: [Memphis](../cities/memphis-tn.md) (27), [Nashville](../cities/nashvill
 | UnitedHealth Group | [Full-Time Registered Nurse Cookeville, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-cookeville-tn?utm_source=github&utm_medium=rn-jobs-list) | Cookeville, TN | $34.46 - $51.69 hourly | Dec 28 |
 | UnitedHealth Group | [Registered Nurse RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Cordova, TN |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse - RN (Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Cordova and Franklin, TN | $32.65-$51.69/hr | Dec 28 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Gallatin, Winchester and 1 more, TN |  | Dec 27 |
 | UnitedHealth Group | [Hospice RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Nashville and Kimball, TN |  | Dec 23 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Kingsport, TN |  | Dec 23 |
 | UnitedHealth Group | [RN Hospice Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Kingsport, TN | $36.35 to $54.55 per hour | Dec 23 |
@@ -34,7 +33,6 @@ By city: [Memphis](../cities/memphis-tn.md) (27), [Nashville](../cities/nashvill
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Morristown and Mountain City, TN | $27-$50/hr | Dec 21 |
 | UnitedHealth Group | [Full-Time Registered Nurse Winchester, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-winchester-tn?utm_source=github&utm_medium=rn-jobs-list) | Winchester, TN | $32.65 - $48.97 hourly | Dec 21 |
 | UnitedHealth Group | [Registered Nurse (Wednesday - Saturday)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-wednesday-saturday?utm_source=github&utm_medium=rn-jobs-list) | Nashville, TN | $70,832 - $106,248/year | Dec 18 |
-| LifePoint Health | [Registered Nurse (RN) Long Term Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Etowah, TN |  | Dec 17 |
 | UnitedHealth Group | [Home Health Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/home-health-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dyersburg, TN | $32.65-$51.69/hr | Dec 17 |
 | UnitedHealth Group | [Registered Nurse - 7 on 7 off - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-7-on-7-off-hospice?utm_source=github&utm_medium=rn-jobs-list) | Cordova, TN | $70,832 - $106,248/year | Dec 15 |
 | Baptist Memorial Health Care | [RN Med Surg 2 North Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-2-north-days?utm_source=github&utm_medium=rn-jobs-list) | Collierville, TN |  | Dec 14 |

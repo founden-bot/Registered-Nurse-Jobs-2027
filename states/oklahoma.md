@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oklahoma (2027)"
-description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma (2027)
@@ -48,9 +48,9 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/
 | Mercy | [Registered Nurse (Non-Exempt) (10013N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-10013n?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
 | Mercy | [Resource RN - Registered Nurse - Interventional GI / Endoscopy](https://nursingjobs.now/jobs/mercy/resource-rn-registered-nurse-interventional-gi-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
 | Mercy | [RN - ED / Part Time, 1p-1a (Edmond I-35)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-1p-1a-edmond-i-35?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 3 |
+| Mercy | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
 | Mercy | [Registered Nurse 5th Floor Med/Surg - Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-5th-floor-med-surg-full-time?utm_source=github&utm_medium=rn-jobs-list) | Ardmore, OK |  | Dec 2 |
 | Mercy | [Registered Nurse - Inpatient Physical Rehab - Part Time](https://nursingjobs.now/jobs/mercy/registered-nurse-inpatient-physical-rehab-part-time?utm_source=github&utm_medium=rn-jobs-list) | Ardmore, OK |  | Dec 2 |
-| Mercy | [RN Circulator - Registered Nurse - Main Operating Room - Weekends](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room-weekends?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
 | Gifted Healthcare | [Travel Case Management Registered Nurse (RN) job in Oklahoma City, OK - Oklahoma City, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-case-management-registered-nurse-rn-job-in-oklahoma-city-ok-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Lawton, OK - Lawton, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-lawton-ok-lawton-ok?utm_source=github&utm_medium=rn-jobs-list) | Lawton, OK |  | Dec 29 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Oklahoma City, OK - Oklahoma City, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-oklahoma-city-ok-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |

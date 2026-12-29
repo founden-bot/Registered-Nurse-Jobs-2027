@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Trustaff, with the pay each posting 
 
 # Trustaff: registered nurse jobs (2027)
 
-**54 open registered nurse jobs at Trustaff, from its own job site. Updated Dec 29, 2026.** [Trustaff on NursingJobs.Now](https://nursingjobs.now/employers/trustaff?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**55 open registered nurse jobs at Trustaff, from its own job site. Updated Dec 29, 2026.** [Trustaff on NursingJobs.Now](https://nursingjobs.now/employers/trustaff?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -22,6 +22,7 @@ description: "Open registered nurse jobs at Trustaff, with the pay each posting 
 | [Travel Behavioral Health - Adolescent RN - Corvallis, OR](https://nursingjobs.now/jobs/trustaff/travel-behavioral-health-adolescent-rn-corvallis-or?utm_source=github&utm_medium=rn-jobs-list) | Corvallis, OR | $2,211/wk | Dec 28 |
 | [Travel Behavioral Health - Adult RN - Mason City, IA](https://nursingjobs.now/jobs/trustaff/travel-behavioral-health-adult-rn-mason-city-ia?utm_source=github&utm_medium=rn-jobs-list) | Mason City, IA | $2,053-$2,148/wk | Dec 28 |
 | [Travel Cath Lab RN - Sioux Falls, SD](https://nursingjobs.now/jobs/trustaff/travel-cath-lab-rn-sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $3,533/wk | Dec 28 |
+| [Travel Clinic/Office Nurse - Greensboro, NC](https://nursingjobs.now/jobs/trustaff/travel-clinic-office-nurse-greensboro-nc?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC | $2,118/wk | Dec 28 |
 | [Travel Emergency Room RN - Brunswick, ME](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-brunswick-me?utm_source=github&utm_medium=rn-jobs-list) | Brunswick, ME | $2,241/wk | Dec 28 |
 | [Travel Emergency Room RN - Chicago, IL](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-chicago-il?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $1,924-$2,127/wk | Dec 28 |
 | [Travel Emergency Room RN - Coos Bay, OR](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-coos-bay-or?utm_source=github&utm_medium=rn-jobs-list) | Coos Bay, OR | $2,307/wk | Dec 28 |

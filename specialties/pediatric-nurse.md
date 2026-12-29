@@ -1,11 +1,11 @@
 ---
 title: "Peds Nurse Jobs (2027)"
-description: "37 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "35 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Peds Nurse Jobs (2027)
 
-**37 open jobs whose title names this work, in 23 states. Updated Dec 29, 2026.**
+**35 open jobs whose title names this work, in 22 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -23,7 +23,6 @@ description: "37 open jobs whose title says Peds nurse, with the place and the p
 | Maxim Healthcare Services | [RN - Pediatric Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Corbin, KY | $29-$42/hr | Dec 21 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric & Adult Home](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list) | Escondido, CA | $ 38 / per hour | Dec 21 |
 | Mercy | [RN Peds](https://nursingjobs.now/jobs/mercy/rn-peds?utm_source=github&utm_medium=rn-jobs-list) | Joplin, MO |  | Dec 21 |
-| Providence | [RN - Pediatrics](https://nursingjobs.now/jobs/providence/rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 21 |
 | Rochester Regional Health | [Registered Nurse - Inpatient Pediatric - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-pediatric-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
 | IU Health | [Registered Nurse-Pediatric-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-pediatric-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 18 |
 | Maxim Healthcare Services | [Overnight Pediatric RN](https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-pediatric-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler, AZ | $40 - $42 per hour | Dec 18 |
@@ -32,7 +31,6 @@ description: "37 open jobs whose title says Peds nurse, with the place and the p
 | Maxim Healthcare Services | [RN - Pediatric Care](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-care?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN | $37 - $39 / per hour | Dec 15 |
 | Maxim Healthcare Services | [Pediatric RN Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-weekends?utm_source=github&utm_medium=rn-jobs-list) | Sunnyvale, CA | $40 - $45 / per hour | Dec 10 |
 | Maxim Healthcare Services | [RN 1x1 Skilled Nursing - Pediatrics](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1x1-skilled-nursing-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Harrodsburg, KY | $29/hr | Dec 10 |
-| BAYADA Home Health Care | [RN - Pediatrics - Days and Overnights](https://nursingjobs.now/jobs/bayada/rn-pediatrics-days-and-overnights?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $41-$43/hour | Dec 8 |
 | Maxim Healthcare Services | [RN - Pediatric Private-duty Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-private-duty-nurse?utm_source=github&utm_medium=rn-jobs-list) | Ogden, Lehi and 2 more, UT |  | Dec 8 |
 | Maxim Healthcare Services | [Pediatric RN Chicago](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-chicago?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $40/hour | Dec 7 |
 | Maxim Healthcare Services | [Pediatric Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Rockford, IL | $35 - $38 / HR | Dec 5 |

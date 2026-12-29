@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Iowa (2027)"
-description: "2,044 open registered nurse jobs in Iowa, at Advantis Medical, AMN Healthcare, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "2,044 open registered nurse jobs in Iowa, at Lucid Staffing Solutions, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Iowa (2027)
@@ -13,7 +13,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Des Moines](../cities/des-moines-ia.md) (9), [Mason City](../cities/mason-city-ia.md) (8), [Ottumwa](../cities/ottumwa-ia.md) (7)
 
-**2,044 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.50 and $46.76, with $40.75 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/iowa?utm_source=github&utm_medium=rn-jobs-list).
+**2,044 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.50 and $46.76, with $40.75 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/iowa?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -21,8 +21,6 @@ By city: [Des Moines](../cities/des-moines-ia.md) (9), [Mason City](../cities/ma
 | Maxim Healthcare Services | [RN Homecare - $38/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-38-hour?utm_source=github&utm_medium=rn-jobs-list) | Glenwood, Shell Rock and 9 more, IA | $38 / hour | Dec 23 |
 | Sanford Health | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=rn-jobs-list) | George, Algona and 3 more, IA | $32-$48/hr | Dec 18 |
 | Maxim Healthcare Services | [RN Homecare- Davenport](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-davenport?utm_source=github&utm_medium=rn-jobs-list) | Davenport, IA | $ 50 - 55 / hour | Dec 16 |
-| Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Med Surg](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Estherville, IA | $25.00 - $49.50/hour | Nov 24 |
-| Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Spencer Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-spencer-clinic?utm_source=github&utm_medium=rn-jobs-list) | Spencer, IA | $22.50 - $44.25/hour | Nov 23 |
 | Sanford Health | [RN - Clinical Care Leader - FT - Days](https://nursingjobs.now/jobs/sanford-health/rn-clinical-care-leader-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Waukon, IA | $36.50 - $55.00/hour | Nov 18 |
 | Sanford Health | [Rn - Registered Nurse - FT - St Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-st-nights?utm_source=github&utm_medium=rn-jobs-list) | Waukon, IA | $32.00 - $48.00/hour | Oct 8 |
 | ChildServe | [RN/LPN - Group Respite - Weekend Nights (PRN)](https://nursingjobs.now/jobs/childserve/rn-lpn-group-respite-weekend-nights-prn?utm_source=github&utm_medium=rn-jobs-list) | Johnston, IA |  | Apr 29 |

@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at OneStaff Medical, with the pay each 
 
 # OneStaff Medical: registered nurse jobs (2027)
 
-**72 open registered nurse jobs at OneStaff Medical, from its own job site. Updated Dec 29, 2026.** [OneStaff Medical on NursingJobs.Now](https://nursingjobs.now/employers/onestaff-medical?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**74 open registered nurse jobs at OneStaff Medical, from its own job site. Updated Dec 29, 2026.** [OneStaff Medical on NursingJobs.Now](https://nursingjobs.now/employers/onestaff-medical?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -24,6 +24,7 @@ description: "Open registered nurse jobs at OneStaff Medical, with the pay each 
 | [Travel Registered Nurse RN Progressive Care Unit PCU - Columbus, OH](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-progressive-care-unit-pcu-columbus-oh?utm_source=github&utm_medium=rn-jobs-list) | Columbus, OH | $1,489-$2,223/wk | Dec 29 |
 | [Travel Registered Nurse RN Psychiatric - Corvallis, OR](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-psychiatric-corvallis-or?utm_source=github&utm_medium=rn-jobs-list) | Corvallis, OR | $1576.55/wk | Dec 29 |
 | [Travel Registered Nurse RN Telemetry - Santa Rosa, CA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-santa-rosa-ca?utm_source=github&utm_medium=rn-jobs-list) | Santa Rosa, CA | $1,888-$2,709/wk | Dec 29 |
+| [Travel Registered Nurse RN Ambulatory Care - Greensboro, NC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-ambulatory-care-greensboro-nc?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC | $1874.83/wk | Dec 28 |
 | [Travel Registered Nurse RN Case Manager - Oklahoma City, OK](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-case-manager-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK | $2,039-$2,264/wk | Dec 28 |
 | [Travel Registered Nurse RN Cath Lab - Wenatchee, WA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-cath-lab-wenatchee-wa?utm_source=github&utm_medium=rn-jobs-list) | Wenatchee, WA | $3161.05/wk | Dec 28 |
 | [Travel Registered Nurse RN Clinic - Meridian, ID](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-clinic-meridian-id?utm_source=github&utm_medium=rn-jobs-list) | Meridian, ID | $2399.66/wk | Dec 28 |
@@ -64,6 +65,7 @@ description: "Open registered nurse jobs at OneStaff Medical, with the pay each 
 | [Travel Registered Nurse RN OR Scrub & Circulate - Watertown, NY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-or-scrub-circulate-watertown-ny?utm_source=github&utm_medium=rn-jobs-list) | Watertown, NY | $2,003-$2,519/wk | Dec 28 |
 | [Travel Registered Nurse RN Oncology - Baltimore, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-baltimore-md?utm_source=github&utm_medium=rn-jobs-list) | Baltimore, MD | $1,925-$2,170/wk | Dec 28 |
 | [Travel Registered Nurse RN Pediatric Intensive Care Unit PICU - Marietta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatric-intensive-care-unit-picu-marietta-ga?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA | $1514.75/wk | Dec 28 |
+| [Travel Registered Nurse RN Progressive Care Unit PCU - Burlington, NC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-progressive-care-unit-pcu-burlington-nc?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC | $1809.38/wk | Dec 28 |
 | [Travel Registered Nurse RN Progressive Care Unit PCU - Lebanon, NH](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-progressive-care-unit-pcu-lebanon-nh?utm_source=github&utm_medium=rn-jobs-list) | Lebanon, NH | $3,034-$3,185/wk | Dec 28 |
 | [Travel Registered Nurse RN Progressive Care Unit PCU - Natchez, MS](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-progressive-care-unit-pcu-natchez-ms?utm_source=github&utm_medium=rn-jobs-list) | Natchez, MS | $1591.54/wk | Dec 28 |
 | [Travel Registered Nurse RN Psychiatric - Kealakekua, HI](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-psychiatric-kealakekua-hi?utm_source=github&utm_medium=rn-jobs-list) | Kealakekua, HI | $1721.56/wk | Dec 28 |

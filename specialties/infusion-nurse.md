@@ -5,7 +5,7 @@ description: "34 open jobs whose title says Infusion nurse, with the place and t
 
 # Infusion Nurse Jobs (2027)
 
-**34 open jobs whose title names this work, in 23 states and Washington, DC. Updated Dec 29, 2026.**
+**34 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,16 +13,16 @@ description: "34 open jobs whose title says Infusion nurse, with the place and t
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [Senior Infusion RN - Infusion](https://nursingjobs.now/jobs/providence/senior-infusion-rn-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 24 |
 | UnitedHealth Group | [Registered Nurse - Home Infusion - Phoenix West Valley](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-infusion-phoenix-west-valley?utm_source=github&utm_medium=rn-jobs-list) | Phoenix, AZ | $29.00 to $52.00 per hour | Dec 24 |
 | UVM Health | [Registered Nurse - Ambulatory Infusion Center](https://nursingjobs.now/jobs/uvm-health/registered-nurse-ambulatory-infusion-center?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | UnitedHealth Group | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Fishkill and Mount Kisco, NY | $29.00 - $52.00 per hour | Dec 21 |
 | Rochester Regional Health | [Registered Nurse - Oncology Infusion - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-oncology-infusion-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
 | Geisinger | [RN - Registered Nurse - Infusion](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 18 |
 | Geisinger | [RN - Registered Nurse Regional - Vascular Access Team](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-regional-vascular-access-team?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 17 |
-| IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Paoli, IN |  | Dec 15 |
 | UVM Health | [Registered Nurse - Vascular Access](https://nursingjobs.now/jobs/uvm-health/registered-nurse-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 15 |
 | Providence | [RN - IV Therapy](https://nursingjobs.now/jobs/providence/rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 14 |
+| Providence | [Infusion RN - Infusion](https://nursingjobs.now/jobs/providence/infusion-rn-infusion?utm_source=github&utm_medium=rn-jobs-list) | Tukwila and Renton, WA | $49.31-$76.56/hr | Dec 7 |
+| Providence | [RN Coordinator - Infusion](https://nursingjobs.now/jobs/providence/rn-coordinator-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 1 |
 | LifePoint Health | [Registered Nurse (RN) PICC Vascular Access](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-picc-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
 | CHRISTUS Health | [Registered Nurse Chemotherapy Infusion - Specialty Oncology Radiation Clinic - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/registered-nurse-chemotherapy-infusion-specialty-oncology-radiation-clinic-alamogordo-nm?utm_source=github&utm_medium=rn-jobs-list) | Alamogordo, NM |  | Nov 17 |
 | Central Vermont Medical Center | [Registered Nurse - Oncology Infusion](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-oncology-infusion?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Oct 6 |

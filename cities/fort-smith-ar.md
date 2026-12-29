@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Fort Smith, AR (2027)"
-description: "23 open registered nurse jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
+description: "22 open registered nurse jobs in Fort Smith, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Fort Smith, AR (2027)
 
-**23 open registered nurse jobs in Fort Smith, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
+**22 open registered nurse jobs in Fort Smith, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -32,7 +32,6 @@ description: "23 open registered nurse jobs in Fort Smith, Arkansas, with the pa
 | Mercy | [Registered Nurse - Med Tele (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
 | Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
 | Mercy | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
-| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
 | Advantis Medical | [Telemetry Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/telemetry-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,469-$3,259/wk | Dec 29 |
 | CHS (Community Health Systems) | [Remote Ambulatory Telephone Nurse - RN - Patient Access Center](https://nursingjobs.now/jobs/chs-community-health-systems/remote-ambulatory-telephone-nurse-rn-patient-access-center?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |

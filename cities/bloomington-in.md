@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Bloomington, IN (2027)"
-description: "8 open registered nurse jobs in Bloomington, Indiana, with the pay each posting states. Updated every day."
+description: "10 open registered nurse jobs in Bloomington, Indiana, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Bloomington, IN (2027)
 
-**8 open registered nurse jobs in Bloomington, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/occupations/registered-nurse/indiana?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Bloomington, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/occupations/registered-nurse/indiana?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -21,3 +21,5 @@ description: "8 open registered nurse jobs in Bloomington, Indiana, with the pay
 | IU Health | [Registered Nurse - Pre Admission Testing Clinic](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-admission-testing-clinic?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 15 |
 | IU Health | [RN - Educator](https://nursingjobs.now/jobs/iu-health/rn-educator?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 14 |
 | IU Health | [Clinical Nurse-Navigator](https://nursingjobs.now/jobs/iu-health/clinical-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
+| IU Health | [Registered Nurse - Ambulatory - EOHS - SCR - FT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-eohs-scr-ft-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
+| IU Health | [Registered Nurse - 4E Acuity Adaptable (FT/Days)](https://nursingjobs.now/jobs/iu-health/registered-nurse-4e-acuity-adaptable-ft-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 7 |

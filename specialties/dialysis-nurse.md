@@ -1,11 +1,11 @@
 ---
 title: "Dialysis Nurse Jobs (2027)"
-description: "15 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
+description: "14 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Dialysis Nurse Jobs (2027)
 
-**15 open jobs whose title names this work, in 11 states. Updated Dec 29, 2026.**
+**14 open jobs whose title names this work, in 11 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,7 +14,6 @@ description: "15 open jobs whose title says Dialysis nurse, with the place and t
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | CHRISTUS Health | [Registered Nurse Dialysis - Hemodialysis - Texarkana, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-dialysis-hemodialysis-texarkana-tx?utm_source=github&utm_medium=rn-jobs-list) | Texarkana, TX |  | Dec 16 |
-| Avera Health | [Registered Nurse (RN) / Dialysis](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Milbank, Yankton and 3 more, SD | $33-$60.50/hr | Nov 24 |
 | UVM Health | [Registered Nurse- Inpatient Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Oct 26 |
 | UVM Health | [Registered Nurse- Berlin Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-berlin-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Barre, VT | $39.42 - $64.62/hour | Jan 8, 2026 |
 | UVM Health | [Registered Nurse- Newport Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-newport-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Newport, VT | $38.27 - $61.54/hour | Sep 19, 2025 |

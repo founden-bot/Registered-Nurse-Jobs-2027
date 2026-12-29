@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at LifePoint Health, with the pay each 
 
 # LifePoint Health: registered nurse jobs (2027)
 
-**60 open registered nurse jobs at LifePoint Health, from its own job site. Updated Dec 29, 2026.** [LifePoint Health on NursingJobs.Now](https://nursingjobs.now/employers/lifepoint-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**56 open registered nurse jobs at LifePoint Health, from its own job site. Updated Dec 29, 2026.** [LifePoint Health on NursingJobs.Now](https://nursingjobs.now/employers/lifepoint-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -27,10 +27,7 @@ description: "Open registered nurse jobs at LifePoint Health, with the pay each 
 | [Charge (RN) Neuro Sciences](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-sciences?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
 | [Registered Nurse (RN) - Electrophysiology (EP)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-electrophysiology-ep?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Dec 17 |
 | [Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
-| [Registered Nurse (RN) Long Term Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Etowah, TN |  | Dec 17 |
-| [Registered Nurse (RN) Post Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-post-surgical?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
 | [Registered Nurse - RN - Emergency](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista and Lake Havasu City, AZ |  | Dec 17 |
-| [Registered Nurse (RN) Emergency Department (ED)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 16 |
 | [Registered Nurse (RN), Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Wilson and Hickory, NC |  | Dec 16 |
 | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Clyde, Sylva and 1 more, NC |  | Dec 10 |
 | [Registered Nurse (RN) Cardiovascular Intensive Care Unit (CVICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cardiovascular-intensive-care-unit-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 9 |
@@ -44,13 +41,11 @@ description: "Open registered nurse jobs at LifePoint Health, with the pay each 
 | [Registered Nurse (RN) Operating Room (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-or?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
 | [Registered Nurse (RN) Operating Room Circulator (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-circulator-or?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
 | [Registered Nurse (RN) PICC Vascular Access](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-picc-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
-| [Charge (RN) Neuro Surgical](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-surgical?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 23 |
 | [Registered Nurse (RN) Neuro Science](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-neuro-science?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 23 |
 | [Registered Nurse - RN - Intermediate Medical Care - IMC](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-intermediate-medical-care-imc?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 23 |
 | [Registered Nurse - RN - Medical-Surgical-Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 23 |
 | [Registered Nurse (RN) - Behavioral Health (BH)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health-bh?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 20 |
 | [Registered Nurse (RN) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-intensive-care-unit-micu?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 19 |
-| [Registered Nurse, Medical-Surgical (2nd Medical)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-2nd-medical?utm_source=github&utm_medium=rn-jobs-list) | Rutherfordton, NC |  | Nov 19 |
 | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Clyde, NC |  | Nov 18 |
 | [Registered Nurse (RN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Roaring Spring and Johnstown, PA |  | Nov 17 |
 | [Registered Nurse (RN) Operating Room (OR) Neurosurgery Coordinator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-or-neurosurgery-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 17 |
@@ -65,6 +60,7 @@ description: "Open registered nurse jobs at LifePoint Health, with the pay each 
 | [Registered Nurse - RN - CVICU Educator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cvicu-educator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Oct 7 |
 | [Registered Nurse (RN) Clinic-Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Athens, TN |  | Oct 1 |
 | [Registered Nurse (RN) - Progressive Care (PCU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-progressive-care-pcu?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Sep 28 |
+| [Registered Nurse (RN) PCU/Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pcu-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Clyde, NC |  | Sep 18 |
 | [Registered Nurse (RN) - (Step Down/Neuro/Med-Surg)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-step-down-neuro-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Sep 17 |
 | [Registered Nurse (RN) - Transitional Care Unit](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-transitional-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Sep 1 |
 | [Registered Nurse - RN - Surgery - Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Aug 24 |

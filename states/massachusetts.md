@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Dana-Farber Cancer Institute and others, with the pay each posting states. Updated every day."
+description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)
@@ -17,6 +17,8 @@ By city: [Worcester](../cities/worcester-ma.md) (12), [Boston](../cities/boston-
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Chicopee, Hampden and 2 more, MA |  | Dec 29 |
+| Maxim Healthcare Services | [RN Homecare - Indian Orchard](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-indian-orchard?utm_source=github&utm_medium=rn-jobs-list) | Ludlow, MA | $50-53/hr | Dec 29 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Medford, North Andover and 12 more, MA |  | Dec 28 |
 | DaVita | [Registered Nurse RN](https://nursingjobs.now/jobs/davita/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Fitchburg, MA |  | Dec 28 |
 | Maxim Healthcare Services | [RN Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Plymouth, MA | $30-$54/hr | Dec 28 |
@@ -84,8 +86,6 @@ By city: [Worcester](../cities/worcester-ma.md) (12), [Boston](../cities/boston-
 | Malone Healthcare | [Neuro ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/neuro-icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Burlington and Boston, MA |  | Dec 29 |
 | Supplemental Health Care | [Travel Transplant Registered Nurse - Worcester, MA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-transplant-registered-nurse-worcester-ma?utm_source=github&utm_medium=rn-jobs-list) | Worcester, MA | $2095-$2325/wk | Dec 29 |
 | Supplemental Health Care | [Travel Pediatric Emergency Room Registered Nurse - Boston, MA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-pediatric-emergency-room-registered-nurse-boston-ma?utm_source=github&utm_medium=rn-jobs-list) | Boston, MA | $2390-$2680/wk | Dec 29 |
-| Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Chicopee, Hampden and 2 more, MA |  | Dec 29 |
-| Maxim Healthcare Services | [RN Homecare - Indian Orchard](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-indian-orchard?utm_source=github&utm_medium=rn-jobs-list) | Ludlow, MA | $50-53/hr | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | South Weymouth, Beverly and 16 more, MA | $1,367-$3,931/wk | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Beverly, MA | $1,472-$4,049/wk | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - MS/Tele - Float Pool](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-ms-tele-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Winchester, Milton and 2 more, MA | $2,067-$2,945/wk | Dec 29 |

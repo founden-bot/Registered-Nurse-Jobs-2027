@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Louisiana (2027)"
-description: "1,630 open registered nurse jobs in Louisiana, at CHRISTUS Health, Ochsner Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "1,630 open registered nurse jobs in Louisiana, at Ochsner Health, CHRISTUS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Louisiana (2027)

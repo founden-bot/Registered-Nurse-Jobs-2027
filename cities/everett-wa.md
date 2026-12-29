@@ -13,8 +13,8 @@ description: "5 open registered nurse jobs in Everett, Washington, with the pay 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Providence | [RN - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | $36.08-$105.50/hr | Dec 25 |
-| Providence | [RN - Float](https://nursingjobs.now/jobs/providence/rn-float?utm_source=github&utm_medium=rn-jobs-list) | $51.55-$105.5/hr | Dec 24 |
-| Providence | [Assistant Nurse Manager - Medical Surgical](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | $62.9-$99.31/hr | Dec 21 |
 | UnitedHealth Group | [Medical Behavioral RN Case Manager - Field](https://nursingjobs.now/jobs/unitedhealth-group/medical-behavioral-rn-case-manager-field?utm_source=github&utm_medium=rn-jobs-list) | $60,200 - $107,400/year | Dec 21 |
 | UnitedHealth Group | [RN Senior Advantage Clinic](https://nursingjobs.now/jobs/unitedhealth-group/rn-senior-advantage-clinic?utm_source=github&utm_medium=rn-jobs-list) | $29.00 to $52.00 per hour | Dec 18 |
+| Providence | [RN - Surgery Services](https://nursingjobs.now/jobs/providence/rn-surgery-services?utm_source=github&utm_medium=rn-jobs-list) | $51.55-$105.5/hr | Dec 12 |
+| Providence | [RN - Observation Care NOC](https://nursingjobs.now/jobs/providence/rn-observation-care-noc?utm_source=github&utm_medium=rn-jobs-list) | $51.55-$105.5/hr | Dec 7 |
+| Providence | [Supervisor Clinic RN - Cardiology](https://nursingjobs.now/jobs/providence/supervisor-clinic-rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | $55.45-$86.08/hr | Dec 4 |

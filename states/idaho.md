@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "517 open registered nurse jobs in Idaho, at Life Care Centers of America, Advantis Medical, Atlas MedStaff and others, with the pay each posting states. Updated every day."
+description: "517 open registered nurse jobs in Idaho, at Lucid Staffing Solutions, Coast Medical Service, Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)
@@ -11,18 +11,16 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=ID&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boise](../cities/boise-id.md) (9), [Twin Falls](../cities/twin-falls-id.md) (7), [Lewiston](../cities/lewiston-id.md) (6), [Meridian](../cities/meridian-id.md) (6), [Nampa](../cities/nampa-id.md) (6), [Pocatello](../cities/pocatello-id.md) (5)
+By city: [Boise](../cities/boise-id.md) (9), [Twin Falls](../cities/twin-falls-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Nampa](../cities/nampa-id.md) (6), [Lewiston](../cities/lewiston-id.md) (5), [Pocatello](../cities/pocatello-id.md) (5)
 
-**517 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.50 and $52.63, with $47.40 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
+**517 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.50 and $52.63, with $47.40 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, Boise and 3 more, ID |  | Dec 29 |
 | Life Care Centers of America | [RN Registered Nurse $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, ID |  | Dec 28 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Fruitland, Nampa and 1 more, ID |  | Dec 28 |
-| Life Care Centers of America | [Care Manager (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/care-manager-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewiston and Post Falls, ID |  | Dec 24 |
 | UnitedHealth Group | [Registered Nurse -Sun Valley/Ketchum (Idaho Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-sun-valley-ketchum-idaho-home-health?utm_source=github&utm_medium=rn-jobs-list) | Ketchum, ID | $30.82 - $68.03 hourly | Dec 16 |
-| Life Care Centers of America | [Registered Nurse (RN) Supervisor /Admissions Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/registered-nurse-rn-supervisor-admissions-nurse?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, ID | $44.5-$51.64/hr | Dec 8 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Pocatello, ID | $2,422-$3,588/wk | Dec 29 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Idaho Falls, ID | $2,418-$3,788/wk | Dec 29 |
 | TotalMed | [Travel RN - Intensive Care (ICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-intensive-care-icu?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, ID | $2,402-$4,041/wk | Dec 29 |

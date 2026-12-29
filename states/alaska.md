@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "590 open registered nurse jobs in Alaska, at Providence, Advantis Medical, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "590 open registered nurse jobs in Alaska, at Providence, Coast Medical Service, Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)

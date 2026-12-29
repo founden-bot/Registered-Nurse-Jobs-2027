@@ -1,11 +1,11 @@
 ---
 title: "L&D Nurse Jobs (2027)"
-description: "62 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
+description: "65 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # L&D Nurse Jobs (2027)
 
-**62 open jobs whose title names this work, in 43 states and Washington, DC. Updated Dec 29, 2026.**
+**65 open jobs whose title names this work, in 43 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,21 +13,19 @@ description: "62 open jobs whose title says L&D nurse, with the place and the pa
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [RN - Labor and Delivery Full Time Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Torrance, CA | $57.80-$87.29/hr | Dec 24 |
 | CHRISTUS Health | [Registered Nurse - Labor and Delivery - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-labor-and-delivery-lake-charles-la?utm_source=github&utm_medium=rn-jobs-list) | Lake Charles, LA |  | Dec 23 |
 | Mercy | [RN – Family Birthplace (Labor & Delivery) – Nights / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-family-birthplace-labor-delivery-nights-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 23 |
-| Providence | [RN - Family Childbirth Center (LDRP)](https://nursingjobs.now/jobs/providence/rn-family-childbirth-center-ldrp?utm_source=github&utm_medium=rn-jobs-list) | Edmonds, WA | $50.82-$90.77/hr | Dec 23 |
 | CHRISTUS Health | [Registered Nurse - Labor and Delivery - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-labor-and-delivery-san-antonio-tx?utm_source=github&utm_medium=rn-jobs-list) | San Antonio, TX |  | Dec 22 |
 | Geisinger | [RN - Registered Nurse Part- Time - Childbirth Center](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-part-time-childbirth-center?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 18 |
 | Saint Luke's Health System | [Registered Nurse - LDRP Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-ldrp-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 18 |
 | Saint Luke's Health System | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lee's Summit, MO |  | Dec 18 |
 | LifePoint Health | [Registered Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
 | Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $38.09-$93.51/hr | Dec 17 |
-| Providence | [RN - Labor and Delivery FT Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 17 |
 | Rochester Regional Health | [Registered Nurse - Labor and Delivery - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-labor-and-delivery-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $38.67-$53.47/hr | Dec 16 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Labor and Delivery](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 10 |
-| IU Health | [Registered Nurse- LDRP](https://nursingjobs.now/jobs/iu-health/registered-nurse-ldrp?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 9 |
+| Providence | [RN - Obstetrics - Full Time Night](https://nursingjobs.now/jobs/providence/rn-obstetrics-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 9 |
 | UVM Health | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/uvm-health/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 3 |
+| Mercy | [Nurse Resident - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 2 |
 | Cone Health | [Labor and Delivery WEO Nightshift RN - 8,000 Sign On](https://nursingjobs.now/jobs/cone-health/labor-and-delivery-weo-nightshift-rn-8-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Nov 25 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Obstetrics/Snuggery](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-obstetrics-snuggery?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Nov 25 |
 | Cone Health | [Labor and Delivery RN - 8,000 Sign On](https://nursingjobs.now/jobs/cone-health/labor-and-delivery-rn-8-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Nov 24 |
@@ -36,6 +34,11 @@ description: "62 open jobs whose title says L&D nurse, with the place and the pa
 | Springfield Clinic | [RN/LPN - OB 1st](https://nursingjobs.now/jobs/springfield-clinic/rn-lpn-ob-1st?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $30.76-$46.14/hr | Nov 13 |
 | CHRISTUS Health | [Registered Nurse - Specialty OB GYN - Santa Fe, NM](https://nursingjobs.now/jobs/christus-health/registered-nurse-specialty-ob-gyn-santa-fe-nm?utm_source=github&utm_medium=rn-jobs-list) | Santa Fe, NM |  | Nov 12 |
 | LifePoint Health | [Registered Nurse - RN - L&D - WCS](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-l-d-wcs?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 12 |
+| Providence | [RN - Labor and Delivery Full Time Night](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Sep 24 |
+| Cone Health | [ARMC Labor & Delivery RN - Weekend Option Nights](https://nursingjobs.now/jobs/cone-health/armc-labor-delivery-rn-weekend-option-nights?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Aug 27 |
+| Cone Health | [Women's and Children's L&D Float Registered Nurse - 8,000 Sign On Bonus](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse-8-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Aug 12 |
+| Cone Health | [ARMC Labor & Delivery Registered Nurse - Per Diem](https://nursingjobs.now/jobs/cone-health/armc-labor-delivery-registered-nurse-per-diem?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Jul 17 |
+| Cone Health | [Women's and Children's L&D Float Registered Nurse](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | May 11 |
 | ARMStaffing | [Travel RN L&D - Lewistown, MT - $2717 Est. Wkly - Lewistown, MT](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-lewistown-mt-2717-est-wkly-lewistown-mt?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, MT | $2717.8/wk | Dec 29 |
 | ARMStaffing | [Travel RN L&D - Salt Lake City, UT - $2204 Est. Wkly - Salt Lake City, UT](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-salt-lake-city-ut-2204-est-wkly-salt-lake-city-ut?utm_source=github&utm_medium=rn-jobs-list) | Salt Lake City, UT | $2204.8/wk | Dec 29 |
 | Adventist Health | [RN - Labor and Delivery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-labor-and-delivery-per-diem-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Bakersfield, CA | $49.6-$73.64/hr | Dec 29 |

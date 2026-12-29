@@ -1,11 +1,11 @@
 ---
 title: "Cath Lab Nurse Jobs (2027)"
-description: "47 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "44 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Cath Lab Nurse Jobs (2027)
 
-**47 open jobs whose title names this work, in 25 states and Washington, DC. Updated Dec 29, 2026.**
+**44 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,16 +14,12 @@ description: "47 open jobs whose title says Cath lab nurse, with the place and t
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Registered Nurse (RN) - Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Hickory and Concord, NC |  | Dec 28 |
-| ChristianaCare | [Registered Nurse (RN) - Cardiac Cath Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
-| Providence | [RN - Cath Lab Full Time Day](https://nursingjobs.now/jobs/providence/rn-cath-lab-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 24 |
 | Mercy | [RN - Interventional Care Unit Part Time](https://nursingjobs.now/jobs/mercy/rn-interventional-care-unit-part-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | CHRISTUS Health | [Registered Nurse - Cardiology Cath - Mount Pleasant, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-cardiology-cath-mount-pleasant-tx?utm_source=github&utm_medium=rn-jobs-list) | Mount Pleasant, TX |  | Dec 18 |
 | Geisinger | [RN - Registered Nurse - Cardiac Catherization](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-cardiac-catherization?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 18 |
 | Mercy | [Interventional Care RN](https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | UVM Health | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/uvm-health/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |
-| Wellstar Health System | [Registered Nurse (RN) Cath Lab -Columbia County- FT Days](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-cath-lab-columbia-county-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Grovetown, GA |  | Dec 17 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Interventional Radiology](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 10 |
-| IU Health | [Registered Nurse- Cardiac Cath Lab](https://nursingjobs.now/jobs/iu-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 10 |
 | Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 10 |
 | Intermountain Health | [Registered Nurse Cardiac Cath Lab](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Brighton, CO | $43.09 - $66.47/hour | Dec 8 |
 | Intermountain Health | [Registered Nurse Cardiac Cath Lab $20,000 Sign On Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiac-cath-lab-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Brighton, CO | $43.09 - $66.47/hour | Dec 8 |
@@ -60,3 +56,4 @@ description: "47 open jobs whose title says Cath lab nurse, with the place and t
 | Trustaff | [Travel Interventional Radiology RN - Philadelphia, PA](https://nursingjobs.now/jobs/trustaff/travel-interventional-radiology-rn-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | Philadelphia, PA | $2,695/wk | Dec 28 |
 | UChicago Medicine | [Special Procedures Nurse - CCD 5th Prep & Recovery, Hyde Park, Full-Time Days](https://nursingjobs.now/jobs/uchicago-medicine/special-procedures-nurse-ccd-5th-prep-recovery-hyde-park-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $40.95-$76.94/hr | Dec 28 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-washington-dc?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $2272.31-$2539.64/wk | Dec 27 |
+| ChristianaCare | [Registered Nurse (RN) - Cardiac Cath Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, Coast Medical Service, Moments Hospice and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)
@@ -13,16 +13,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Minneapolis](../cities/minneapolis-mn.md) (10), [Brainerd](../cities/brainerd-mn.md) (8), [Maple Grove](../cities/maple-grove-mn.md) (5), [Robbinsdale](../cities/robbinsdale-mn.md) (5), [Shakopee](../cities/shakopee-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
 
-**1,594 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.75 and $58.58, with $51.15 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
+**1,594 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.75 and $58.58, with $51.15 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [In-Home Nurse (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Farmington, MN | $38-$50/hr | Dec 24 |
-| Avera Health | [Registered Nurse (RN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Marshall and Granite Falls, MN |  | Dec 15 |
 | Sanford Health | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73-$63.85/hr | Dec 7 |
 | Sanford Health | [RN - Woodland - Full-time - Straight Weekends, Night shift](https://nursingjobs.now/jobs/sanford-health/rn-woodland-full-time-straight-weekends-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Dec 3 |
 | Sanford Health | [RN - Woodland - Part-time Nights, Every other weekend](https://nursingjobs.now/jobs/sanford-health/rn-woodland-part-time-nights-every-other-weekend?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 30 |
-| Avera Health | [Registered Nurse (RN) / Medical Surgical Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Marshall, MN | $39.43-$62.99/hr | Nov 24 |
 | Sanford Health | [RN - Woodland - Straight Weekends - Part Time Nights](https://nursingjobs.now/jobs/sanford-health/rn-woodland-straight-weekends-part-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 17 |
 | Sanford Health | [RN - Full-time Evenings](https://nursingjobs.now/jobs/sanford-health/rn-full-time-evenings?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 10 |
 | Sanford Health | [RN - Registered Nurse - FT - Day Shift](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 10 |

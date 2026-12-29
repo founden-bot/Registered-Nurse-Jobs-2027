@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "772 open registered nurse jobs in South Dakota, at Avera Health, Sanford Health, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "772 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
@@ -11,23 +11,17 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Rapid City](../cities/rapid-city-sd.md) (14), [Chamberlain](../cities/chamberlain-sd.md) (6), [Mitchell](../cities/mitchell-sd.md) (6), [Aberdeen](../cities/aberdeen-sd.md) (5)
+By city: [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Rapid City](../cities/rapid-city-sd.md) (14), [Chamberlain](../cities/chamberlain-sd.md) (6), [Aberdeen](../cities/aberdeen-sd.md) (5)
 
-**772 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.00 and $41.25, with $40.00 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
+**772 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.00 and $41.25, with $40.00 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Avera Health | [Registered Nurse (RN) / Med/Surg](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Miller, Tyndall and 7 more, SD |  | Dec 23 |
 | Sanford Health | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=rn-jobs-list) | De Smet and Tyndall, SD | $32-$48/hr | Dec 18 |
-| Avera Health | [Registered Nurse Coordinator (RN) / Med Surg Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-coordinator-rn-med-surg-unit?utm_source=github&utm_medium=rn-jobs-list) | Gettysburg, SD | $35.00 - $52.50/hour | Dec 17 |
 | Sanford Health | [RN - Registered Nurse - Tyndall - PT - Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-tyndall-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 16 |
-| Avera Health | [Registered Nurse (RN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, Parkston and 2 more, SD |  | Dec 15 |
 | Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=rn-jobs-list) | Mitchell and Aberdeen, SD | $33-$49.50/hr | Dec 15 |
-| Avera Health | [Registered Nurse (RN) Supervisor / Family Medicine and Urgent Care Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-family-medicine-and-urgent-care-clinic?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, SD |  | Dec 15 |
 | Sanford Health | [RN - Tyndall - FT - Straight Nights](https://nursingjobs.now/jobs/sanford-health/rn-tyndall-ft-straight-nights?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 11 |
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
-| Avera Health | [Registered Nurse (RN) / Dialysis](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Milbank, Yankton and 3 more, SD | $33-$60.50/hr | Nov 24 |
-| Avera Health | [Registered Nurse (RN) / Emergency Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-emergency-unit?utm_source=github&utm_medium=rn-jobs-list) | Yankton and Mitchell, SD | $33.00 - $49.50/hour | Nov 24 |
 | Sanford Health | [RN - Medical Cardiopulmonary & Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Oct 30 |
 | Monument Health | [Inpatient RN - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/inpatient-rn-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $35.00 - $43.75/hour | Oct 1 |
 | Sanford Health | [RN - Registered Nurse - Orthopedics & Neurology - Rotating](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-orthopedics-neurology-rotating?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Aug 25 |

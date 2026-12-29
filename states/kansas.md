@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,573 open registered nurse jobs in Kansas, at Mercy, Saint Luke's Health System, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,573 open registered nurse jobs in Kansas, at Mercy, Saint Luke's Health System, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)

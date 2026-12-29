@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in California (2027)"
-description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in California (2027)
@@ -11,55 +11,53 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in California by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Los Angeles](../cities/los-angeles-ca.md) (8), [Apple Valley](../cities/apple-valley-ca.md) (7), [Eureka](../cities/eureka-ca.md) (6), [Tracy](../cities/tracy-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (5), [Mission Viejo](../cities/mission-viejo-ca.md) (5), [Santa Monica](../cities/santa-monica-ca.md) (5), [Santa Rosa](../cities/santa-rosa-ca.md) (5)
+By city: [Apple Valley](../cities/apple-valley-ca.md) (6), [Los Angeles](../cities/los-angeles-ca.md) (6), [Mission Viejo](../cities/mission-viejo-ca.md) (6), [Santa Rosa](../cities/santa-rosa-ca.md) (6), [Tracy](../cities/tracy-ca.md) (6), [Bakersfield](../cities/bakersfield-ca.md) (5)
 
-**6,880 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.67 and $78.50, with $68.97 in the middle. The 84 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
+**6,880 open in California. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $61.67 and $78.50, with $68.97 in the middle. The 82 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Monterey, Paso Robles and 1 more, CA |  | Dec 29 |
-| Providence | [RN - Operating Room - Full Time](https://nursingjobs.now/jobs/providence/rn-operating-room-full-time?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles and Apple Valley, CA | $52.47-$85.55/hr | Dec 28 |
-| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles and Santa Monica, CA | $57.28-$88.92/hr | Dec 28 |
+| Maxim Healthcare Services | [RN Homecare - NOC](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-noc?utm_source=github&utm_medium=rn-jobs-list) | Monterey, CA | $40 - $65 / per hour | Dec 29 |
+| Providence | [Care Manager RN - Internal Medicine](https://nursingjobs.now/jobs/providence/care-manager-rn-internal-medicine?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $57.28-$88.92/hr | Dec 28 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Ventura, Los Angeles and 23 more, CA |  | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Campbell, CA |  | Dec 28 |
-| Providence | [Navigator RN - Hematology Oncology](https://nursingjobs.now/jobs/providence/navigator-rn-hematology-oncology?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $46.74-$88.92/hr | Dec 24 |
-| Providence | [RN - Cardiac Rehab - Part Time Day](https://nursingjobs.now/jobs/providence/rn-cardiac-rehab-part-time-day?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Dec 24 |
 | Providence | [RN - Medical Surgical - Full Time Night](https://nursingjobs.now/jobs/providence/rn-medical-surgical-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Fortuna, CA | $56.25-$95/hr | Dec 24 |
-| Providence | [RN - Labor and Delivery Full Time Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Torrance, CA | $57.80-$87.29/hr | Dec 24 |
-| Providence | [RN - Cath Lab Full Time Day](https://nursingjobs.now/jobs/providence/rn-cath-lab-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 24 |
-| Providence | [Navigator RN - Full time - Day](https://nursingjobs.now/jobs/providence/navigator-rn-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 23 |
-| Providence | [RN - ICU - Full time - Night](https://nursingjobs.now/jobs/providence/rn-icu-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 23 |
 | Providence | [Assistant Nurse Manager - Surgical Co-Caring FT Day](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-surgical-co-caring-ft-day?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $68.94-$108.84/hr | Dec 23 |
 | Providence | [RN - Med Surg 2nd FLR - Tele - Per Diem Day](https://nursingjobs.now/jobs/providence/rn-med-surg-2nd-flr-tele-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 23 |
-| Providence | [House Supervisor RN - Part Time Night](https://nursingjobs.now/jobs/providence/house-supervisor-rn-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $62.9-$99.31/hr | Dec 23 |
-| Providence | [RN - Emergency Services - Full Time Night](https://nursingjobs.now/jobs/providence/rn-emergency-services-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Fortuna, CA | $56.25-$95/hr | Dec 23 |
-| Providence | [Associate Clinic RN](https://nursingjobs.now/jobs/providence/associate-clinic-rn?utm_source=github&utm_medium=rn-jobs-list) | Eureka and Fortuna, CA | $39.29-$60.1/hr | Dec 22 |
 | Providence | [RN - Oncology - FT Night](https://nursingjobs.now/jobs/providence/rn-oncology-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Mission Viejo, CA | $54.05-$87.29/hr | Dec 22 |
 | Providence | [RN - SICU - FT Night](https://nursingjobs.now/jobs/providence/rn-sicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Dec 22 |
-| Providence | [RN - NICU FT Night](https://nursingjobs.now/jobs/providence/rn-nicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 22 |
 | Maxim Healthcare Services | [RN - Private Duty Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nurse?utm_source=github&utm_medium=rn-jobs-list) | Mill Valley, San Francisco and 1 more, CA | $30-$50/hr | Dec 22 |
-| Providence | [RN - ICU - Part time - Night](https://nursingjobs.now/jobs/providence/rn-icu-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Fullerton, CA | $54.05-$83.9/hr | Dec 21 |
 | Providence | [RN - Emergency Full Time Nights](https://nursingjobs.now/jobs/providence/rn-emergency-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles, Burbank and 1 more, CA | $46.32-$87.29/hr | Dec 21 |
 | Providence | [RN - Emergency FT Evening](https://nursingjobs.now/jobs/providence/rn-emergency-ft-evening?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 21 |
-| Providence | [RN - Emergency - FT Night Shift](https://nursingjobs.now/jobs/providence/rn-emergency-ft-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 21 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric & Adult Home](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list) | Escondido, CA | $ 38 / per hour | Dec 21 |
-| Providence | [RN - North Telemetry - PD Night Shift](https://nursingjobs.now/jobs/providence/rn-north-telemetry-pd-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 18 |
 | Providence | [RN - ICU - FT Night Shift](https://nursingjobs.now/jobs/providence/rn-icu-ft-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Eureka, CA | $56.25-$95/hr | Dec 18 |
-| Providence | [RN - Float Pool - Per Diem Day](https://nursingjobs.now/jobs/providence/rn-float-pool-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley and Fortuna, CA | $56.25-$95/hr | Dec 17 |
-| Providence | [RN - North Telemetry - FT Nights](https://nursingjobs.now/jobs/providence/rn-north-telemetry-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 17 |
-| Providence | [RN - Orthopedic - Full Time - Day](https://nursingjobs.now/jobs/providence/rn-orthopedic-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 17 |
-| Providence | [RN - Labor and Delivery FT Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 17 |
 | Providence | [RN - South Telemetry Full-time Day](https://nursingjobs.now/jobs/providence/rn-south-telemetry-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 16 |
-| Providence | [Care Manager RN Part- time Day](https://nursingjobs.now/jobs/providence/care-manager-rn-part-time-day?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 15 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Bakersfield, Palmdale and 12 more, CA |  | Dec 15 |
 | Providence | [Transplant Coordinator RN FT Day Shift](https://nursingjobs.now/jobs/providence/transplant-coordinator-rn-ft-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $60.76-$94.33/hr | Dec 14 |
 | VITAS Healthcare | [Hospice Admissions RN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-admissions-rn?utm_source=github&utm_medium=rn-jobs-list) | Palmdale, Fresno and 13 more, CA |  | Dec 14 |
+| Providence | [RN - Float Pool - Per Diem Night](https://nursingjobs.now/jobs/providence/rn-float-pool-per-diem-night?utm_source=github&utm_medium=rn-jobs-list) | Fortuna, CA | $56.25-$95/hr | Dec 11 |
+| Providence | [RN - Float Pool - FT Night Shift](https://nursingjobs.now/jobs/providence/rn-float-pool-ft-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Santa Rosa, CA | $74.82-$102.83/hr | Dec 11 |
+| Providence | [RN - Stroke Unit Full Time Night Mission Viejo](https://nursingjobs.now/jobs/providence/rn-stroke-unit-full-time-night-mission-viejo?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Dec 10 |
 | Maxim Healthcare Services | [Pediatric RN Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-weekends?utm_source=github&utm_medium=rn-jobs-list) | Sunnyvale, CA | $40 - $45 / per hour | Dec 10 |
 | Maxim Healthcare Services | [Registered Nurse - Homecare - New Grads](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-new-grads?utm_source=github&utm_medium=rn-jobs-list) | San Francisco and Oakland, CA | $40 - $50 / per hour | Dec 10 |
+| Providence | [RN - Obstetrics - Full Time Night](https://nursingjobs.now/jobs/providence/rn-obstetrics-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Dec 9 |
 | Maxim Healthcare Services | [RN Private Duty Nurse - Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nurse-weekends?utm_source=github&utm_medium=rn-jobs-list) | Cypress, CA | $50/hour | Dec 9 |
 | Maxim Healthcare Services | [RN - Weekends Homecare (Experienced Only)](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-weekends-homecare-experienced-only?utm_source=github&utm_medium=rn-jobs-list) | Garden Grove, CA | $45 - $50/hour | Dec 8 |
+| Providence | [RN - Ortho - Per Diem - Night](https://nursingjobs.now/jobs/providence/rn-ortho-per-diem-night?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 7 |
 | Maxim Healthcare Services | [RN - Auburn](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-auburn?utm_source=github&utm_medium=rn-jobs-list) | Auburn, CA | $38 - $50 / per hour | Dec 4 |
 | Maxim Healthcare Services | [RN NOC SHIFT](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-noc-shift?utm_source=github&utm_medium=rn-jobs-list) | Camarillo, CA | $35 - $38 / per hour | Dec 4 |
+| Providence | [Care Manager RN - Full- time Day](https://nursingjobs.now/jobs/providence/care-manager-rn-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Torrance and Apple Valley, CA | $56.34-$88.92/hr | Dec 3 |
+| Providence | [RN - Emergency - Full Time - Night](https://nursingjobs.now/jobs/providence/rn-emergency-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica and Apple Valley, CA | $56.34-$90.33/hr | Dec 2 |
+| Providence | [RN - Telemetry 5 South - FT Night](https://nursingjobs.now/jobs/providence/rn-telemetry-5-south-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Burbank, CA | $57.8-$87.29/hr | Nov 25 |
+| Providence | [Assistant Nurse Manager - Cardiovascular - FT Nights](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-cardiovascular-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Torrance, CA | $68.94-$108.84/hr | Nov 23 |
+| Providence | [RN - Operating Room Per Diem Day](https://nursingjobs.now/jobs/providence/rn-operating-room-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Torrance, CA | $77.33/hr | Nov 22 |
+| Providence | [Advice RN - Nurse Advice Call Center](https://nursingjobs.now/jobs/providence/advice-rn-nurse-advice-call-center?utm_source=github&utm_medium=rn-jobs-list) | Brea, CA | $48.03-$74.56/hr | Nov 20 |
+| Providence | [RN - Med Surg - 2nd Flr - Tele - Per Diem Night](https://nursingjobs.now/jobs/providence/rn-med-surg-2nd-flr-tele-per-diem-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $56.25-$95/hr | Nov 19 |
+| Providence | [Assistant Nurse Manager - ICU - Full Time Variable](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-icu-full-time-variable?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $68.94-$108.84/hr | Nov 18 |
+| Providence | [RN - Emergency - Nights Full-Time](https://nursingjobs.now/jobs/providence/rn-emergency-nights-full-time?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Oct 26 |
+| Providence | [RN First Assistant- Full Time- Variable](https://nursingjobs.now/jobs/providence/rn-first-assistant-full-time-variable?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $64.45-$100.06/hr | Oct 14 |
+| Providence | [RN - Labor and Delivery Full Time Night](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Sep 24 |
 | Loma Linda University Health | [Clinical Nurse B-ECH: U1300 Medical Acute](https://nursingjobs.now/jobs/loma-linda-university-health/clinical-nurse-b-ech-u1300-medical-acute?utm_source=github&utm_medium=rn-jobs-list) | Loma Linda, CA | $52.52-$70.64/hr | Jul 27 |
 | Gifted Healthcare | [Travel Emergency Room Registered Nurse (RN) job in Tracy, CA - Tracy, CA](https://nursingjobs.now/jobs/gifted-healthcare/travel-emergency-room-registered-nurse-rn-job-in-tracy-ca-tracy-ca?utm_source=github&utm_medium=rn-jobs-list) | Tracy, CA |  | Dec 29 |
 | Gifted Healthcare | [Travel Infusion Registered Nurse (RN) job in Roseville, CA - Roseville, CA](https://nursingjobs.now/jobs/gifted-healthcare/travel-infusion-registered-nurse-rn-job-in-roseville-ca-roseville-ca?utm_source=github&utm_medium=rn-jobs-list) | Roseville, CA |  | Dec 29 |

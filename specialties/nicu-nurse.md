@@ -1,11 +1,11 @@
 ---
 title: "NICU Nurse Jobs (2027)"
-description: "27 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
+description: "26 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # NICU Nurse Jobs (2027)
 
-**27 open jobs whose title names this work, in 21 states. Updated Dec 29, 2026.**
+**26 open jobs whose title names this work, in 19 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -16,13 +16,12 @@ description: "27 open jobs whose title says NICU nurse, with the place and the p
 | Geisinger | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 28 |
 | CHRISTUS Health | [Registered Nurse - ICU Neonatal - San Antonio, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neonatal-san-antonio-tx?utm_source=github&utm_medium=rn-jobs-list) | San Antonio, TX |  | Dec 22 |
 | Providence | [RN - NICU](https://nursingjobs.now/jobs/providence/rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $36.08-$84.68/hr | Dec 22 |
-| Providence | [RN - NICU FT Night](https://nursingjobs.now/jobs/providence/rn-nicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 22 |
 | Ochsner Health | [RN - NICU - Ochsner Baptist - FT - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 21 |
 | UVM Health | [Registered Nurse - NICU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 21 |
 | Saint Luke's Health System | [Registered Nurse - NICU Float](https://nursingjobs.now/jobs/saint-lukes-health-system/registered-nurse-nicu-float?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 18 |
 | CHRISTUS Health | [Registered Nurse - ICU Neonatal - Texarkana, TX](https://nursingjobs.now/jobs/christus-health/registered-nurse-icu-neonatal-texarkana-tx?utm_source=github&utm_medium=rn-jobs-list) | Texarkana, TX |  | Dec 16 |
 | Geisinger | [RN - Registered Nurse - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 16 |
-| IU Health | [Registered Nurse- Special Care Nursery](https://nursingjobs.now/jobs/iu-health/registered-nurse-special-care-nursery?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 9 |
+| IU Health | [Registered Nurse- NICU](https://nursingjobs.now/jobs/iu-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Avon and Muncie, IN |  | Dec 8 |
 | Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
 | Hospital Sisters Health System | [Registered Nurse (RN) NICU](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 2 |
 | Ochsner Health | [RN - NICU - Ochsner Baptist - FT](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Nov 19 |
