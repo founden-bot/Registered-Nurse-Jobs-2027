@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Delaware (2027)"
-description: "414 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "414 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Delaware (2027)

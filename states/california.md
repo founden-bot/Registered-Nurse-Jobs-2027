@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in California (2027)"
-description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "6,880 open registered nurse jobs in California, at Providence, Maxim Healthcare Services, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in California (2027)

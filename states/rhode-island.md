@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Rhode Island (2027)"
-description: "340 open registered nurse jobs in Rhode Island, at UnitedHealth Group, Maxim Healthcare Services, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "340 open registered nurse jobs in Rhode Island, at Maxim Healthcare Services, UnitedHealth Group, Pioneer Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rhode Island (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oregon (2027)"
-description: "1,347 open registered nurse jobs in Oregon, at Providence, UnitedHealth Group, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "1,347 open registered nurse jobs in Oregon, at Providence, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oregon (2027)

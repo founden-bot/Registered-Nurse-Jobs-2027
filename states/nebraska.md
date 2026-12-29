@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nebraska (2027)"
-description: "950 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, American Traveler, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "950 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, Malone Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nebraska (2027)

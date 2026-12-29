@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Hawaii (2027)"
-description: "401 open registered nurse jobs in Hawaii, at American Traveler, OneStaff Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "401 open registered nurse jobs in Hawaii, at ARMStaffing, OneStaff Medical, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Hawaii (2027)

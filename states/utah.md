@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Utah (2027)"
-description: "389 open registered nurse jobs in Utah, at American Traveler, Maxim Healthcare Services, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "389 open registered nurse jobs in Utah, at Malone Healthcare, Advantis Medical, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Utah (2027)
