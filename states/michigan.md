@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Michigan (2027)"
-description: "2,539 open registered nurse jobs in Michigan, at OneStaff Medical, Advantis Medical, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "2,539 open registered nurse jobs in Michigan, at Pulse Healthcare Services, Maxim Healthcare Services, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Michigan (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, Southeast Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,332 open registered nurse jobs in Alabama, at UnitedHealth Group, Compassus, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)

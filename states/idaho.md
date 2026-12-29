@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "517 open registered nurse jobs in Idaho, at Malone Healthcare, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "517 open registered nurse jobs in Idaho, at Malone Healthcare, Life Care Centers of America, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)

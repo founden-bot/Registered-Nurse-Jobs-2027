@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Hampshire (2027)"
-description: "1,286 open registered nurse jobs in New Hampshire, at Lucid Staffing Solutions, Stone Harbor Staffing Group (Tidepoint), OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "1,286 open registered nurse jobs in New Hampshire, at Stone Harbor Staffing Group (Tidepoint), Malone Healthcare, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Hampshire (2027)
