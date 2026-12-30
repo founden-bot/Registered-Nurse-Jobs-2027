@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Virginia (2027)"
-description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "3,679 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Virginia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Richmond](../cities/richmond-va.md) (12), [Chesapeake](../cities/chesapeake-va.md) (7), [Norfolk](../cities/norfolk-va.md) (6), [Roanoke](../cities/roanoke-va.md) (5), [Salem](../cities/salem-va.md) (5)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,598), [Virginia Beach, VA](https://nursingjobs.now/occupations/registered-nurse/in/virginia-beach-va?utm_source=github&utm_medium=rn-jobs-list) (961), [Richmond, VA](https://nursingjobs.now/occupations/registered-nurse/in/richmond-va?utm_source=github&utm_medium=rn-jobs-list) (766), [Roanoke, VA](https://nursingjobs.now/occupations/registered-nurse/in/roanoke-va?utm_source=github&utm_medium=rn-jobs-list) (359), [Lynchburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/lynchburg-va?utm_source=github&utm_medium=rn-jobs-list) (211), [Winchester, VA](https://nursingjobs.now/occupations/registered-nurse/in/winchester-va?utm_source=github&utm_medium=rn-jobs-list) (142), [Charlottesville, VA](https://nursingjobs.now/occupations/registered-nurse/in/charlottesville-va?utm_source=github&utm_medium=rn-jobs-list) (133), [Kingsport, TN](https://nursingjobs.now/occupations/registered-nurse/in/kingsport-tn?utm_source=github&utm_medium=rn-jobs-list) (105), [Blacksburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/blacksburg-va?utm_source=github&utm_medium=rn-jobs-list) (89), [Harrisonburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/harrisonburg-va?utm_source=github&utm_medium=rn-jobs-list) (46), [Staunton, VA](https://nursingjobs.now/occupations/registered-nurse/in/staunton-va?utm_source=github&utm_medium=rn-jobs-list) (36).
 
 **3,679 open in Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.09 and $51.47, with $46.13 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/virginia?utm_source=github&utm_medium=rn-jobs-list).
 

@@ -5,7 +5,7 @@ description: "8 open registered nurse jobs in Austin, Texas, with the pay each p
 
 # RN Jobs in Austin, TX (2027)
 
-**8 open registered nurse jobs in Austin, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/occupations/registered-nurse/texas?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Austin, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 792 registered nurse jobs in the Austin, TX area](https://nursingjobs.now/occupations/registered-nurse/in/austin-tx?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

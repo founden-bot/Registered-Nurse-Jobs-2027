@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Greensboro, NC (2027)"
-description: "21 open registered nurse jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
+description: "22 open registered nurse jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Greensboro, NC (2027)
 
-**21 open registered nurse jobs in Greensboro, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/occupations/registered-nurse/north-carolina?utm_source=github&utm_medium=rn-jobs-list).
+**22 open registered nurse jobs in Greensboro, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 509 registered nurse jobs in the Greensboro, NC area](https://nursingjobs.now/occupations/registered-nurse/in/greensboro-nc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -14,6 +14,7 @@ description: "21 open registered nurse jobs in Greensboro, North Carolina, with 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Cone Health | [Mental Health Technician Nurse Secretary](https://nursingjobs.now/jobs/cone-health/mental-health-technician-nurse-secretary?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 15 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Greensboro, NC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-greensboro-nc?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
 | Cone Health | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 2 |
 | Cone Health | [Labor and Delivery WEO Nightshift RN - 8,000 Sign On](https://nursingjobs.now/jobs/cone-health/labor-and-delivery-weo-nightshift-rn-8-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 25 |
 | Cone Health | [Labor and Delivery RN - 8,000 Sign On](https://nursingjobs.now/jobs/cone-health/labor-and-delivery-rn-8-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 24 |

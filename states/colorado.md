@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,205 open registered nurse jobs in Colorado, at Lucid Staffing Solutions, Pulse Healthcare Services, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "2,205 open registered nurse jobs in Colorado, at Advantis Medical, Coast Medical Service, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Colorado by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Aurora](../cities/aurora-co.md) (9), [Denver](../cities/denver-co.md) (9), [Lakewood](../cities/lakewood-co.md) (9), [Pueblo](../cities/pueblo-co.md) (7)
+
+Every open job by city area, with pay and employers: [Denver, CO](https://nursingjobs.now/occupations/registered-nurse/in/denver-co?utm_source=github&utm_medium=rn-jobs-list) (1,269), [Colorado Springs, CO](https://nursingjobs.now/occupations/registered-nurse/in/colorado-springs-co?utm_source=github&utm_medium=rn-jobs-list) (216), [Boulder, CO](https://nursingjobs.now/occupations/registered-nurse/in/boulder-co?utm_source=github&utm_medium=rn-jobs-list) (174), [Greeley, CO](https://nursingjobs.now/occupations/registered-nurse/in/greeley-co?utm_source=github&utm_medium=rn-jobs-list) (134), [Grand Junction, CO](https://nursingjobs.now/occupations/registered-nurse/in/grand-junction-co?utm_source=github&utm_medium=rn-jobs-list) (117), [Fort Collins, CO](https://nursingjobs.now/occupations/registered-nurse/in/fort-collins-co?utm_source=github&utm_medium=rn-jobs-list) (99), [Pueblo, CO](https://nursingjobs.now/occupations/registered-nurse/in/pueblo-co?utm_source=github&utm_medium=rn-jobs-list) (72).
 
 **2,205 open in Colorado. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.00 and $51.58, with $47.37 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/colorado?utm_source=github&utm_medium=rn-jobs-list).
 

@@ -5,7 +5,7 @@ description: "6 open registered nurse jobs in Urbana, Illinois, with the pay eac
 
 # RN Jobs in Urbana, IL (2027)
 
-**6 open registered nurse jobs in Urbana, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/occupations/registered-nurse/illinois?utm_source=github&utm_medium=rn-jobs-list).
+**6 open registered nurse jobs in Urbana, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 222 registered nurse jobs in the Champaign, IL area](https://nursingjobs.now/occupations/registered-nurse/in/champaign-il?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

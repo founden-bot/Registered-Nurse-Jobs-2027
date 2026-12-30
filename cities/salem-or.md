@@ -5,7 +5,7 @@ description: "6 open registered nurse jobs in Salem, Oregon, with the pay each p
 
 # RN Jobs in Salem, OR (2027)
 
-**6 open registered nurse jobs in Salem, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
+**6 open registered nurse jobs in Salem, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 160 registered nurse jobs in the Salem, OR area](https://nursingjobs.now/occupations/registered-nurse/in/salem-or?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

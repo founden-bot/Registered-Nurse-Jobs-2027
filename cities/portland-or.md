@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Portland, OR (2027)"
-description: "28 open registered nurse jobs in Portland, Oregon, with the pay each posting states. Updated every day."
+description: "29 open registered nurse jobs in Portland, Oregon, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Portland, OR (2027)
 
-**28 open registered nurse jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oregon, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
+**29 open registered nurse jobs in Portland, OR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 632 registered nurse jobs in the Portland, OR area](https://nursingjobs.now/occupations/registered-nurse/in/portland-or?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -26,6 +26,7 @@ description: "28 open registered nurse jobs in Portland, Oregon, with the pay ea
 | Providence | [RN - IV Therapy](https://nursingjobs.now/jobs/providence/rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | $57.9-$84.5/hr | Dec 14 |
 | Providence | [Quality Assurance RN](https://nursingjobs.now/jobs/providence/quality-assurance-rn?utm_source=github&utm_medium=rn-jobs-list) | $50.14-$77.83/hr | Dec 11 |
 | Providence | [RN - Orthopedics](https://nursingjobs.now/jobs/providence/rn-orthopedics?utm_source=github&utm_medium=rn-jobs-list) | $47.69-$94.06/hr | Dec 11 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Portland, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-portland-or?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
 | Providence | [Advanced Specialty Staff RN-Medical Forensics](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-medical-forensics?utm_source=github&utm_medium=rn-jobs-list) | $47.31-$73.44/hr | Dec 8 |
 | Providence | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | $57.3-$82.6/hr | Dec 8 |
 | Providence | [Acute Care RN - Cardiac ICU Night](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu-night?utm_source=github&utm_medium=rn-jobs-list) | $57.3-$82.6/hr | Dec 1 |

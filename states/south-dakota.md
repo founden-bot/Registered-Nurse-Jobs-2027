@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "772 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "772 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Sioux Falls](../cities/sioux-falls-sd.md) (19), [Rapid City](../cities/rapid-city-sd.md) (14), [Chamberlain](../cities/chamberlain-sd.md) (6), [Aberdeen](../cities/aberdeen-sd.md) (5)
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (310), [Rapid City, SD](https://nursingjobs.now/occupations/registered-nurse/in/rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) (245), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (101).
 
 **772 open in South Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.00 and $41.25, with $40.00 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
 

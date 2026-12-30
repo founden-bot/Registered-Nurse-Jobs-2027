@@ -5,7 +5,7 @@ description: "7 open registered nurse jobs in Prescott, Arizona, with the pay ea
 
 # RN Jobs in Prescott, AZ (2027)
 
-**7 open registered nurse jobs in Prescott, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arizona, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Prescott, AZ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 189 registered nurse jobs in the Prescott Valley, AZ area](https://nursingjobs.now/occupations/registered-nurse/in/prescott-valley-az?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

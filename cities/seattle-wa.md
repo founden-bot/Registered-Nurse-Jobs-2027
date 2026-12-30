@@ -5,7 +5,7 @@ description: "15 open registered nurse jobs in Seattle, Washington, with the pay
 
 # RN Jobs in Seattle, WA (2027)
 
-**15 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/occupations/registered-nurse/washington?utm_source=github&utm_medium=rn-jobs-list).
+**15 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 1,448 registered nurse jobs in the Seattle, WA area](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

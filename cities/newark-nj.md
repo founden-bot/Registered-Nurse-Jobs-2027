@@ -5,7 +5,7 @@ description: "9 open registered nurse jobs in Newark, New Jersey, with the pay e
 
 # RN Jobs in Newark, NJ (2027)
 
-**9 open registered nurse jobs in Newark, NJ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Jersey, with filters](https://nursingjobs.now/occupations/registered-nurse/new-jersey?utm_source=github&utm_medium=rn-jobs-list).
+**9 open registered nurse jobs in Newark, NJ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 3,326 registered nurse jobs in the New York, NY area](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

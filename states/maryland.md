@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, University of Maryland Medical System, ChristianaCare and others, with the pay each posting states. Updated every day."
+description: "1,808 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, University of Maryland Medical System and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)
@@ -13,7 +13,9 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 By city: [Baltimore](../cities/baltimore-md.md) (20), [Elkton](../cities/elkton-md.md) (7), [Randallstown](../cities/randallstown-md.md) (5)
 
-**1,808 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,677), [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,598), [Baltimore, MD](https://nursingjobs.now/occupations/registered-nurse/in/baltimore-md?utm_source=github&utm_medium=rn-jobs-list) (1,027), [Hagerstown, MD](https://nursingjobs.now/occupations/registered-nurse/in/hagerstown-md?utm_source=github&utm_medium=rn-jobs-list) (147), [Lexington Park, MD](https://nursingjobs.now/occupations/registered-nurse/in/lexington-park-md?utm_source=github&utm_medium=rn-jobs-list) (137), [Salisbury, MD](https://nursingjobs.now/occupations/registered-nurse/in/salisbury-md?utm_source=github&utm_medium=rn-jobs-list) (17).
+
+**1,808 open in Maryland. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 57 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -25,6 +27,7 @@ By city: [Baltimore](../cities/baltimore-md.md) (20), [Elkton](../cities/elkton-
 | UnitedHealth Group | [Registered Nurse - Baltimore City (West side)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-baltimore-city-west-side?utm_source=github&utm_medium=rn-jobs-list) | Glen Burnie, MD | $38.09 - $57.13 hourly | Dec 16 |
 | UnitedHealth Group | [Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD |  | Dec 16 |
 | ChristianaCare | [Registered Nurse (RN) - Progressive Care Unit (PCU) - Part Time - Night Shift - 12 Hours Per Week - Union Hospital (Maryland)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-progressive-care-unit-pcu-part-time-night-shift-12-hours-per-week?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 15 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Salisbury, MD](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-salisbury-md?utm_source=github&utm_medium=rn-jobs-list) | Salisbury, MD |  | Dec 8 |
 | UnitedHealth Group | [Registered Nurse - Baltimore County](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-baltimore-county?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $38.09 - $57.13 hourly | Dec 7 |
 | UnitedHealth Group | [Registered Nurse - Hospice - Weekends](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice-weekends?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $83,580 - $125,370/year | Dec 4 |
 | University of Maryland Medical System | [Registered Nurse (RN), NEST Fetal Monitoring Surveillance Center](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-nest-fetal-monitoring-surveillance-center?utm_source=github&utm_medium=rn-jobs-list) | Linthicum Heights, MD |  | Dec 4 |

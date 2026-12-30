@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Tennessee (2027)"
-description: "2,764 open registered nurse jobs in Tennessee, at UnitedHealth Group, Baptist Memorial Health Care, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "2,764 open registered nurse jobs in Tennessee, at UnitedHealth Group, Maxim Healthcare Services, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Tennessee (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=TN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Memphis](../cities/memphis-tn.md) (27), [Nashville](../cities/nashville-tn.md) (14), [Columbia](../cities/columbia-tn.md) (8), [Athens](../cities/athens-tn.md) (7), [Clarksville](../cities/clarksville-tn.md) (6), [Knoxville](../cities/knoxville-tn.md) (5)
+
+Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/registered-nurse/in/nashville-tn?utm_source=github&utm_medium=rn-jobs-list) (1,239), [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (575), [Chattanooga, TN](https://nursingjobs.now/occupations/registered-nurse/in/chattanooga-tn?utm_source=github&utm_medium=rn-jobs-list) (306), [Knoxville, TN](https://nursingjobs.now/occupations/registered-nurse/in/knoxville-tn?utm_source=github&utm_medium=rn-jobs-list) (300), [Clarksville, TN](https://nursingjobs.now/occupations/registered-nurse/in/clarksville-tn?utm_source=github&utm_medium=rn-jobs-list) (142), [Kingsport, TN](https://nursingjobs.now/occupations/registered-nurse/in/kingsport-tn?utm_source=github&utm_medium=rn-jobs-list) (105), [Johnson City, TN](https://nursingjobs.now/occupations/registered-nurse/in/johnson-city-tn?utm_source=github&utm_medium=rn-jobs-list) (71), [Jackson, TN](https://nursingjobs.now/occupations/registered-nurse/in/jackson-tn?utm_source=github&utm_medium=rn-jobs-list) (40), [Morristown, TN](https://nursingjobs.now/occupations/registered-nurse/in/morristown-tn?utm_source=github&utm_medium=rn-jobs-list) (35), [Cleveland, TN](https://nursingjobs.now/occupations/registered-nurse/in/cleveland-tn?utm_source=github&utm_medium=rn-jobs-list) (15).
 
 **2,764 open in Tennessee. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.02 and $50.45, with $46.30 in the middle. The 97 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/tennessee?utm_source=github&utm_medium=rn-jobs-list).
 

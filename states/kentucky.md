@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kentucky (2027)"
-description: "1,812 open registered nurse jobs in Kentucky, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,812 open registered nurse jobs in Kentucky, at Maxim Healthcare Services, UnitedHealth Group, Soliant Health and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kentucky (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Kentucky by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=KY&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Louisville](../cities/louisville-ky.md) (12), [Mayfield](../cities/mayfield-ky.md) (11), [Bowling Green](../cities/bowling-green-ky.md) (5), [Lexington](../cities/lexington-ky.md) (5), [Somerset](../cities/somerset-ky.md) (5)
+
+Every open job by city area, with pay and employers: [Cincinnati, OH](https://nursingjobs.now/occupations/registered-nurse/in/cincinnati-oh?utm_source=github&utm_medium=rn-jobs-list) (911), [Louisville, KY](https://nursingjobs.now/occupations/registered-nurse/in/louisville-ky?utm_source=github&utm_medium=rn-jobs-list) (625), [Lexington, KY](https://nursingjobs.now/occupations/registered-nurse/in/lexington-ky?utm_source=github&utm_medium=rn-jobs-list) (353), [Clarksville, TN](https://nursingjobs.now/occupations/registered-nurse/in/clarksville-tn?utm_source=github&utm_medium=rn-jobs-list) (142), [Huntington, WV](https://nursingjobs.now/occupations/registered-nurse/in/huntington-wv?utm_source=github&utm_medium=rn-jobs-list) (136), [Bowling Green, KY](https://nursingjobs.now/occupations/registered-nurse/in/bowling-green-ky?utm_source=github&utm_medium=rn-jobs-list) (135), [Elizabethtown, KY](https://nursingjobs.now/occupations/registered-nurse/in/elizabethtown-ky?utm_source=github&utm_medium=rn-jobs-list) (112), [Paducah, KY](https://nursingjobs.now/occupations/registered-nurse/in/paducah-ky?utm_source=github&utm_medium=rn-jobs-list) (111), [Owensboro, KY](https://nursingjobs.now/occupations/registered-nurse/in/owensboro-ky?utm_source=github&utm_medium=rn-jobs-list) (49).
 
 **1,812 open in Kentucky. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $32.25 and $45.04, with $36.75 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kentucky?utm_source=github&utm_medium=rn-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "590 open registered nurse jobs in Alaska, at Providence, Atlas MedStaff, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "590 open registered nurse jobs in Alaska, at Providence, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (20), [Kodiak](../cities/kodiak-ak.md) (8), [Soldotna](../cities/soldotna-ak.md) (8), [Juneau](../cities/juneau-ak.md) (7), [Sitka](../cities/sitka-ak.md) (5)
+
+Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/registered-nurse/in/anchorage-ak?utm_source=github&utm_medium=rn-jobs-list) (231).
 
 **590 open in Alaska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $53.57 and $63.33, with $60.38 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/alaska?utm_source=github&utm_medium=rn-jobs-list).
 

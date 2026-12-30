@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,223 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)
@@ -11,9 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Natchez](../cities/natchez-ms.md) (15), [Jackson](../cities/jackson-ms.md) (14), [Southaven](../cities/southaven-ms.md) (10), [Flowood](../cities/flowood-ms.md) (7), [Starkville](../cities/starkville-ms.md) (7), [Meridian](../cities/meridian-ms.md) (6)
+By city: [Natchez](../cities/natchez-ms.md) (15), [Jackson](../cities/jackson-ms.md) (14), [Southaven](../cities/southaven-ms.md) (10), [Flowood](../cities/flowood-ms.md) (7), [Meridian](../cities/meridian-ms.md) (7), [Starkville](../cities/starkville-ms.md) (7)
 
-**1,223 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.63 and $44.27, with $39.44 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/mississippi?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (575), [Jackson, MS](https://nursingjobs.now/occupations/registered-nurse/in/jackson-ms?utm_source=github&utm_medium=rn-jobs-list) (517), [Gulfport, MS](https://nursingjobs.now/occupations/registered-nurse/in/gulfport-ms?utm_source=github&utm_medium=rn-jobs-list) (237), [Hattiesburg, MS](https://nursingjobs.now/occupations/registered-nurse/in/hattiesburg-ms?utm_source=github&utm_medium=rn-jobs-list) (56).
+
+**1,223 open in Mississippi. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $29.63 and $44.27, with $39.44 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/mississippi?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -34,6 +36,7 @@ By city: [Natchez](../cities/natchez-ms.md) (15), [Jackson](../cities/jackson-ms
 | UnitedHealth Group | [Psych Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/psych-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS | $32.65 - $48.97 hourly | Dec 11 |
 | UnitedHealth Group | [Weekend Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/weekend-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS | $70,832-$100,656/yr | Dec 11 |
 | Baptist Memorial Health Care | [Supervisor-Administrative House RN](https://nursingjobs.now/jobs/baptist-memorial-health-care/supervisor-administrative-house-rn?utm_source=github&utm_medium=rn-jobs-list) | Starkville, Oxford and 2 more, MS |  | Dec 10 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 8 |
 | Baptist Memorial Health Care | [RN- Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Starkville, New Albany and 1 more, MS |  | Dec 8 |
 | Baptist Memorial Health Care | [RN Med Surg Day Weekend](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-day-weekend?utm_source=github&utm_medium=rn-jobs-list) | Starkville, MS |  | Dec 3 |
 | Baptist Memorial Health Care | [RN Med Surg Night Weekend](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-night-weekend?utm_source=github&utm_medium=rn-jobs-list) | Starkville, MS |  | Dec 2 |
@@ -42,6 +45,7 @@ By city: [Natchez](../cities/natchez-ms.md) (15), [Jackson](../cities/jackson-ms
 | Baptist Memorial Health Care | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Dec 1 |
 | Baptist Memorial Health Care | [RN-PRN I OB/Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-i-ob-med-surg?utm_source=github&utm_medium=rn-jobs-list) | New Albany, MS |  | Nov 25 |
 | Baptist Memorial Health Care | [RN 6C Ortho Med Surg FT Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-6c-ortho-med-surg-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Nov 23 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Brookhaven, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-brookhaven-ms?utm_source=github&utm_medium=rn-jobs-list) | Brookhaven, MS |  | Nov 20 |
 | Baptist Memorial Health Care | [RN- MedSurg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-medsurg?utm_source=github&utm_medium=rn-jobs-list) | New Albany, MS |  | Nov 16 |
 | Baptist Memorial Health Care | [RN 3PT Med/Surg 7A-7P (FT)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3pt-med-surg-7a-7p-ft?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Nov 6 |
 | Baptist Memorial Health Care | [BMH:Rankin-Med Surg RN Night Shift](https://nursingjobs.now/jobs/baptist-memorial-health-care/bmh-rankin-med-surg-rn-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Brandon, MS |  | Nov 5 |

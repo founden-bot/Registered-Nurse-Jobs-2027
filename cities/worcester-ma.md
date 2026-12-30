@@ -5,7 +5,7 @@ description: "12 open registered nurse jobs in Worcester, Massachusetts, with th
 
 # RN Jobs in Worcester, MA (2027)
 
-**12 open registered nurse jobs in Worcester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
+**12 open registered nurse jobs in Worcester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 517 registered nurse jobs in the Worcester, MA area](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

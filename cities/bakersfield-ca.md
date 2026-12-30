@@ -5,7 +5,7 @@ description: "5 open registered nurse jobs in Bakersfield, California, with the 
 
 # RN Jobs in Bakersfield, CA (2027)
 
-**5 open registered nurse jobs in Bakersfield, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
+**5 open registered nurse jobs in Bakersfield, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 264 registered nurse jobs in the Bakersfield, CA area](https://nursingjobs.now/occupations/registered-nurse/in/bakersfield-ca?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

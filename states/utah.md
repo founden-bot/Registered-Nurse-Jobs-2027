@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Utah (2027)"
-description: "389 open registered nurse jobs in Utah, at Lucid Staffing Solutions, Malone Healthcare, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "389 open registered nurse jobs in Utah, at LifePoint Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Utah (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=UT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (18), [Ogden](../cities/ogden-ut.md) (11), [Price](../cities/price-ut.md) (6), [Vernal](../cities/vernal-ut.md) (6)
+
+Every open job by city area, with pay and employers: [Salt Lake City, UT](https://nursingjobs.now/occupations/registered-nurse/in/salt-lake-city-ut?utm_source=github&utm_medium=rn-jobs-list) (222), [Provo, UT](https://nursingjobs.now/occupations/registered-nurse/in/provo-ut?utm_source=github&utm_medium=rn-jobs-list) (70), [Ogden, UT](https://nursingjobs.now/occupations/registered-nurse/in/ogden-ut?utm_source=github&utm_medium=rn-jobs-list) (52), [Logan, UT](https://nursingjobs.now/occupations/registered-nurse/in/logan-ut?utm_source=github&utm_medium=rn-jobs-list) (11), [St. George, UT](https://nursingjobs.now/occupations/registered-nurse/in/st-george-ut?utm_source=github&utm_medium=rn-jobs-list) (9).
 
 **389 open in Utah. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $44.26 and $54.50, with $47.73 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/utah?utm_source=github&utm_medium=rn-jobs-list).
 

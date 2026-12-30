@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in West Virginia (2027)"
-description: "1,287 open registered nurse jobs in West Virginia, at Maxim Healthcare Services, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,287 open registered nurse jobs in West Virginia, at Maxim Healthcare Services, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in West Virginia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WV&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Parkersburg](../cities/parkersburg-wv.md) (10), [Ranson](../cities/ranson-wv.md) (8), [Morgantown](../cities/morgantown-wv.md) (7), [Beckley](../cities/beckley-wv.md) (5), [Charleston](../cities/charleston-wv.md) (5)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,598), [Morgantown, WV](https://nursingjobs.now/occupations/registered-nurse/in/morgantown-wv?utm_source=github&utm_medium=rn-jobs-list) (260), [Hagerstown, MD](https://nursingjobs.now/occupations/registered-nurse/in/hagerstown-md?utm_source=github&utm_medium=rn-jobs-list) (147), [Parkersburg, WV](https://nursingjobs.now/occupations/registered-nurse/in/parkersburg-wv?utm_source=github&utm_medium=rn-jobs-list) (144), [Winchester, VA](https://nursingjobs.now/occupations/registered-nurse/in/winchester-va?utm_source=github&utm_medium=rn-jobs-list) (142), [Huntington, WV](https://nursingjobs.now/occupations/registered-nurse/in/huntington-wv?utm_source=github&utm_medium=rn-jobs-list) (136), [Charleston, WV](https://nursingjobs.now/occupations/registered-nurse/in/charleston-wv?utm_source=github&utm_medium=rn-jobs-list) (120), [Wheeling, WV](https://nursingjobs.now/occupations/registered-nurse/in/wheeling-wv?utm_source=github&utm_medium=rn-jobs-list) (113), [Weirton, WV](https://nursingjobs.now/occupations/registered-nurse/in/weirton-wv?utm_source=github&utm_medium=rn-jobs-list) (101), [Beckley, WV](https://nursingjobs.now/occupations/registered-nurse/in/beckley-wv?utm_source=github&utm_medium=rn-jobs-list) (64).
 
 **1,287 open in West Virginia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.51 and $46.70, with $41.44 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/west-virginia?utm_source=github&utm_medium=rn-jobs-list).
 

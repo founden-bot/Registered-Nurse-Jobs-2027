@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 # Maxim Healthcare Services: registered nurse jobs (2027)
 
-**217 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**216 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 29, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -158,7 +158,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [1.1 RN School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $30-$47/hr | Dec 9 |
 | [RN - Full Time Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Strongsville, OH | $30 - $40 / per hour | Dec 9 |
 | [RN - Part Time to Full Time Flexible Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-to-full-time-flexible-shifts?utm_source=github&utm_medium=rn-jobs-list) | Westlake, OH | $30 - $40 / per hour | Dec 9 |
-| [RN - School](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-school?utm_source=github&utm_medium=rn-jobs-list) | Hillside, IL | $38-$45/hr | Dec 9 |
+| [RN - School](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-school?utm_source=github&utm_medium=rn-jobs-list) | Grand Rapids, MI | $38-$45/hr | Dec 9 |
 | [RN -Transition Team Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-transition-team-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH | $40 / per hour | Dec 9 |
 | [RN Homecare - $28/hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-28-hour?utm_source=github&utm_medium=rn-jobs-list) | Seward, NE | $28/hour | Dec 9 |
 | [RN Homecare - East Moline, IL](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-east-moline-il?utm_source=github&utm_medium=rn-jobs-list) | East Moline, IL | $ 35 - 38 / hour | Dec 9 |

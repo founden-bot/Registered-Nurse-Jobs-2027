@@ -5,7 +5,7 @@ description: "7 open registered nurse jobs in Glens Falls, New York, with the pa
 
 # RN Jobs in Glens Falls, NY (2027)
 
-**7 open registered nurse jobs in Glens Falls, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Glens Falls, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 55 registered nurse jobs in the Glens Falls, NY area](https://nursingjobs.now/occupations/registered-nurse/in/glens-falls-ny?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

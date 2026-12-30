@@ -5,7 +5,7 @@ description: "10 open registered nurse jobs in Asheville, North Carolina, with t
 
 # RN Jobs in Asheville, NC (2027)
 
-**10 open registered nurse jobs in Asheville, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/occupations/registered-nurse/north-carolina?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Asheville, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 659 registered nurse jobs in the Asheville, NC area](https://nursingjobs.now/occupations/registered-nurse/in/asheville-nc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

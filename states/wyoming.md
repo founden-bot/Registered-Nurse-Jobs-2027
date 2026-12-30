@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wyoming (2027)"
-description: "274 open registered nurse jobs in Wyoming, at Atlas MedStaff, Pulse Healthcare Services, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "274 open registered nurse jobs in Wyoming, at Prime Time Healthcare, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wyoming (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Wyoming by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WY&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Lander](../cities/lander-wy.md) (13), [Casper](../cities/casper-wy.md) (11), [Cheyenne](../cities/cheyenne-wy.md) (11), [Cody](../cities/cody-wy.md) (5)
+
+Every open job by city area, with pay and employers: [Casper, WY](https://nursingjobs.now/occupations/registered-nurse/in/casper-wy?utm_source=github&utm_medium=rn-jobs-list) (48), [Cheyenne, WY](https://nursingjobs.now/occupations/registered-nurse/in/cheyenne-wy?utm_source=github&utm_medium=rn-jobs-list) (42).
 
 **274 open in Wyoming. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $35.14 and $52.50, with $45.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/wyoming?utm_source=github&utm_medium=rn-jobs-list).
 

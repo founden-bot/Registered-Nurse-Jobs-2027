@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, AMN Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,594 open registered nurse jobs in Minnesota, at Sanford Health, HealthPartners, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Minnesota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Minneapolis](../cities/minneapolis-mn.md) (10), [Brainerd](../cities/brainerd-mn.md) (8), [Maple Grove](../cities/maple-grove-mn.md) (5), [Robbinsdale](../cities/robbinsdale-mn.md) (5), [Shakopee](../cities/shakopee-mn.md) (5), [St. Paul](../cities/st-paul-mn.md) (5)
+
+Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/registered-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=rn-jobs-list) (844), [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (310), [Fargo, ND](https://nursingjobs.now/occupations/registered-nurse/in/fargo-nd?utm_source=github&utm_medium=rn-jobs-list) (263), [Rochester, MN](https://nursingjobs.now/occupations/registered-nurse/in/rochester-mn?utm_source=github&utm_medium=rn-jobs-list) (127), [Duluth, MN](https://nursingjobs.now/occupations/registered-nurse/in/duluth-mn?utm_source=github&utm_medium=rn-jobs-list) (120), [St. Cloud, MN](https://nursingjobs.now/occupations/registered-nurse/in/st-cloud-mn?utm_source=github&utm_medium=rn-jobs-list) (90), [Grand Forks, ND](https://nursingjobs.now/occupations/registered-nurse/in/grand-forks-nd?utm_source=github&utm_medium=rn-jobs-list) (55), [La Crosse, WI](https://nursingjobs.now/occupations/registered-nurse/in/la-crosse-wi?utm_source=github&utm_medium=rn-jobs-list) (48), [Mankato, MN](https://nursingjobs.now/occupations/registered-nurse/in/mankato-mn?utm_source=github&utm_medium=rn-jobs-list) (18).
 
 **1,594 open in Minnesota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.75 and $58.58, with $51.15 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
 

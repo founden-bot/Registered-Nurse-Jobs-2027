@@ -5,7 +5,7 @@ description: "18 open registered nurse jobs in Salt Lake City, Utah, with the pa
 
 # RN Jobs in Salt Lake City, UT (2027)
 
-**18 open registered nurse jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/occupations/registered-nurse/utah?utm_source=github&utm_medium=rn-jobs-list).
+**18 open registered nurse jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 222 registered nurse jobs in the Salt Lake City, UT area](https://nursingjobs.now/occupations/registered-nurse/in/salt-lake-city-ut?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

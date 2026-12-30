@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Hawaii (2027)"
-description: "401 open registered nurse jobs in Hawaii, at Pulse Healthcare Services, Coast Medical Service, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "401 open registered nurse jobs in Hawaii, at Advantis Medical, Coast Medical Service, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Hawaii (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=HI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hilo](../cities/hilo-hi.md) (18), [Honolulu](../cities/honolulu-hi.md) (7), [Wailuku](../cities/wailuku-hi.md) (7), [Kealakekua](../cities/kealakekua-hi.md) (5)
+
+Every open job by city area, with pay and employers: [Honolulu, HI](https://nursingjobs.now/occupations/registered-nurse/in/honolulu-hi?utm_source=github&utm_medium=rn-jobs-list) (153), [Kahului, HI](https://nursingjobs.now/occupations/registered-nurse/in/kahului-hi?utm_source=github&utm_medium=rn-jobs-list) (70).
 
 **401 open in Hawaii. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $55.00 and $71.44, with $65.63 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/hawaii?utm_source=github&utm_medium=rn-jobs-list).
 

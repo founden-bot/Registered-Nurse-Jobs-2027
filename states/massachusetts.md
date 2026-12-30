@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Baystate Health and others, with the pay each posting states. Updated every day."
+description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Worcester](../cities/worcester-ma.md) (12), [Boston](../cities/boston-ma.md) (11)
+
+Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/registered-nurse/in/boston-ma?utm_source=github&utm_medium=rn-jobs-list) (2,571), [Worcester, MA](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list) (517), [Providence, RI](https://nursingjobs.now/occupations/registered-nurse/in/providence-ri?utm_source=github&utm_medium=rn-jobs-list) (512), [Springfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/springfield-ma?utm_source=github&utm_medium=rn-jobs-list) (323), [Pittsfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/pittsfield-ma?utm_source=github&utm_medium=rn-jobs-list) (143), [Barnstable Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/barnstable-town-ma?utm_source=github&utm_medium=rn-jobs-list) (108), [Amherst Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/amherst-town-ma?utm_source=github&utm_medium=rn-jobs-list) (74).
 
 **3,568 open in Massachusetts. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $51.95 and $63.52, with $56.98 in the middle. The 84 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
 

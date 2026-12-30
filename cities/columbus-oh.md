@@ -5,7 +5,7 @@ description: "21 open registered nurse jobs in Columbus, Ohio, with the pay each
 
 # RN Jobs in Columbus, OH (2027)
 
-**21 open registered nurse jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
+**21 open registered nurse jobs in Columbus, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 968 registered nurse jobs in the Columbus, OH area](https://nursingjobs.now/occupations/registered-nurse/in/columbus-oh?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

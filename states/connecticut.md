@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Connecticut (2027)"
-description: "1,328 open registered nurse jobs in Connecticut, at Masonicare, Pulse Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "1,328 open registered nurse jobs in Connecticut, at Masonicare, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Connecticut (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Connecticut by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [New Haven](../cities/new-haven-ct.md) (15), [Wallingford](../cities/wallingford-ct.md) (12), [Bridgeport](../cities/bridgeport-ct.md) (6), [Shelton](../cities/shelton-ct.md) (6), [Farmington](../cities/farmington-ct.md) (5)
+
+Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/registered-nurse/in/hartford-ct?utm_source=github&utm_medium=rn-jobs-list) (593), [Bridgeport, CT](https://nursingjobs.now/occupations/registered-nurse/in/bridgeport-ct?utm_source=github&utm_medium=rn-jobs-list) (306), [New Haven, CT](https://nursingjobs.now/occupations/registered-nurse/in/new-haven-ct?utm_source=github&utm_medium=rn-jobs-list) (294), [Norwich, CT](https://nursingjobs.now/occupations/registered-nurse/in/norwich-ct?utm_source=github&utm_medium=rn-jobs-list) (154), [Waterbury, CT](https://nursingjobs.now/occupations/registered-nurse/in/waterbury-ct?utm_source=github&utm_medium=rn-jobs-list) (119).
 
 **1,328 open in Connecticut. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.50 and $52.95, with $49.50 in the middle. The 62 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/connecticut?utm_source=github&utm_medium=rn-jobs-list).
 

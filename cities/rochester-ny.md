@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Rochester, NY (2027)"
-description: "42 open registered nurse jobs in Rochester, New York, with the pay each posting states. Updated every day."
+description: "43 open registered nurse jobs in Rochester, New York, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rochester, NY (2027)
 
-**42 open registered nurse jobs in Rochester, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
+**43 open registered nurse jobs in Rochester, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 937 registered nurse jobs in the Rochester, NY area](https://nursingjobs.now/occupations/registered-nurse/in/rochester-ny?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -40,6 +40,7 @@ description: "42 open registered nurse jobs in Rochester, New York, with the pay
 | Rochester Regional Health | [Registered Nurse - Cardiac Stroke Center - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-stroke-center-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 3 |
 | Rochester Regional Health | [Registered Nurse - Emergency Department - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.58/hour | Dec 3 |
 | Rochester Regional Health | [Registered Nurse - General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 3 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Rochester, NY](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 15 |
 | ARMStaffing | [Travel RN ICU - Rochester, NY - $2188 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-rochester-ny-2188-est-wkly-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2188.8/wk | Dec 29 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 29 |
 | Advantis Medical | [ICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/icu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,324-$3,146/wk | Dec 29 |

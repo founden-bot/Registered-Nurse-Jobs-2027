@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Delaware (2027)"
-description: "414 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "414 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Delaware (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=DE&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Newark](../cities/newark-de.md) (34), [Wilmington](../cities/wilmington-de.md) (17), [Lewes](../cities/lewes-de.md) (11), [Seaford](../cities/seaford-de.md) (7)
+
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,677), [Dover, DE](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list) (102).
 
 **414 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.00 and $54.74, with $54.74 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
 

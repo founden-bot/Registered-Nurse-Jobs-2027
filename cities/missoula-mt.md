@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Missoula, MT (2027)"
-description: "7 open registered nurse jobs in Missoula, Montana, with the pay each posting states. Updated every day."
+description: "8 open registered nurse jobs in Missoula, Montana, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missoula, MT (2027)
 
-**7 open registered nurse jobs in Missoula, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Montana, with filters](https://nursingjobs.now/occupations/registered-nurse/montana?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Missoula, MT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 85 registered nurse jobs in the Missoula, MT area](https://nursingjobs.now/occupations/registered-nurse/in/missoula-mt?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -13,6 +13,7 @@ description: "7 open registered nurse jobs in Missoula, Montana, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Missoula, MT](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-missoula-mt?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
 | ARMStaffing | [Travel RN House Supervisor - Missoula, MT - $2121 Est. Wkly - Missoula, MT](https://nursingjobs.now/jobs/armstaffing/travel-rn-house-supervisor-missoula-mt-2121-est-wkly-missoula-mt?utm_source=github&utm_medium=rn-jobs-list) | $2121.8/wk | Dec 29 |
 | Fastaff Travel Nursing | [Travel House Supervisor RN - Missoula, MT](https://nursingjobs.now/jobs/fastaff/travel-house-supervisor-rn-missoula-mt?utm_source=github&utm_medium=rn-jobs-list) | $2,179/wk | Dec 28 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |

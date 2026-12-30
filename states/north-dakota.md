@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in North Dakota (2027)"
-description: "759 open registered nurse jobs in North Dakota, at Sanford Health, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "759 open registered nurse jobs in North Dakota, at Sanford Health, Cross Country Healthcare, Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in North Dakota (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=ND&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bismarck](../cities/bismarck-nd.md) (19), [Dickinson](../cities/dickinson-nd.md) (10), [Fargo](../cities/fargo-nd.md) (8)
+
+Every open job by city area, with pay and employers: [Fargo, ND](https://nursingjobs.now/occupations/registered-nurse/in/fargo-nd?utm_source=github&utm_medium=rn-jobs-list) (263), [Bismarck, ND](https://nursingjobs.now/occupations/registered-nurse/in/bismarck-nd?utm_source=github&utm_medium=rn-jobs-list) (247), [Grand Forks, ND](https://nursingjobs.now/occupations/registered-nurse/in/grand-forks-nd?utm_source=github&utm_medium=rn-jobs-list) (55).
 
 **759 open in North Dakota. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.20 and $41.00, with $40.75 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/north-dakota?utm_source=github&utm_medium=rn-jobs-list).
 

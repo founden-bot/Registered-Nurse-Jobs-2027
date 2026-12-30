@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in District of Columbia (2027)"
-description: "428 open registered nurse jobs in District of Columbia, at Atlas MedStaff, Stone Harbor Staffing Group (Tidepoint), Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "428 open registered nurse jobs in District of Columbia, at Prime Time Healthcare, Supplemental Health Care, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in District of Columbia (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=DC&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Washington](../cities/washington-dc.md) (40)
+
+Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,598).
 
 **428 open in District of Columbia. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $50.94 and $55.88, with $52.36 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/district-of-columbia?utm_source=github&utm_medium=rn-jobs-list).
 

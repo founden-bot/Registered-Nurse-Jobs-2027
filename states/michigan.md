@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Michigan (2027)"
-description: "2,539 open registered nurse jobs in Michigan, at Lucid Staffing Solutions, Pulse Healthcare Services, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "2,539 open registered nurse jobs in Michigan, at LifePoint Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Michigan (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Grand Rapids](../cities/grand-rapids-mi.md) (6), [Ishpeming](../cities/ishpeming-mi.md) (6), [Marquette](../cities/marquette-mi.md) (6)
+
+Every open job by city area, with pay and employers: [Detroit, MI](https://nursingjobs.now/occupations/registered-nurse/in/detroit-mi?utm_source=github&utm_medium=rn-jobs-list) (780), [Grand Rapids, MI](https://nursingjobs.now/occupations/registered-nurse/in/grand-rapids-mi?utm_source=github&utm_medium=rn-jobs-list) (375), [South Bend, IN](https://nursingjobs.now/occupations/registered-nurse/in/south-bend-in?utm_source=github&utm_medium=rn-jobs-list) (213), [Ann Arbor, MI](https://nursingjobs.now/occupations/registered-nurse/in/ann-arbor-mi?utm_source=github&utm_medium=rn-jobs-list) (193), [Kalamazoo, MI](https://nursingjobs.now/occupations/registered-nurse/in/kalamazoo-mi?utm_source=github&utm_medium=rn-jobs-list) (166), [Traverse City, MI](https://nursingjobs.now/occupations/registered-nurse/in/traverse-city-mi?utm_source=github&utm_medium=rn-jobs-list) (130), [Muskegon, MI](https://nursingjobs.now/occupations/registered-nurse/in/muskegon-mi?utm_source=github&utm_medium=rn-jobs-list) (122), [Battle Creek, MI](https://nursingjobs.now/occupations/registered-nurse/in/battle-creek-mi?utm_source=github&utm_medium=rn-jobs-list) (106), [Lansing, MI](https://nursingjobs.now/occupations/registered-nurse/in/lansing-mi?utm_source=github&utm_medium=rn-jobs-list) (97), [Jackson, MI](https://nursingjobs.now/occupations/registered-nurse/in/jackson-mi?utm_source=github&utm_medium=rn-jobs-list) (91), [Niles, MI](https://nursingjobs.now/occupations/registered-nurse/in/niles-mi?utm_source=github&utm_medium=rn-jobs-list) (71), [Bay City, MI](https://nursingjobs.now/occupations/registered-nurse/in/bay-city-mi?utm_source=github&utm_medium=rn-jobs-list) (54), [Saginaw, MI](https://nursingjobs.now/occupations/registered-nurse/in/saginaw-mi?utm_source=github&utm_medium=rn-jobs-list) (47), [Flint, MI](https://nursingjobs.now/occupations/registered-nurse/in/flint-mi?utm_source=github&utm_medium=rn-jobs-list) (45), [Monroe, MI](https://nursingjobs.now/occupations/registered-nurse/in/monroe-mi?utm_source=github&utm_medium=rn-jobs-list) (19).
 
 **2,539 open in Michigan. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $39.50 and $57.28, with $44.45 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/michigan?utm_source=github&utm_medium=rn-jobs-list).
 

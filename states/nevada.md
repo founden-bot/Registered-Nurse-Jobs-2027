@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, Malone Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, LifePoint Health, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NV&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Reno](../cities/reno-nv.md) (20), [Elko](../cities/elko-nv.md) (17), [Las Vegas](../cities/las-vegas-nv.md) (7)
+
+Every open job by city area, with pay and employers: [Reno, NV](https://nursingjobs.now/occupations/registered-nurse/in/reno-nv?utm_source=github&utm_medium=rn-jobs-list) (264), [Las Vegas, NV](https://nursingjobs.now/occupations/registered-nurse/in/las-vegas-nv?utm_source=github&utm_medium=rn-jobs-list) (167), [Carson City, NV](https://nursingjobs.now/occupations/registered-nurse/in/carson-city-nv?utm_source=github&utm_medium=rn-jobs-list) (40).
 
 **546 open in Nevada. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $46.40 and $54.66, with $51.66 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nevada?utm_source=github&utm_medium=rn-jobs-list).
 

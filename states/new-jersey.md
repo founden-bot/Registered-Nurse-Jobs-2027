@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Jersey (2027)"
-description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Gifted Healthcare, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Jersey (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in New Jersey by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NJ&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Newark](../cities/newark-nj.md) (9), [New Brunswick](../cities/new-brunswick-nj.md) (5)
+
+Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list) (3,326), [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,677), [Allentown, PA](https://nursingjobs.now/occupations/registered-nurse/in/allentown-pa?utm_source=github&utm_medium=rn-jobs-list) (279), [Atlantic City, NJ](https://nursingjobs.now/occupations/registered-nurse/in/atlantic-city-nj?utm_source=github&utm_medium=rn-jobs-list) (213), [Trenton, NJ](https://nursingjobs.now/occupations/registered-nurse/in/trenton-nj?utm_source=github&utm_medium=rn-jobs-list) (68), [Vineland, NJ](https://nursingjobs.now/occupations/registered-nurse/in/vineland-nj?utm_source=github&utm_medium=rn-jobs-list) (57).
 
 **2,930 open in New Jersey. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $49.18 and $57.68, with $55.62 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-jersey?utm_source=github&utm_medium=rn-jobs-list).
 

@@ -5,7 +5,7 @@ description: "12 open registered nurse jobs in Fort Wayne, Indiana, with the pay
 
 # RN Jobs in Fort Wayne, IN (2027)
 
-**12 open registered nurse jobs in Fort Wayne, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Indiana, with filters](https://nursingjobs.now/occupations/registered-nurse/indiana?utm_source=github&utm_medium=rn-jobs-list).
+**12 open registered nurse jobs in Fort Wayne, IN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 238 registered nurse jobs in the Fort Wayne, IN area](https://nursingjobs.now/occupations/registered-nurse/in/fort-wayne-in?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

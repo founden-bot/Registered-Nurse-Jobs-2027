@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oklahoma (2027)"
-description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma (2027)
@@ -11,9 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/tulsa-ok.md) (13), [Kingfisher](../cities/kingfisher-ok.md) (5)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/tulsa-ok.md) (14), [Kingfisher](../cities/kingfisher-ok.md) (5)
 
-**1,550 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.37 and $64.31, with $49.42 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Oklahoma City, OK](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) (578), [Tulsa, OK](https://nursingjobs.now/occupations/registered-nurse/in/tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) (565), [Fort Smith, AR](https://nursingjobs.now/occupations/registered-nurse/in/fort-smith-ar?utm_source=github&utm_medium=rn-jobs-list) (106), [Enid, OK](https://nursingjobs.now/occupations/registered-nurse/in/enid-ok?utm_source=github&utm_medium=rn-jobs-list) (77).
+
+**1,550 open in Oklahoma. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $43.37 and $64.31, with $49.42 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -31,6 +33,7 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/
 | Mercy | [Registered Nurse - Med Surg Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 21 |
 | Mercy | [RN (ER) - Full Time - Mercy Hospital Watonga](https://nursingjobs.now/jobs/mercy/rn-er-full-time-mercy-hospital-watonga?utm_source=github&utm_medium=rn-jobs-list) | Watonga, OK |  | Dec 21 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK | $71,640-$125,370/yr | Dec 21 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Tulsa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK |  | Dec 17 |
 | Mercy | [RN - OB Emergency Department / Nights](https://nursingjobs.now/jobs/mercy/rn-ob-emergency-department-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 16 |
 | Mercy | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | Mercy | [RN - ICU / Nights](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |

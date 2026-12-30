@@ -5,7 +5,7 @@ description: "14 open registered nurse jobs in Wilkes-Barre, Pennsylvania, with 
 
 # RN Jobs in Wilkes-Barre, PA (2027)
 
-**14 open registered nurse jobs in Wilkes-Barre, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
+**14 open registered nurse jobs in Wilkes-Barre, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 237 registered nurse jobs in the Scranton, PA area](https://nursingjobs.now/occupations/registered-nurse/in/scranton-pa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

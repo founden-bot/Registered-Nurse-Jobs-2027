@@ -5,7 +5,7 @@ description: "6 open registered nurse jobs in Gadsden, Alabama, with the pay eac
 
 # RN Jobs in Gadsden, AL (2027)
 
-**6 open registered nurse jobs in Gadsden, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/occupations/registered-nurse/alabama?utm_source=github&utm_medium=rn-jobs-list).
+**6 open registered nurse jobs in Gadsden, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 115 registered nurse jobs in the Gadsden, AL area](https://nursingjobs.now/occupations/registered-nurse/in/gadsden-al?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

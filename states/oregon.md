@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oregon (2027)"
-description: "1,347 open registered nurse jobs in Oregon, at Providence, UnitedHealth Group, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,347 open registered nurse jobs in Oregon, at Providence, Fresenius Medical Care, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oregon (2027)
@@ -11,9 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Oregon by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Portland](../cities/portland-or.md) (28), [Medford](../cities/medford-or.md) (9), [Salem](../cities/salem-or.md) (6), [Corvallis](../cities/corvallis-or.md) (5)
+By city: [Portland](../cities/portland-or.md) (29), [Medford](../cities/medford-or.md) (9), [Salem](../cities/salem-or.md) (6), [Corvallis](../cities/corvallis-or.md) (5)
 
-**1,347 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.58 and $71.86, with $67.79 in the middle. The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/registered-nurse/in/portland-or?utm_source=github&utm_medium=rn-jobs-list) (632), [Salem, OR](https://nursingjobs.now/occupations/registered-nurse/in/salem-or?utm_source=github&utm_medium=rn-jobs-list) (160), [Medford, OR](https://nursingjobs.now/occupations/registered-nurse/in/medford-or?utm_source=github&utm_medium=rn-jobs-list) (131), [Eugene, OR](https://nursingjobs.now/occupations/registered-nurse/in/eugene-or?utm_source=github&utm_medium=rn-jobs-list) (55), [Albany, OR](https://nursingjobs.now/occupations/registered-nurse/in/albany-or?utm_source=github&utm_medium=rn-jobs-list) (53), [Bend, OR](https://nursingjobs.now/occupations/registered-nurse/in/bend-or?utm_source=github&utm_medium=rn-jobs-list) (49), [Corvallis, OR](https://nursingjobs.now/occupations/registered-nurse/in/corvallis-or?utm_source=github&utm_medium=rn-jobs-list) (25).
+
+**1,347 open in Oregon. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $59.58 and $71.86, with $67.79 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -33,6 +35,7 @@ By city: [Portland](../cities/portland-or.md) (28), [Medford](../cities/medford-
 | Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $38.09-$93.51/hr | Dec 17 |
 | Providence | [RN - Emergency Services Full Time with Multiple Shifts](https://nursingjobs.now/jobs/providence/rn-emergency-services-full-time-with-multiple-shifts?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $53.41-$80.45/hr | Dec 17 |
 | Providence | [RN Psych Adult](https://nursingjobs.now/jobs/providence/rn-psych-adult?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 17 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bend, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bend-or?utm_source=github&utm_medium=rn-jobs-list) | Bend, OR |  | Dec 16 |
 | Providence | [Navigator RN - Shared Infusion](https://nursingjobs.now/jobs/providence/navigator-rn-shared-infusion?utm_source=github&utm_medium=rn-jobs-list) | Newberg, OR | $50.14-$77.83/hr | Dec 15 |
 | Providence | [Clinic RN - Full Time](https://nursingjobs.now/jobs/providence/clinic-rn-full-time?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $39.19-$60.84/hr | Dec 15 |
 | Providence | [RN - IV Therapy](https://nursingjobs.now/jobs/providence/rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 14 |
@@ -40,6 +43,11 @@ By city: [Portland](../cities/portland-or.md) (28), [Medford](../cities/medford-
 | Providence | [Quality Assurance RN](https://nursingjobs.now/jobs/providence/quality-assurance-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 11 |
 | Providence | [Advanced Specialty Staff RN-Medical Forensics](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-medical-forensics?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 8 |
 | Providence | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Forest Grove, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-forest-grove-or?utm_source=github&utm_medium=rn-jobs-list) | Forest Grove, OR |  | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Portland, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-portland-or?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR |  | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Lebanon, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-lebanon-or?utm_source=github&utm_medium=rn-jobs-list) | Lebanon, OR |  | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Springfield, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-springfield-or?utm_source=github&utm_medium=rn-jobs-list) | Springfield, OR |  | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Eugene, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-eugene-or?utm_source=github&utm_medium=rn-jobs-list) | Eugene, OR |  | Dec 8 |
 | Providence | [RN Coordinator - Infusion](https://nursingjobs.now/jobs/providence/rn-coordinator-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 1 |
 | Providence | [Acute Care RN - Cardiac ICU Night](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-icu-night?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 1 |
 | Providence | [Clinic RN - General Cardiology](https://nursingjobs.now/jobs/providence/clinic-rn-general-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Newberg, OR | $42.04-$65.27/hr | Nov 25 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Tulsa, OK (2027)"
-description: "13 open registered nurse jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
+description: "14 open registered nurse jobs in Tulsa, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Tulsa, OK (2027)
 
-**13 open registered nurse jobs in Tulsa, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Oklahoma, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
+**14 open registered nurse jobs in Tulsa, OK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 565 registered nurse jobs in the Tulsa, OK area](https://nursingjobs.now/occupations/registered-nurse/in/tulsa-ok?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -15,6 +15,7 @@ description: "13 open registered nurse jobs in Tulsa, Oklahoma, with the pay eac
 |---|---|---|---|
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=rn-jobs-list) | $75,620 - $113,430/year | Dec 23 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | $71,640-$125,370/yr | Dec 21 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Tulsa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,618-$3,149/wk | Dec 29 |
 | Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Coast Medical Service | [RN: Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/coast-medical-service/rn-intensive-care-unit-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

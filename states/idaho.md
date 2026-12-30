@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "517 open registered nurse jobs in Idaho, at Lucid Staffing Solutions, Malone Healthcare, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "517 open registered nurse jobs in Idaho, at Advantis Medical, Coast Medical Service, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Idaho by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=ID&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Boise](../cities/boise-id.md) (9), [Twin Falls](../cities/twin-falls-id.md) (7), [Meridian](../cities/meridian-id.md) (6), [Nampa](../cities/nampa-id.md) (6), [Lewiston](../cities/lewiston-id.md) (5), [Pocatello](../cities/pocatello-id.md) (5)
+
+Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/registered-nurse/in/boise-id?utm_source=github&utm_medium=rn-jobs-list) (282), [Pocatello, ID](https://nursingjobs.now/occupations/registered-nurse/in/pocatello-id?utm_source=github&utm_medium=rn-jobs-list) (58), [Lewiston, ID](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-id?utm_source=github&utm_medium=rn-jobs-list) (53), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/registered-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=rn-jobs-list) (41), [Idaho Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/idaho-falls-id?utm_source=github&utm_medium=rn-jobs-list) (36), [Twin Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/twin-falls-id?utm_source=github&utm_medium=rn-jobs-list) (29), [Logan, UT](https://nursingjobs.now/occupations/registered-nurse/in/logan-ut?utm_source=github&utm_medium=rn-jobs-list) (11).
 
 **517 open in Idaho. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $42.50 and $52.63, with $47.40 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
 

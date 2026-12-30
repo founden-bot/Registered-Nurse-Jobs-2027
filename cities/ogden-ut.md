@@ -5,7 +5,7 @@ description: "11 open registered nurse jobs in Ogden, Utah, with the pay each po
 
 # RN Jobs in Ogden, UT (2027)
 
-**11 open registered nurse jobs in Ogden, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/occupations/registered-nurse/utah?utm_source=github&utm_medium=rn-jobs-list).
+**11 open registered nurse jobs in Ogden, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 52 registered nurse jobs in the Ogden, UT area](https://nursingjobs.now/occupations/registered-nurse/in/ogden-ut?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

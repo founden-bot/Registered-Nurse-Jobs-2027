@@ -5,7 +5,7 @@ description: "5 open registered nurse jobs in Kennewick, Washington, with the pa
 
 # RN Jobs in Kennewick, WA (2027)
 
-**5 open registered nurse jobs in Kennewick, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/occupations/registered-nurse/washington?utm_source=github&utm_medium=rn-jobs-list).
+**5 open registered nurse jobs in Kennewick, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 147 registered nurse jobs in the Kennewick, WA area](https://nursingjobs.now/occupations/registered-nurse/in/kennewick-wa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

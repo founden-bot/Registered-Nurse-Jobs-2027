@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maine (2027)"
-description: "791 open registered nurse jobs in Maine, at UnitedHealth Group, AMN Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "791 open registered nurse jobs in Maine, at UnitedHealth Group, Cross Country Healthcare, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maine (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=ME&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Lewiston](../cities/lewiston-me.md) (15), [Portland](../cities/portland-me.md) (12), [Brunswick](../cities/brunswick-me.md) (7), [Bangor](../cities/bangor-me.md) (6), [Westbrook](../cities/westbrook-me.md) (5)
+
+Every open job by city area, with pay and employers: [Portland, ME](https://nursingjobs.now/occupations/registered-nurse/in/portland-me?utm_source=github&utm_medium=rn-jobs-list) (309), [Lewiston, ME](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-me?utm_source=github&utm_medium=rn-jobs-list) (159), [Bangor, ME](https://nursingjobs.now/occupations/registered-nurse/in/bangor-me?utm_source=github&utm_medium=rn-jobs-list) (126).
 
 **791 open in Maine. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.38 and $49.90, with $45.92 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maine?utm_source=github&utm_medium=rn-jobs-list).
 

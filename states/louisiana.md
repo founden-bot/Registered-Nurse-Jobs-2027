@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Louisiana (2027)"
-description: "1,630 open registered nurse jobs in Louisiana, at CHRISTUS Health, Ochsner Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "1,630 open registered nurse jobs in Louisiana, at Ochsner Health, CHRISTUS Health, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Louisiana (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=LA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Shreveport](../cities/shreveport-la.md) (27), [New Orleans](../cities/new-orleans-la.md) (14), [Alexandria](../cities/alexandria-la.md) (12), [Lake Charles](../cities/lake-charles-la.md) (12), [DeRidder](../cities/deridder-la.md) (7), [Marrero](../cities/marrero-la.md) (7), [Baton Rouge](../cities/baton-rouge-la.md) (6), [Lafayette](../cities/lafayette-la.md) (6), [Slidell](../cities/slidell-la.md) (5)
+
+Every open job by city area, with pay and employers: [New Orleans, LA](https://nursingjobs.now/occupations/registered-nurse/in/new-orleans-la?utm_source=github&utm_medium=rn-jobs-list) (570), [Shreveport, LA](https://nursingjobs.now/occupations/registered-nurse/in/shreveport-la?utm_source=github&utm_medium=rn-jobs-list) (190), [Baton Rouge, LA](https://nursingjobs.now/occupations/registered-nurse/in/baton-rouge-la?utm_source=github&utm_medium=rn-jobs-list) (168), [Lafayette, LA](https://nursingjobs.now/occupations/registered-nurse/in/lafayette-la?utm_source=github&utm_medium=rn-jobs-list) (157), [Alexandria, LA](https://nursingjobs.now/occupations/registered-nurse/in/alexandria-la?utm_source=github&utm_medium=rn-jobs-list) (156), [Slidell, LA](https://nursingjobs.now/occupations/registered-nurse/in/slidell-la?utm_source=github&utm_medium=rn-jobs-list) (143), [Houma, LA](https://nursingjobs.now/occupations/registered-nurse/in/houma-la?utm_source=github&utm_medium=rn-jobs-list) (77), [Lake Charles, LA](https://nursingjobs.now/occupations/registered-nurse/in/lake-charles-la?utm_source=github&utm_medium=rn-jobs-list) (77), [Monroe, LA](https://nursingjobs.now/occupations/registered-nurse/in/monroe-la?utm_source=github&utm_medium=rn-jobs-list) (61).
 
 **1,630 open in Louisiana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.00 and $60.00, with $42.50 in the middle. The 106 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/louisiana?utm_source=github&utm_medium=rn-jobs-list).
 

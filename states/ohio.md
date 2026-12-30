@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Ohio (2027)"
-description: "4,703 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Lucid Staffing Solutions, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "4,703 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Ohio (2027)
@@ -11,9 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Ohio by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=OH&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbus](../cities/columbus-oh.md) (21), [Cleveland](../cities/cleveland-oh.md) (9), [Dayton](../cities/dayton-oh.md) (8), [Cincinnati](../cities/cincinnati-oh.md) (5)
+By city: [Columbus](../cities/columbus-oh.md) (21), [Cleveland](../cities/cleveland-oh.md) (10), [Dayton](../cities/dayton-oh.md) (8), [Cincinnati](../cities/cincinnati-oh.md) (5)
 
-**4,703 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.50 and $41.00, with $39.25 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Cleveland, OH](https://nursingjobs.now/occupations/registered-nurse/in/cleveland-oh?utm_source=github&utm_medium=rn-jobs-list) (1,393), [Columbus, OH](https://nursingjobs.now/occupations/registered-nurse/in/columbus-oh?utm_source=github&utm_medium=rn-jobs-list) (968), [Cincinnati, OH](https://nursingjobs.now/occupations/registered-nurse/in/cincinnati-oh?utm_source=github&utm_medium=rn-jobs-list) (911), [Dayton, OH](https://nursingjobs.now/occupations/registered-nurse/in/dayton-oh?utm_source=github&utm_medium=rn-jobs-list) (282), [Akron, OH](https://nursingjobs.now/occupations/registered-nurse/in/akron-oh?utm_source=github&utm_medium=rn-jobs-list) (250), [Toledo, OH](https://nursingjobs.now/occupations/registered-nurse/in/toledo-oh?utm_source=github&utm_medium=rn-jobs-list) (211), [Youngstown, OH](https://nursingjobs.now/occupations/registered-nurse/in/youngstown-oh?utm_source=github&utm_medium=rn-jobs-list) (158), [Huntington, WV](https://nursingjobs.now/occupations/registered-nurse/in/huntington-wv?utm_source=github&utm_medium=rn-jobs-list) (136), [Canton, OH](https://nursingjobs.now/occupations/registered-nurse/in/canton-oh?utm_source=github&utm_medium=rn-jobs-list) (117), [Wheeling, WV](https://nursingjobs.now/occupations/registered-nurse/in/wheeling-wv?utm_source=github&utm_medium=rn-jobs-list) (113), [Lima, OH](https://nursingjobs.now/occupations/registered-nurse/in/lima-oh?utm_source=github&utm_medium=rn-jobs-list) (107), [Weirton, WV](https://nursingjobs.now/occupations/registered-nurse/in/weirton-wv?utm_source=github&utm_medium=rn-jobs-list) (101), [Mansfield, OH](https://nursingjobs.now/occupations/registered-nurse/in/mansfield-oh?utm_source=github&utm_medium=rn-jobs-list) (94), [Springfield, OH](https://nursingjobs.now/occupations/registered-nurse/in/springfield-oh?utm_source=github&utm_medium=rn-jobs-list) (79), [Sandusky, OH](https://nursingjobs.now/occupations/registered-nurse/in/sandusky-oh?utm_source=github&utm_medium=rn-jobs-list) (14).
+
+**4,703 open in Ohio. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $37.50 and $41.00, with $39.25 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/ohio?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -51,6 +53,9 @@ By city: [Columbus](../cities/columbus-oh.md) (21), [Cleveland](../cities/clevel
 | Maxim Healthcare Services | [RN - Full Time Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Strongsville, OH | $30 - $40 / per hour | Dec 9 |
 | Maxim Healthcare Services | [RN - Part Time to Full Time Flexible Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-to-full-time-flexible-shifts?utm_source=github&utm_medium=rn-jobs-list) | Westlake, OH | $30 - $40 / per hour | Dec 9 |
 | Maxim Healthcare Services | [RN -Transition Team Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-transition-team-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH | $40 / per hour | Dec 9 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Cleveland, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-cleveland-oh?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH |  | Dec 8 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Marion, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-marion-oh?utm_source=github&utm_medium=rn-jobs-list) | Marion, OH |  | Dec 8 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Amherst, OH](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-amherst-oh?utm_source=github&utm_medium=rn-jobs-list) | Amherst, OH |  | Oct 21 |
 | Gifted Healthcare | [Travel Local LTAC Registered Nurse (RN) job in Canton, OH - Canton, OH](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-ltac-registered-nurse-rn-job-in-canton-oh-canton-oh?utm_source=github&utm_medium=rn-jobs-list) | Canton, OH |  | Dec 29 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Dayton, OH | $2,422-$3,588/wk | Dec 29 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Columbus, Canton and 2 more, OH | $2,418-$3,788/wk | Dec 29 |

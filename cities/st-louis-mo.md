@@ -5,7 +5,7 @@ description: "30 open registered nurse jobs in St. Louis, Missouri, with the pay
 
 # RN Jobs in St. Louis, MO (2027)
 
-**30 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**30 open registered nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 1,567 registered nurse jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

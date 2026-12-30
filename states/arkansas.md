@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arkansas (2027)"
-description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "936 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, LifePoint Health and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arkansas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Fort Smith](../cities/fort-smith-ar.md) (22), [Little Rock](../cities/little-rock-ar.md) (15), [Rogers](../cities/rogers-ar.md) (10), [Hot Springs](../cities/hot-springs-ar.md) (7)
+
+Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (575), [Little Rock, AR](https://nursingjobs.now/occupations/registered-nurse/in/little-rock-ar?utm_source=github&utm_medium=rn-jobs-list) (290), [Fayetteville, AR](https://nursingjobs.now/occupations/registered-nurse/in/fayetteville-ar?utm_source=github&utm_medium=rn-jobs-list) (124), [Fort Smith, AR](https://nursingjobs.now/occupations/registered-nurse/in/fort-smith-ar?utm_source=github&utm_medium=rn-jobs-list) (106), [Jonesboro, AR](https://nursingjobs.now/occupations/registered-nurse/in/jonesboro-ar?utm_source=github&utm_medium=rn-jobs-list) (82), [Hot Springs, AR](https://nursingjobs.now/occupations/registered-nurse/in/hot-springs-ar?utm_source=github&utm_medium=rn-jobs-list) (60), [Texarkana, TX](https://nursingjobs.now/occupations/registered-nurse/in/texarkana-tx?utm_source=github&utm_medium=rn-jobs-list) (40).
 
 **936 open in Arkansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $38.00 and $43.46, with $39.07 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
 

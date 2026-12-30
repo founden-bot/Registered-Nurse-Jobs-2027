@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Mexico (2027)"
-description: "1,149 open registered nurse jobs in New Mexico, at CHRISTUS Health, Lucid Staffing Solutions, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,149 open registered nurse jobs in New Mexico, at CHRISTUS Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Mexico (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NM&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Santa Fe](../cities/santa-fe-nm.md) (25), [Albuquerque](../cities/albuquerque-nm.md) (15), [Alamogordo](../cities/alamogordo-nm.md) (14), [Las Cruces](../cities/las-cruces-nm.md) (12), [Los Alamos](../cities/los-alamos-nm.md) (5)
+
+Every open job by city area, with pay and employers: [Albuquerque, NM](https://nursingjobs.now/occupations/registered-nurse/in/albuquerque-nm?utm_source=github&utm_medium=rn-jobs-list) (435), [Las Cruces, NM](https://nursingjobs.now/occupations/registered-nurse/in/las-cruces-nm?utm_source=github&utm_medium=rn-jobs-list) (183), [Santa Fe, NM](https://nursingjobs.now/occupations/registered-nurse/in/santa-fe-nm?utm_source=github&utm_medium=rn-jobs-list) (138), [Farmington, NM](https://nursingjobs.now/occupations/registered-nurse/in/farmington-nm?utm_source=github&utm_medium=rn-jobs-list) (108).
 
 **1,149 open in New Mexico. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.00 and $45.50, with $45.50 in the middle. The 70 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-mexico?utm_source=github&utm_medium=rn-jobs-list).
 

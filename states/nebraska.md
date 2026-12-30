@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nebraska (2027)"
-description: "950 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, Lucid Staffing Solutions, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "950 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nebraska (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NE&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Omaha](../cities/omaha-ne.md) (27), [Lincoln](../cities/lincoln-ne.md) (7)
+
+Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/registered-nurse/in/omaha-ne?utm_source=github&utm_medium=rn-jobs-list) (533), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (101), [Lincoln, NE](https://nursingjobs.now/occupations/registered-nurse/in/lincoln-ne?utm_source=github&utm_medium=rn-jobs-list) (87), [Grand Island, NE](https://nursingjobs.now/occupations/registered-nurse/in/grand-island-ne?utm_source=github&utm_medium=rn-jobs-list) (44).
 
 **950 open in Nebraska. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.00 and $44.90, with $42.66 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nebraska?utm_source=github&utm_medium=rn-jobs-list).
 

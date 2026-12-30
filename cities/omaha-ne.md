@@ -5,7 +5,7 @@ description: "27 open registered nurse jobs in Omaha, Nebraska, with the pay eac
 
 # RN Jobs in Omaha, NE (2027)
 
-**27 open registered nurse jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/occupations/registered-nurse/nebraska?utm_source=github&utm_medium=rn-jobs-list).
+**27 open registered nurse jobs in Omaha, NE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 533 registered nurse jobs in the Omaha, NE area](https://nursingjobs.now/occupations/registered-nurse/in/omaha-ne?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

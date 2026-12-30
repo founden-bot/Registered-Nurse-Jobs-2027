@@ -5,7 +5,7 @@ description: "7 open registered nurse jobs in Las Vegas, Nevada, with the pay ea
 
 # RN Jobs in Las Vegas, NV (2027)
 
-**7 open registered nurse jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/occupations/registered-nurse/nevada?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Las Vegas, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 167 registered nurse jobs in the Las Vegas, NV area](https://nursingjobs.now/occupations/registered-nurse/in/las-vegas-nv?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

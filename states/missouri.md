@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Missouri (2027)"
-description: "3,420 open registered nurse jobs in Missouri, at Mercy, Saint Luke's Health System, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "3,420 open registered nurse jobs in Missouri, at Saint Luke's Health System, Mercy, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missouri (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [St. Louis](../cities/st-louis-mo.md) (30), [Kansas City](../cities/kansas-city-mo.md) (29), [Lee's Summit](../cities/lee-s-summit-mo.md) (16), [Springfield](../cities/springfield-mo.md) (12)
+
+Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list) (1,567), [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,120), [Springfield, MO](https://nursingjobs.now/occupations/registered-nurse/in/springfield-mo?utm_source=github&utm_medium=rn-jobs-list) (399), [Columbia, MO](https://nursingjobs.now/occupations/registered-nurse/in/columbia-mo?utm_source=github&utm_medium=rn-jobs-list) (316), [Cape Girardeau, MO](https://nursingjobs.now/occupations/registered-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=rn-jobs-list) (154), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (106), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (67), [Jefferson City, MO](https://nursingjobs.now/occupations/registered-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=rn-jobs-list) (63).
 
 **3,420 open in Missouri. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 110 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 

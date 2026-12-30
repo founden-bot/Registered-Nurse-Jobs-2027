@@ -5,7 +5,7 @@ description: "9 open registered nurse jobs in Charleston, South Carolina, with t
 
 # RN Jobs in Charleston, SC (2027)
 
-**9 open registered nurse jobs in Charleston, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Carolina, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
+**9 open registered nurse jobs in Charleston, SC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 509 registered nurse jobs in the Charleston, SC area](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

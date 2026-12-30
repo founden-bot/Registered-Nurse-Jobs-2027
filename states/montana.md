@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "703 open registered nurse jobs in Montana, at AMN Healthcare, Advantis Medical, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "703 open registered nurse jobs in Montana, at LifePoint Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)
@@ -11,12 +11,15 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Billings](../cities/billings-mt.md) (7), [Helena](../cities/helena-mt.md) (7), [Missoula](../cities/missoula-mt.md) (7), [Bozeman](../cities/bozeman-mt.md) (6), [Lewistown](../cities/lewistown-mt.md) (5)
+By city: [Missoula](../cities/missoula-mt.md) (8), [Billings](../cities/billings-mt.md) (7), [Helena](../cities/helena-mt.md) (7), [Bozeman](../cities/bozeman-mt.md) (6), [Lewistown](../cities/lewistown-mt.md) (5)
 
-**703 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.45 and $51.69, with $46.26 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/montana?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Billings, MT](https://nursingjobs.now/occupations/registered-nurse/in/billings-mt?utm_source=github&utm_medium=rn-jobs-list) (176), [Bozeman, MT](https://nursingjobs.now/occupations/registered-nurse/in/bozeman-mt?utm_source=github&utm_medium=rn-jobs-list) (134), [Missoula, MT](https://nursingjobs.now/occupations/registered-nurse/in/missoula-mt?utm_source=github&utm_medium=rn-jobs-list) (85), [Helena, MT](https://nursingjobs.now/occupations/registered-nurse/in/helena-mt?utm_source=github&utm_medium=rn-jobs-list) (64), [Great Falls, MT](https://nursingjobs.now/occupations/registered-nurse/in/great-falls-mt?utm_source=github&utm_medium=rn-jobs-list) (56).
+
+**703 open in Montana. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $41.45 and $51.69, with $46.26 in the middle. The 41 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/montana?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Missoula, MT](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-missoula-mt?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT |  | Dec 8 |
 | White Glove Placement | [Travel RN - Emergency Room Jobs in Plains, MT - Plains, MT](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-emergency-room-jobs-in-plains-mt-plains-mt?utm_source=github&utm_medium=rn-jobs-list) | Plains, MT | $2219-$2295/wk | Dec 29 |
 | Gifted Healthcare | [Travel Labor & Delivery Registered Nurse (RN) job in Lewistown, MT - Lewistown, MT](https://nursingjobs.now/jobs/gifted-healthcare/travel-labor-delivery-registered-nurse-rn-job-in-lewistown-mt-lewistown-mt?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, MT |  | Dec 29 |
 | TotalMed | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Bozeman, MT | $2,445-$3,018/wk | Dec 29 |

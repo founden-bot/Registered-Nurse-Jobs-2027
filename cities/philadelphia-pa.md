@@ -5,7 +5,7 @@ description: "10 open registered nurse jobs in Philadelphia, Pennsylvania, with 
 
 # RN Jobs in Philadelphia, PA (2027)
 
-**10 open registered nurse jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 1,677 registered nurse jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

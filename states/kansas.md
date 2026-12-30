@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,573 open registered nurse jobs in Kansas, at Mercy, Lucid Staffing Solutions, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,573 open registered nurse jobs in Kansas, at Mercy, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=KS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (21), [Kansas City](../cities/kansas-city-ks.md) (5), [Pittsburg](../cities/pittsburg-ks.md) (5)
+
+Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,120), [Wichita, KS](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list) (377), [Topeka, KS](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list) (158), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (106), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (67), [Lawrence, KS](https://nursingjobs.now/occupations/registered-nurse/in/lawrence-ks?utm_source=github&utm_medium=rn-jobs-list) (58), [Manhattan, KS](https://nursingjobs.now/occupations/registered-nurse/in/manhattan-ks?utm_source=github&utm_medium=rn-jobs-list) (58).
 
 **1,573 open in Kansas. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $40.62 and $46.94, with $46.94 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
 

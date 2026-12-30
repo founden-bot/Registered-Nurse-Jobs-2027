@@ -5,7 +5,7 @@ description: "19 open registered nurse jobs in Sioux Falls, South Dakota, with t
 
 # RN Jobs in Sioux Falls, SD (2027)
 
-**19 open registered nurse jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
+**19 open registered nurse jobs in Sioux Falls, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 310 registered nurse jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

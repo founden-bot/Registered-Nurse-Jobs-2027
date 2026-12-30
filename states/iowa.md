@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Iowa (2027)"
-description: "2,044 open registered nurse jobs in Iowa, at Lucid Staffing Solutions, Pulse Healthcare Services, Sanford Health and others, with the pay each posting states. Updated every day."
+description: "2,044 open registered nurse jobs in Iowa, at LifePoint Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Iowa (2027)
@@ -12,6 +12,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 [New registered nurse jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=IA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Des Moines](../cities/des-moines-ia.md) (9), [Mason City](../cities/mason-city-ia.md) (8), [Ottumwa](../cities/ottumwa-ia.md) (7)
+
+Every open job by city area, with pay and employers: [Des Moines, IA](https://nursingjobs.now/occupations/registered-nurse/in/des-moines-ia?utm_source=github&utm_medium=rn-jobs-list) (555), [Omaha, NE](https://nursingjobs.now/occupations/registered-nurse/in/omaha-ne?utm_source=github&utm_medium=rn-jobs-list) (533), [Iowa City, IA](https://nursingjobs.now/occupations/registered-nurse/in/iowa-city-ia?utm_source=github&utm_medium=rn-jobs-list) (354), [Davenport, IA](https://nursingjobs.now/occupations/registered-nurse/in/davenport-ia?utm_source=github&utm_medium=rn-jobs-list) (242), [Waterloo, IA](https://nursingjobs.now/occupations/registered-nurse/in/waterloo-ia?utm_source=github&utm_medium=rn-jobs-list) (133), [Dubuque, IA](https://nursingjobs.now/occupations/registered-nurse/in/dubuque-ia?utm_source=github&utm_medium=rn-jobs-list) (130), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (101), [Cedar Rapids, IA](https://nursingjobs.now/occupations/registered-nurse/in/cedar-rapids-ia?utm_source=github&utm_medium=rn-jobs-list) (84), [Ames, IA](https://nursingjobs.now/occupations/registered-nurse/in/ames-ia?utm_source=github&utm_medium=rn-jobs-list) (19).
 
 **2,044 open in Iowa. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.50 and $46.76, with $40.75 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/iowa?utm_source=github&utm_medium=rn-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Carolina (2027)"
-description: "2,216 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "2,216 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Carolina (2027)
@@ -11,9 +11,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SC&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Columbia](../cities/columbia-sc.md) (13), [Florence](../cities/florence-sc.md) (11), [Charleston](../cities/charleston-sc.md) (9), [Beaufort](../cities/beaufort-sc.md) (6), [Mullins](../cities/mullins-sc.md) (6)
+By city: [Columbia](../cities/columbia-sc.md) (14), [Florence](../cities/florence-sc.md) (11), [Charleston](../cities/charleston-sc.md) (9), [Beaufort](../cities/beaufort-sc.md) (6), [Mullins](../cities/mullins-sc.md) (6)
 
-**2,216 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.00 and $45.95, with $41.45 in the middle. The 64 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
+Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/registered-nurse/in/charlotte-nc?utm_source=github&utm_medium=rn-jobs-list) (1,114), [Charleston, SC](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list) (509), [Augusta, GA](https://nursingjobs.now/occupations/registered-nurse/in/augusta-ga?utm_source=github&utm_medium=rn-jobs-list) (435), [Florence, SC](https://nursingjobs.now/occupations/registered-nurse/in/florence-sc?utm_source=github&utm_medium=rn-jobs-list) (322), [Columbia, SC](https://nursingjobs.now/occupations/registered-nurse/in/columbia-sc?utm_source=github&utm_medium=rn-jobs-list) (318), [Greenville, SC](https://nursingjobs.now/occupations/registered-nurse/in/greenville-sc?utm_source=github&utm_medium=rn-jobs-list) (278), [Spartanburg, SC](https://nursingjobs.now/occupations/registered-nurse/in/spartanburg-sc?utm_source=github&utm_medium=rn-jobs-list) (119), [Myrtle Beach, SC](https://nursingjobs.now/occupations/registered-nurse/in/myrtle-beach-sc?utm_source=github&utm_medium=rn-jobs-list) (112), [Hilton Head Island, SC](https://nursingjobs.now/occupations/registered-nurse/in/hilton-head-island-sc?utm_source=github&utm_medium=rn-jobs-list) (110), [Sumter, SC](https://nursingjobs.now/occupations/registered-nurse/in/sumter-sc?utm_source=github&utm_medium=rn-jobs-list) (52).
+
+**2,216 open in South Carolina. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $36.00 and $45.95, with $41.45 in the middle. The 66 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -22,11 +24,13 @@ By city: [Columbia](../cities/columbia-sc.md) (13), [Florence](../cities/florenc
 | UnitedHealth Group | [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Darlington, Columbia and 5 more, SC | $32.65-$57.13/hr | Dec 28 |
 | Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Irmo, Greenville and 9 more, SC |  | Dec 24 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Beaufort and West Columbia, SC |  | Dec 23 |
+| Fresenius Medical Care | [Charge Registered Nurse - RN - Georgetown, SC](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-georgetown-sc?utm_source=github&utm_medium=rn-jobs-list) | Georgetown, SC |  | Dec 18 |
 | MUSC Health | [Registered Nurse II - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-10e-orthopedics?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 18 |
 | MUSC Health | [Registered Nurse II - 6E Stepdown Transplant](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-6e-stepdown-transplant?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 18 |
 | UnitedHealth Group | [RN Behavioral Health Psych Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-behavioral-health-psych-home-health?utm_source=github&utm_medium=rn-jobs-list) | Clinton, SC | $34.46 - $51.69 hourly | Dec 18 |
 | UnitedHealth Group | [RN Hospice Nurse - Orangeburg, SC](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-orangeburg-sc?utm_source=github&utm_medium=rn-jobs-list) | West Columbia, SC | $71,640 - $107,460/year | Dec 18 |
 | Maxim Healthcare Services | [1.1 RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Fort Mill, SC | $32-$34/hr | Dec 14 |
+| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-columbia-sc?utm_source=github&utm_medium=rn-jobs-list) | Columbia, SC |  | Dec 9 |
 | MUSC Health | [Registered Nurse - Adult Acute Care - Float Team](https://nursingjobs.now/jobs/musc-health/registered-nurse-adult-acute-care-float-team?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 2 |
 | MUSC Health | [Registered Nurse / Orthopedic MedSurg / Nights / Part-time](https://nursingjobs.now/jobs/musc-health/registered-nurse-orthopedic-medsurg-nights-part-time?utm_source=github&utm_medium=rn-jobs-list) | Lancaster, SC |  | Nov 6 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Days](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |
