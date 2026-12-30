@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,205 open registered nurse jobs in Colorado, at Advantis Medical, Coast Medical Service, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "2,205 open registered nurse jobs in Colorado, at Stone Harbor Staffing Group (Tidepoint), ARMStaffing, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)

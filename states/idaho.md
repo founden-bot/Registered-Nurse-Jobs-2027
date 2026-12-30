@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "517 open registered nurse jobs in Idaho, at Advantis Medical, Coast Medical Service, Life Care Centers of America and others, with the pay each posting states. Updated every day."
+description: "517 open registered nurse jobs in Idaho, at Stone Harbor Staffing Group (Tidepoint), Atlas MedStaff, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)

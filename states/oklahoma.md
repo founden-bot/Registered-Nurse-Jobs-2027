@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oklahoma (2027)"
-description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,550 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Connecticut (2027)"
-description: "1,328 open registered nurse jobs in Connecticut, at Masonicare, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "1,328 open registered nurse jobs in Connecticut, at Masonicare, Atlas MedStaff, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Connecticut (2027)

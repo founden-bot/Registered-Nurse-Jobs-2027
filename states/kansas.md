@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,573 open registered nurse jobs in Kansas, at Mercy, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "1,573 open registered nurse jobs in Kansas, at Mercy, Coast Medical Service, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)

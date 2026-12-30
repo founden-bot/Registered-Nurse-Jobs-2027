@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, LifePoint Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "546 open registered nurse jobs in Nevada, at Maxim Healthcare Services, Atlas MedStaff, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)

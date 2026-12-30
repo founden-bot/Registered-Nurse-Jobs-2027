@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "590 open registered nurse jobs in Alaska, at Providence, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "590 open registered nurse jobs in Alaska, at Providence, Stone Harbor Staffing Group (Tidepoint), Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)
