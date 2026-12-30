@@ -5,14 +5,15 @@ description: "Open registered nurse jobs at Methodist Health System (Dallas), wi
 
 # Methodist Health System (Dallas): registered nurse jobs (2027)
 
-**20 open registered nurse jobs at Methodist Health System (Dallas), from its own job site. Updated Dec 29, 2026.** [Methodist Health System (Dallas) on NursingJobs.Now](https://nursingjobs.now/employers/methodist-health-system-dallas?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**21 open registered nurse jobs at Methodist Health System (Dallas), from its own job site. Updated Dec 30, 2026.** [Methodist Health System (Dallas) on NursingJobs.Now](https://nursingjobs.now/employers/methodist-health-system-dallas?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN - General Surgery Telemetry - Days - $10K Sign On Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-general-surgery-telemetry-days-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 29 |
 | [Registered Nurse - Intermediate Care Unit - FT Days ($15,000 Sign-on Bonus)](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-intermediate-care-unit-ft-days-15-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 28 |
 | [Registered Nurse - Emergency Department - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-days?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 22 |
 | [Registered Nurse - Emergency Department - Mids 12-12 - $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-12-12-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 17 |

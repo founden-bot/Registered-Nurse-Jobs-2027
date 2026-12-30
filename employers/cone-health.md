@@ -5,17 +5,18 @@ description: "Open registered nurse jobs at Cone Health, with the pay each posti
 
 # Cone Health: registered nurse jobs (2027)
 
-**26 open registered nurse jobs at Cone Health, from its own job site. Updated Dec 29, 2026.** [Cone Health on NursingJobs.Now](https://nursingjobs.now/employers/cone-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**27 open registered nurse jobs at Cone Health, from its own job site. Updated Dec 30, 2026.** [Cone Health on NursingJobs.Now](https://nursingjobs.now/employers/cone-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
 | [ARMC ED RN WEO 30K SOBO 11a-11p/7a-7p](https://nursingjobs.now/jobs/cone-health/armc-ed-rn-weo-30k-sobo-11a-11p-7a-7p?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Dec 21 |
+| [Moses Cone ED RN Part Time Days](https://nursingjobs.now/jobs/cone-health/moses-cone-ed-rn-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 21 |
 | [RN LTC Per Diem Annie Penn Nursing Center](https://nursingjobs.now/jobs/cone-health/rn-ltc-per-diem-annie-penn-nursing-center?utm_source=github&utm_medium=rn-jobs-list) | Reidsville, NC |  | Dec 16 |
-| [Mental Health Technician Nurse Secretary](https://nursingjobs.now/jobs/cone-health/mental-health-technician-nurse-secretary?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 15 |
+| [RN ED Evenings (32hrs/week) Annie Penn Hospital 8K Sign On](https://nursingjobs.now/jobs/cone-health/rn-ed-evenings-32hrs-week-annie-penn-hospital-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Reidsville, NC |  | Dec 10 |
 | [RN Outpatient OR](https://nursingjobs.now/jobs/cone-health/rn-outpatient-or?utm_source=github&utm_medium=rn-jobs-list) | Mebane, NC |  | Dec 4 |
 | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Greensboro and Burlington, NC |  | Dec 2 |
 | [Labor and Delivery WEO Nightshift RN - 8,000 Sign On](https://nursingjobs.now/jobs/cone-health/labor-and-delivery-weo-nightshift-rn-8-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Nov 25 |

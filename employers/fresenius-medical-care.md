@@ -5,9 +5,9 @@ description: "Open registered nurse jobs at Fresenius Medical Care, with the pay
 
 # Fresenius Medical Care: registered nurse jobs (2027)
 
-**45 open registered nurse jobs at Fresenius Medical Care, from its own job site. Updated Dec 29, 2026.** [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**52 open registered nurse jobs at Fresenius Medical Care, from its own job site. Updated Dec 30, 2026.** [Fresenius Medical Care on NursingJobs.Now](https://nursingjobs.now/employers/fresenius-medical-care?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
@@ -18,6 +18,7 @@ description: "Open registered nurse jobs at Fresenius Medical Care, with the pay
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Tulsa, OK](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK |  | Dec 17 |
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bend, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bend-or?utm_source=github&utm_medium=rn-jobs-list) | Bend, OR |  | Dec 16 |
 | [Charge Registered Nurse - RN - Chicago, IL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-chicago-il?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL |  | Dec 11 |
+| [Clinical Coordinator - Charge Registered Nurse - Dialysis - Apex, NC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-apex-nc?utm_source=github&utm_medium=rn-jobs-list) | Apex, NC |  | Dec 10 |
 | [Charge Registered Nurse - RN - Rocky Mount, NC](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-rocky-mount-nc?utm_source=github&utm_medium=rn-jobs-list) | Rocky Mount, NC |  | Dec 9 |
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-columbia-sc?utm_source=github&utm_medium=rn-jobs-list) | Columbia, SC |  | Dec 9 |
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Tarboro, NC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-tarboro-nc?utm_source=github&utm_medium=rn-jobs-list) | Tarboro, NC |  | Dec 9 |
@@ -27,9 +28,9 @@ description: "Open registered nurse jobs at Fresenius Medical Care, with the pay
 | [Charge Registered Nurse - RN - Cleveland, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-cleveland-oh?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH |  | Dec 8 |
 | [Charge Registered Nurse - RN - El Cajon, CA](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-el-cajon-ca?utm_source=github&utm_medium=rn-jobs-list) | El Cajon, CA | $25.00 - $69.00/hour | Dec 8 |
 | [Charge Registered Nurse - RN - Hollywood, FL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-hollywood-fl?utm_source=github&utm_medium=rn-jobs-list) | Hollywood, FL |  | Dec 8 |
+| [Charge Registered Nurse - RN - Jackson, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-jackson-ms?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Dec 8 |
 | [Charge Registered Nurse - RN - Marion, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-marion-oh?utm_source=github&utm_medium=rn-jobs-list) | Marion, OH |  | Dec 8 |
 | [Charge Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 8 |
-| [Charge Registered Nurse - RN - Moreno Valley, CA](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-moreno-valley-ca?utm_source=github&utm_medium=rn-jobs-list) | Moreno Valley, CA | $41.00 - $69.00/hour | Dec 8 |
 | [Charge Registered Nurse - RN - Phoenix, AZ](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-phoenix-az?utm_source=github&utm_medium=rn-jobs-list) | Phoenix, AZ |  | Dec 8 |
 | [Charge Registered Nurse - RN - Venice, FL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-venice-fl?utm_source=github&utm_medium=rn-jobs-list) | Venice, FL |  | Dec 8 |
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bremen, GA](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bremen-ga?utm_source=github&utm_medium=rn-jobs-list) | Bremen, GA |  | Dec 8 |
@@ -50,11 +51,17 @@ description: "Open registered nurse jobs at Fresenius Medical Care, with the pay
 | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Amherst, OH](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-amherst-oh?utm_source=github&utm_medium=rn-jobs-list) | Amherst, OH |  | Oct 21 |
 | [Charge Registered Nurse - RN - Syracuse, NY](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-syracuse-ny?utm_source=github&utm_medium=rn-jobs-list) | Syracuse, NY |  | Oct 9 |
 | [Charge Registered Nurse - RN - Rochester, NY](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Sep 15 |
-| [Clinical Coordinator - Charge Registered Nurse - Dialysis - Flagstaff, AZ](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, AZ |  | Dec 29 |
-| [Outpatient Registered Nurse - RN - Auburndale, FL](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-auburndale-fl?utm_source=github&utm_medium=rn-jobs-list) | Auburndale, FL |  | Dec 29 |
-| [Outpatient Registered Nurse - RN - Bronx, NY](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-bronx-ny?utm_source=github&utm_medium=rn-jobs-list) | Bronx, NY | $35.00 - $60.00/hour | Dec 29 |
-| [Outpatient Registered Nurse - RN - Casselberry, FL](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-casselberry-fl?utm_source=github&utm_medium=rn-jobs-list) | Casselberry, FL |  | Dec 29 |
-| [Acute Inpatient Registered Nurse - RN - Dialysis - New Brunswick, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/acute-inpatient-registered-nurse-rn-dialysis-new-brunswick-nj?utm_source=github&utm_medium=rn-jobs-list) | New Brunswick, NJ |  | Dec 28 |
-| [Acute Inpatient Registered Nurse - RN - Dialysis - Savannah, GA](https://nursingjobs.now/jobs/fresenius-medical-care/acute-inpatient-registered-nurse-rn-dialysis-savannah-ga?utm_source=github&utm_medium=rn-jobs-list) | Savannah, GA |  | Dec 28 |
-| [New Graduate Nurse- RN - Lansing, MI](https://nursingjobs.now/jobs/fresenius-medical-care/new-graduate-nurse-rn-lansing-mi?utm_source=github&utm_medium=rn-jobs-list) | Lansing, MI |  | Dec 28 |
-| [Registered Nurse - RN - Claremont, NH](https://nursingjobs.now/jobs/fresenius-medical-care/registered-nurse-rn-claremont-nh?utm_source=github&utm_medium=rn-jobs-list) | Claremont, NH |  | Dec 28 |
+| [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bullhead City, AZ](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bullhead-city-az?utm_source=github&utm_medium=rn-jobs-list) | Bullhead City, AZ |  | Dec 30 |
+| [Clinical Coordinator - Charge Registered Nurse - Dialysis - Carlsbad, NM](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-carlsbad-nm?utm_source=github&utm_medium=rn-jobs-list) | Carlsbad, NM |  | Dec 30 |
+| [Outpatient Registered Nurse - RN - Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-columbia-sc?utm_source=github&utm_medium=rn-jobs-list) | Columbia, SC |  | Dec 30 |
+| [Outpatient Registered Nurse - RN - Hamilton, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-hamilton-nj?utm_source=github&utm_medium=rn-jobs-list) | Hamilton Township, NJ | $33.00 - $56.00/hour | Dec 30 |
+| [Outpatient Registered Nurse - RN - Lumberton, NC](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-lumberton-nc?utm_source=github&utm_medium=rn-jobs-list) | Lumberton, NC |  | Dec 30 |
+| [Outpatient Registered Nurse - RN - Mason City, IA](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-mason-city-ia?utm_source=github&utm_medium=rn-jobs-list) | Mason City, IA |  | Dec 30 |
+| [Outpatient Registered Nurse - RN - Raleigh, NC](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-raleigh-nc?utm_source=github&utm_medium=rn-jobs-list) | Raleigh, NC |  | Dec 30 |
+| [Outpatient Registered Nurse - RN - Tilton, NH](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-tilton-nh?utm_source=github&utm_medium=rn-jobs-list) | Tilton, NH |  | Dec 30 |
+| [Registered Nurse - RN - New York, NY](https://nursingjobs.now/jobs/fresenius-medical-care/registered-nurse-rn-new-york-ny?utm_source=github&utm_medium=rn-jobs-list) | New York, NY | $36.00 - $63.00/hour | Dec 30 |
+| [Registered Nurse - RN - Sugarland, TX](https://nursingjobs.now/jobs/fresenius-medical-care/registered-nurse-rn-sugarland-tx?utm_source=github&utm_medium=rn-jobs-list) | Sugar Land, TX |  | Dec 30 |
+| [Acute Inpatient Registered Nurse - RN - Dialysis - Manahawkin, NJ](https://nursingjobs.now/jobs/fresenius-medical-care/acute-inpatient-registered-nurse-rn-dialysis-manahawkin-nj?utm_source=github&utm_medium=rn-jobs-list) | Manahawkin, NJ | $41 - $69/hour | Dec 29 |
+| [Acute Inpatient Registered Nurse - RN - Monroe, LA](https://nursingjobs.now/jobs/fresenius-medical-care/acute-inpatient-registered-nurse-rn-monroe-la?utm_source=github&utm_medium=rn-jobs-list) | Monroe, LA |  | Dec 29 |
+| [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bluefield, WV](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bluefield-wv?utm_source=github&utm_medium=rn-jobs-list) | Bluefield, WV |  | Dec 29 |
+| [Outpatient Registered Nurse - RN - Dialysis - Radcliff, KY](https://nursingjobs.now/jobs/fresenius-medical-care/outpatient-registered-nurse-rn-dialysis-radcliff-ky?utm_source=github&utm_medium=rn-jobs-list) | Radcliff, KY |  | Dec 29 |

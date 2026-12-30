@@ -5,19 +5,20 @@ description: "Open registered nurse jobs at Rochester Regional Health, with the 
 
 # Rochester Regional Health: registered nurse jobs (2027)
 
-**30 open registered nurse jobs at Rochester Regional Health, from its own job site. Updated Dec 29, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**30 open registered nurse jobs at Rochester Regional Health, from its own job site. Updated Dec 30, 2026.** [Rochester Regional Health on NursingJobs.Now](https://nursingjobs.now/employers/rochester-regional-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse - Cardiac Stroke Center - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-stroke-center-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 28 |
+| [Registered Nurse - EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 28 |
 | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 27 |
 | [Registered Nurse - Telemetry - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-telemetry-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 27 |
 | [Registered Nurse - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 22 |
 | [Registered Nurse - Inpatient Pediatric - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-pediatric-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
-| [Registered Nurse - Medical Step Down Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-medical-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
 | [Registered Nurse - Oncology Infusion - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-oncology-infusion-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
 | [Registered Nurse - Cardiac Step Down Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 19 |
 | [Registered Nurse (RN) - Med Surg/Complex Care - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-med-surg-complex-care-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $38.67-$53.47/hr | Dec 17 |
@@ -39,7 +40,6 @@ description: "Open registered nurse jobs at Rochester Regional Health, with the 
 | [Clinical Nurse Leader - Med/Surg - Full-Time - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/clinical-nurse-leader-med-surg-full-time-newark-ny?utm_source=github&utm_medium=rn-jobs-list) | Newark, NY | $42.18 - $55.43/hour | Dec 3 |
 | [Labor and Delivery - OB ED RN - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/labor-and-delivery-ob-ed-rn-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $38.67 - $51.92/hour | Dec 3 |
 | [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 3 |
-| [Registered Nurse - Cardiac Stroke Center - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-stroke-center-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.82 - $53.47/hour | Dec 3 |
 | [Registered Nurse - Emergency Department - Batavia, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-batavia-ny?utm_source=github&utm_medium=rn-jobs-list) | Batavia, NY | $40.94 - $54.59/hour | Dec 3 |
 | [Registered Nurse - Emergency Department - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 3 |
 | [Registered Nurse - General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.82 - $53.47/hour | Dec 3 |

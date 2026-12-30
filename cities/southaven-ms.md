@@ -1,13 +1,13 @@
 ---
 title: "RN Jobs in Southaven, MS (2027)"
-description: "10 open registered nurse jobs in Southaven, Mississippi, with the pay each posting states. Updated every day."
+description: "8 open registered nurse jobs in Southaven, Mississippi, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Southaven, MS (2027)
 
-**10 open registered nurse jobs in Southaven, MS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/occupations/registered-nurse/mississippi?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Southaven, MS, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/occupations/registered-nurse/mississippi?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Mississippi](../states/mississippi.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
@@ -21,5 +21,3 @@ description: "10 open registered nurse jobs in Southaven, Mississippi, with the 
 | Baptist Memorial Health Care | [RN-Clinical Resident Nurse- Med/Surg-9T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-med-surg-9t?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 14 |
 | Baptist Memorial Health Care | [RN-Clinical Resident Nurse-7T Cardiac Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-7t-cardiac-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 14 |
 | Baptist Memorial Health Care | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 14 |
-| Baptist Memorial Health Care | [RN-PRN II- Med/Surg 8T- Days or Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-8t-days-or-nights?utm_source=github&utm_medium=rn-jobs-list) |  | May 15 |
-| Compassus | [Hospice Registered Nurse Case Manager](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |

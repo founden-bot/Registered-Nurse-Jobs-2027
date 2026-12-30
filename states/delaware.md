@@ -1,26 +1,27 @@
 ---
 title: "RN Jobs in Delaware (2027)"
-description: "414 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "413 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Delaware (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New registered nurse jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=DE&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Newark](../cities/newark-de.md) (34), [Wilmington](../cities/wilmington-de.md) (17), [Lewes](../cities/lewes-de.md) (11), [Seaford](../cities/seaford-de.md) (7)
+By city: [Newark](../cities/newark-de.md) (35), [Wilmington](../cities/wilmington-de.md) (12), [Lewes](../cities/lewes-de.md) (10), [Dover](../cities/dover-de.md) (8), [Seaford](../cities/seaford-de.md) (5)
 
-Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,677), [Dover, DE](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list) (102).
+Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,693), [Dover, DE](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list) (102).
 
-**414 open in Delaware. Updated Dec 29, 2026.** Half of the hourly pay in these postings is between $45.00 and $54.74, with $54.74 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
+**413 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.50 and $54.74, with $54.74 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| ChristianaCare | [Registered Nurse (RN) - Surgical Step-Down - Midnights - $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-midnights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 29 |
 | ChristianaCare | [Registered Nurse (RN) / Cardiology Short Stay Unit / $20K Night Shift Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiology-short-stay-unit-20k-night-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
-| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | New Castle and Smyrna, DE |  | Dec 23 |
+| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Georgetown, New Castle and 1 more, DE |  | Dec 23 |
 | ChristianaCare | [Registered Nurse - Full Time - Night with Day shift rotation - 36 hours per week - Medical Observations - Christiana Hospital](https://nursingjobs.now/jobs/christianacare/registered-nurse-full-time-night-with-day-shift-rotation-36-hours-per-week-medical?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
 | ChristianaCare | [Registered Nurse (RN) - Night Shift - Full time - Sign on Bonus - $20K -5C Medical](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-night-shift-full-time-sign-on-bonus-20k-5c-medical?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
 | ChristianaCare | [Registered Nurse (RN) - Ortho Neuro Trauma - Day Shift!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-ortho-neuro-trauma-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
@@ -31,8 +32,9 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | ChristianaCare | [Registered Nurse (RN) - Medical Telemetry - Night Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-telemetry-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 12 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54.00 hourly | Dec 11 |
 | ChristianaCare | [Registered Nurse (RN) - Wilmington Emergency Department - Part Time Day/Evening Shift - (48 Hours Per Pay 8s & 12s)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-wilmington-emergency-department-part-time-day-evening-shift-48-hours?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 11 |
+| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
+| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care (Part Time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
 | UnitedHealth Group | [RN Case Manager Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-newark-de?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $90,000 - $100,000/year | Dec 9 |
-| ChristianaCare | [Registered Nurse (RN) Float Pool Anchor Team (Full-Time Flex)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-float-pool-anchor-team-full-time-flex?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 8 |
 | ChristianaCare | [Registered Nurse (RN) - Medical Unit - Night Shift - 20K Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-unit-night-shift-20k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 8 |
 | ChristianaCare | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | ChristianaCare | [Registered Nurse (RN) - Acute Care Rehabilitation - PT Evening/Night Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-acute-care-rehabilitation-pt-evening-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 4 |
@@ -48,46 +50,46 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | ChristianaCare | [Registered Nurse (RN)- Christiana Emergency Department - Midnights -$20,000 Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-christiana-emergency-department-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 23 |
 | BAYADA Home Health Care | [Infant Home Care RN](https://nursingjobs.now/jobs/bayada/infant-home-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $41-$43/hr | Nov 12 |
 | ChristianaCare | [Registered Nurse (RN) - Gyn/Urology Surgical Inpatient Unit - Midnights - $20,000 Sign-On!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-gyn-urology-surgical-inpatient-unit-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 2 |
-| ChristianaCare | [Registered Nurse (RN) - Spine & Surgical Unit - Day/Evening](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-spine-surgical-unit-day-evening?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 2 |
 | ChristianaCare | [Registered Nurse (RN) - Surgical Step-Down - Day/Midnight Rotation](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-day-midnight-rotation?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 23 |
 | ChristianaCare | [Registered Nurse (RN) - Transitional Surgical Unit](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-transitional-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 23 |
 | ChristianaCare | [Registered Nurse Med/Surg Float Pool OVERNIGHTS ONLY (full-time/flex or part-time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-med-surg-float-pool-overnights-only-full-time-flex-or-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 14 |
-| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Newark, DE | $2,401-$5,132/wk | Dec 29 |
-| TotalMed | [Travel RN - Intensive Care (ICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-intensive-care-icu?utm_source=github&utm_medium=rn-jobs-list) | Lewes and Newark, DE | $2,402-$4,041/wk | Dec 29 |
-| TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $2,409-$4,385/wk | Dec 29 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, Newark and 1 more, DE |  | Dec 29 |
-| Malone Healthcare | [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE |  | Dec 29 |
-| Coast Medical Service | [RN: Neonatal Intensive Care Unit (NICU)](https://nursingjobs.now/jobs/coast-medical-service/rn-neonatal-intensive-care-unit-nicu?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 28 |
+| TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $2,422-$3,588/wk | Dec 30 |
+| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $2,419-$4,583/wk | Dec 30 |
+| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Newark, DE | $2,401-$5,132/wk | Dec 30 |
+| AMN Healthcare | [Registered Nurse – Telemetry](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Dover and Milford, DE |  | Dec 30 |
+| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Dover, Newark and 1 more, DE |  | Dec 30 |
+| Coast Medical Service | [RN: Telemetry](https://nursingjobs.now/jobs/coast-medical-service/rn-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Milford and Wilmington, DE |  | Dec 30 |
+| Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 30 |
+| Malone Healthcare | [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE |  | Dec 30 |
+| Malone Healthcare | [OR - RN](https://nursingjobs.now/jobs/malone-healthcare/or-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 30 |
+| TidalHealth | [Registered Nurse (Ambulatory)](https://nursingjobs.now/jobs/tidalhealth/registered-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $32.74-$50.75/hr | Dec 30 |
+| Coast Medical Service | [RN: Labor and Delivery](https://nursingjobs.now/jobs/coast-medical-service/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE |  | Dec 29 |
+| OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Dover, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-dover-de?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $2,216-$2,437/wk | Dec 29 |
+| OneStaff Medical | [Travel Registered Nurse RN Telemetry - Milford, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-milford-de?utm_source=github&utm_medium=rn-jobs-list) | Milford, DE | $2326.33/wk | Dec 29 |
+| Encompass Health | [Nurse Supervisor](https://nursingjobs.now/jobs/encompass-health/nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 29 |
+| Trustaff | [Travel ICU RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-icu-rn-newark-de?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $2,691/wk | Dec 29 |
+| BAYADA Home Health Care | [Registered Nurse - Home Care](https://nursingjobs.now/jobs/bayada/registered-nurse-home-care?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 29 |
+| Nemours Children's Health | [Registered Nurse-NICU](https://nursingjobs.now/jobs/nemours/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 29 |
+| Atlas MedStaff | [RN: ER](https://nursingjobs.now/jobs/atlas-medstaff/rn-er?utm_source=github&utm_medium=rn-jobs-list) | Newark and Seaford, DE |  | Dec 29 |
+| Atlas MedStaff | [RN: ICU/CCU/Critical Care](https://nursingjobs.now/jobs/atlas-medstaff/rn-icu-ccu-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 29 |
+| Atlas MedStaff | [RN: L&D](https://nursingjobs.now/jobs/atlas-medstaff/rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE |  | Dec 29 |
+| Bayhealth | [Collegiate Nurse Care Technician](https://nursingjobs.now/jobs/bayhealth/collegiate-nurse-care-technician?utm_source=github&utm_medium=rn-jobs-list) | Milford and Dover, DE |  | Dec 29 |
+| Bayhealth | [Patient Care Registered Nurse RN - Med Surg](https://nursingjobs.now/jobs/bayhealth/patient-care-registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE |  | Dec 29 |
+| Encore at Wilmington | [RN Supervisor FT Eve](https://nursingjobs.now/jobs/encore-at-wilmington/rn-supervisor-ft-eve?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $38-$49/hr | Dec 29 |
+| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $34.95-$84.15/hr | Dec 29 |
+| Trinity Health | [Travel Registered Nurse, RN, ED](https://nursingjobs.now/jobs/trinity-health/travel-registered-nurse-rn-ed?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 29 |
 | Trustaff | [Travel Labor & Delivery RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-labor-delivery-rn-newark-de?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $2,897/wk | Dec 28 |
 | Asbury Communities | [RN](https://nursingjobs.now/jobs/asbury-communities/rn?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 28 |
-| Malone Healthcare | [ICU - RN](https://nursingjobs.now/jobs/malone-healthcare/icu-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 28 |
 | Cross Country Healthcare | [Travel Registered Nurse - Pediatric Intensive Care Unit - Wilmington, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-wilmington-de?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $3287/wk | Dec 28 |
-| Atlas MedStaff | [RN: ER](https://nursingjobs.now/jobs/atlas-medstaff/rn-er?utm_source=github&utm_medium=rn-jobs-list) | Newark and Seaford, DE |  | Dec 28 |
-| Atlas MedStaff | [RN: ICU/CCU/Critical Care](https://nursingjobs.now/jobs/atlas-medstaff/rn-icu-ccu-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 28 |
-| Atlas MedStaff | [RN: Med/Surg](https://nursingjobs.now/jobs/atlas-medstaff/rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 28 |
-| Naven Health | [PRN Home Infusion Nurse](https://nursingjobs.now/jobs/naven-health/prn-home-infusion-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $34.95-$84.15/hr | Dec 28 |
-| Trinity Health | [Travel Registered Nurse, RN, ED](https://nursingjobs.now/jobs/trinity-health/travel-registered-nurse-rn-ed?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 28 |
 | ARMStaffing | [Travel RN PCU - Lewes, DE - $2040 Est. Wkly - Lewes, DE](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-lewes-de-2040-est-wkly-lewes-de?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE | $2040.8/wk | Dec 27 |
-| OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Seaford, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-seaford-de?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $1965.27/wk | Dec 26 |
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Seaford, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-seaford-de?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $2204/wk | Dec 26 |
 | Cross Country Healthcare | [Travel Registered Nurse - Operating Room - Lewes, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-lewes-de?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE | $2366/wk | Dec 26 |
-| TRS Healthcare | [Travel Registered Nurse - Emergency Room - Seaford, DE](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-seaford-de?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $2159.28/wk | Dec 26 |
 | Complete Care at Brackenville | [Registered Nurse RN](https://nursingjobs.now/jobs/complete-care-at-brackenville/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Hockessin, DE |  | Dec 26 |
 | Complete Care at Hillside | [Registered Nurse RN](https://nursingjobs.now/jobs/complete-care-at-hillside/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 26 |
-| Triage Staffing | [Travel Registered Nurse ER RN - Seaford, DE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-seaford-de?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $2110/wk | Dec 26 |
 | Triage Staffing | [Travel Registered Nurse OR RN - Lewes, DE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-lewes-de?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE | $2509/wk | Dec 26 |
-| Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 25 |
+| AMN Healthcare | [Registered Nurse – Intensive Care - ICU](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-intensive-care-icu?utm_source=github&utm_medium=rn-jobs-list) | Newark and Dover, DE | $1,564-$3,999/wk | Dec 25 |
 | BioLife Plasma Services | [Plasma Center Registered Nurse (RN)](https://nursingjobs.now/jobs/biolife-plasma-services/plasma-center-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $33.40-$60.50/hr | Dec 25 |
-| Trustaff | [Travel Emergency Room RN - Wilmington, DE](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-wilmington-de?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $2,969/wk | Dec 24 |
 | OneStaff Medical | [Travel Registered Nurse RN OR Scrub & Circulate - Lewes, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-or-scrub-circulate-lewes-de?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE | $2186.65/wk | Dec 24 |
 | Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 24 |
-| AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Newark, Wilmington and 1 more, DE |  | Dec 24 |
-| Coast Medical Service | [RN: Labor and Delivery](https://nursingjobs.now/jobs/coast-medical-service/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE |  | Dec 24 |
-| Pioneer Healthcare Services | [Registered Nurse - Long Term Acute Care (LTAC)](https://nursingjobs.now/jobs/pioneer-healthcare-services/registered-nurse-long-term-acute-care-ltac?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 24 |
-| ChristianaCare | [Registered Nurse II, Plastic Surgery Outpatient](https://nursingjobs.now/jobs/christianacare/registered-nurse-ii-plastic-surgery-outpatient?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $38.98 - $62.38/hour | Dec 24 |
-| ChristianaCare | [Registered Nurse (RN) - Cardiac Cath Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
-| Triage Staffing | [Travel Registered Nurse NICU RN - Wilmington, DE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-nicu-rn-wilmington-de?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $2900/wk | Dec 24 |
-| Nemours Children's Health | [Registered Nurse Per Diem-Staffing Resource Pool](https://nursingjobs.now/jobs/nemours/registered-nurse-per-diem-staffing-resource-pool?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE |  | Dec 23 |
-| Nemours Children's Health | [Registered Nurse-Primary Care](https://nursingjobs.now/jobs/nemours/registered-nurse-primary-care?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 23 |
-| Prime Time Healthcare | [Travel RN LTAC - Wilmington, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ltac-wilmington-de?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $1822.4-$2036.8/wk | Dec 23 |
+| AMN Healthcare | [Registered Nurse – Perioperative Nurse - Operating Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-perioperative-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE | $1,538-$3,605/wk | Dec 24 |
 

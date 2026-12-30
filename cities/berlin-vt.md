@@ -5,9 +5,9 @@ description: "13 open registered nurse jobs in Berlin, Vermont, with the pay eac
 
 # RN Jobs in Berlin, VT (2027)
 
-**13 open registered nurse jobs in Berlin, VT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
+**13 open registered nurse jobs in Berlin, VT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Vermont](../states/vermont.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 

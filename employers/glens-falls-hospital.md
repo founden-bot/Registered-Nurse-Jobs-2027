@@ -5,9 +5,9 @@ description: "Open registered nurse jobs at Glens Falls Hospital, with the pay e
 
 # Glens Falls Hospital: registered nurse jobs (2027)
 
-**5 open registered nurse jobs at Glens Falls Hospital, from its own job site. Updated Dec 29, 2026.** [Glens Falls Hospital on NursingJobs.Now](https://nursingjobs.now/employers/glens-falls-hospital?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**5 open registered nurse jobs at Glens Falls Hospital, from its own job site. Updated Dec 30, 2026.** [Glens Falls Hospital on NursingJobs.Now](https://nursingjobs.now/employers/glens-falls-hospital?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 

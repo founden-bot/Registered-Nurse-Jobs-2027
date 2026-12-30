@@ -5,14 +5,16 @@ description: "Open registered nurse jobs at Ochsner Health, with the pay each po
 
 # Ochsner Health: registered nurse jobs (2027)
 
-**33 open registered nurse jobs at Ochsner Health, from its own job site. Updated Dec 29, 2026.** [Ochsner Health on NursingJobs.Now](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**33 open registered nurse jobs at Ochsner Health, from its own job site. Updated Dec 30, 2026.** [Ochsner Health on NursingJobs.Now](https://nursingjobs.now/employers/ochsner-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [NICU RN - FT days](https://nursingjobs.now/jobs/ochsner-health/nicu-rn-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Dec 29 |
+| [RN- SICU- OMC Jeff Hwy](https://nursingjobs.now/jobs/ochsner-health/rn-sicu-omc-jeff-hwy?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 29 |
 | [RN Critical Care- OLGMC ICU- Full Time](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-olgmc-icu-full-time?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Dec 28 |
 | [RN - NICU - Ochsner Baptist - FT - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 21 |
 | [RN-Step-Down (Med/surg, Tele) - Ochsner St. Charles - F/T - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-step-down-med-surg-tele-ochsner-st-charles-f-t-nights?utm_source=github&utm_medium=rn-jobs-list) | Luling, LA |  | Dec 17 |
@@ -27,7 +29,7 @@ description: "Open registered nurse jobs at Ochsner Health, with the pay each po
 | [RN-Critical Care - OUHC ICU - Part Time (Days)](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-ouhc-icu-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Dec 3 |
 | [RN-Critical Care SMH Nights SMH ICU Full Time](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-smh-nights-smh-icu-full-time?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Dec 2 |
 | [RN-Critical Care - OMC Baton Rouge ICU - Full Time, Nights (7P-7A)](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-omc-baton-rouge-icu-full-time-nights-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA |  | Dec 1 |
-| [RN - NICU - Ochsner Baptist - FT](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Nov 19 |
+| [RN - NICU - Ochsner Baptist - FT](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Nov 17 |
 | [Registered Nurse (RN) - NICU - OMC Baton Rouge - Full Time, Nights (7P-7A)](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-rn-nicu-omc-baton-rouge-full-time-nights-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA |  | Oct 28 |
 | [RN - Neuro ICU - OMC, Jeff Hwy - FT](https://nursingjobs.now/jobs/ochsner-health/rn-neuro-icu-omc-jeff-hwy-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Oct 22 |
 | [RN Medical ICU -Jeff Hwy - Full Time Shift of Greatest Need](https://nursingjobs.now/jobs/ochsner-health/rn-medical-icu-jeff-hwy-full-time-shift-of-greatest-need?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Oct 21 |
@@ -41,8 +43,6 @@ description: "Open registered nurse jobs at Ochsner Health, with the pay each po
 | [Registered Nurse - ICU Stepdown](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-icu-stepdown?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Sep 21 |
 | [RN - Med/Surg/Telemetry - Sign On Bonus!](https://nursingjobs.now/jobs/ochsner-health/rn-med-surg-telemetry-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Terrytown, LA |  | Sep 17 |
 | [RN - OUHC ICU - Full Time (Days)](https://nursingjobs.now/jobs/ochsner-health/rn-ouhc-icu-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Sep 14 |
-| [RN - ICU - PRN - St. Mary](https://nursingjobs.now/jobs/ochsner-health/rn-icu-prn-st-mary?utm_source=github&utm_medium=rn-jobs-list) | Morgan City, LA |  | Sep 3 |
 | [RN - Nursery/ NICU - Full Time - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nursery-nicu-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Aug 28 |
-| [RN - Med/Surg - Post Op - Full Time - Days](https://nursingjobs.now/jobs/ochsner-health/rn-med-surg-post-op-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Aug 25 |
 | [RN - ICU - PRN - Night](https://nursingjobs.now/jobs/ochsner-health/rn-icu-prn-night?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Apr 16 |
 | [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Mar 5 |

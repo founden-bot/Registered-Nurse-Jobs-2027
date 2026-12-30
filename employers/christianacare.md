@@ -5,14 +5,15 @@ description: "Open registered nurse jobs at ChristianaCare, with the pay each po
 
 # ChristianaCare: registered nurse jobs (2027)
 
-**33 open registered nurse jobs at ChristianaCare, from its own job site. Updated Dec 29, 2026.** [ChristianaCare on NursingJobs.Now](https://nursingjobs.now/employers/christianacare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**32 open registered nurse jobs at ChristianaCare, from its own job site. Updated Dec 30, 2026.** [ChristianaCare on NursingJobs.Now](https://nursingjobs.now/employers/christianacare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse (RN) - Surgical Step-Down - Midnights - $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-midnights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 29 |
 | [Registered Nurse (RN) / Cardiology Short Stay Unit / $20K Night Shift Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiology-short-stay-unit-20k-night-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
 | [Registered Nurse (RN) - Night Shift - Full time - Sign on Bonus - $20K -5C Medical](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-night-shift-full-time-sign-on-bonus-20k-5c-medical?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
 | [Registered Nurse (RN) - Ortho Neuro Trauma - Day Shift!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-ortho-neuro-trauma-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
@@ -26,8 +27,9 @@ description: "Open registered nurse jobs at ChristianaCare, with the pay each po
 | [Registered Nurse (RN) - Medical Telemetry - Night Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-telemetry-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 12 |
 | [Registered Nurse (RN) - Wilmington Emergency Department - Part Time Day/Evening Shift - (48 Hours Per Pay 8s & 12s)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-wilmington-emergency-department-part-time-day-evening-shift-48-hours?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 11 |
 | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54.00 hourly | Dec 11 |
+| [Registered Nurse (RN) / Cardiovascular Critical Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
+| [Registered Nurse (RN) / Cardiovascular Critical Care (Part Time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
 | [Registered Nurse (RN) - Medical Unit - Night Shift - 20K Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-unit-night-shift-20k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 8 |
-| [Registered Nurse (RN) Float Pool Anchor Team (Full-Time Flex)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-float-pool-anchor-team-full-time-flex?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 8 |
 | [Registered Nurse - Per Diem - Med/Surg OVERNIGHT](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg-overnight?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54/hr | Dec 7 |
 | [Registered Nurse (RN) - Acute Care Rehabilitation - PT Evening/Night Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-acute-care-rehabilitation-pt-evening-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 4 |
 | [Registered Nurse (RN) - Cardiovascular Stepdown](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-stepdown?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 3 |
@@ -39,10 +41,7 @@ description: "Open registered nurse jobs at ChristianaCare, with the pay each po
 | [Registered Nurse (RN) - Spine & Surgical Unit - Midnights - $20,000 Sign-On Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-spine-surgical-unit-midnights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 24 |
 | [Registered Nurse (RN)- Christiana Emergency Department - Midnights -$20,000 Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-christiana-emergency-department-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 23 |
 | [Registered Nurse (RN) - Gyn/Urology Surgical Inpatient Unit - Midnights - $20,000 Sign-On!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-gyn-urology-surgical-inpatient-unit-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 2 |
-| [Registered Nurse (RN) - Spine & Surgical Unit - Day/Evening](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-spine-surgical-unit-day-evening?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 2 |
 | [Registered Nurse (RN) Cecil Campus Float Pool Part-time Weekends](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cecil-campus-float-pool-part-time-weekends?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Oct 27 |
 | [Registered Nurse (RN) - Surgical Step-Down - Day/Midnight Rotation](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-day-midnight-rotation?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 23 |
 | [Registered Nurse (RN) - Transitional Surgical Unit](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-transitional-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 23 |
 | [Registered Nurse Med/Surg Float Pool OVERNIGHTS ONLY (full-time/flex or part-time)](https://nursingjobs.now/jobs/christianacare/registered-nurse-med-surg-float-pool-overnights-only-full-time-flex-or-part-time?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Oct 14 |
-| [Registered Nurse (RN) - Cardiac Cath Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
-| [Registered Nurse II, Plastic Surgery Outpatient](https://nursingjobs.now/jobs/christianacare/registered-nurse-ii-plastic-surgery-outpatient?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $38.98 - $62.38/hour | Dec 24 |

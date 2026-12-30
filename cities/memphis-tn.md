@@ -1,13 +1,13 @@
 ---
 title: "RN Jobs in Memphis, TN (2027)"
-description: "27 open registered nurse jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "25 open registered nurse jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Memphis, TN (2027)
 
-**27 open registered nurse jobs in Memphis, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all 575 registered nurse jobs in the Memphis, TN area](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list).
+**25 open registered nurse jobs in Memphis, TN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 576 registered nurse jobs in the Memphis, TN area](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=TN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
@@ -34,9 +34,7 @@ description: "27 open registered nurse jobs in Memphis, Tennessee, with the pay 
 | Baptist Memorial Health Care | [RN-Clinical Resident Nurse 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-3-south-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 28 |
 | Baptist Memorial Health Care | [RN-Seasonal Nurse No Benefits 5 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-seasonal-nurse-no-benefits-5-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 22 |
 | Baptist Memorial Health Care | [RN- 3 East: Med/Surg Observation](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-east-med-surg-observation?utm_source=github&utm_medium=rn-jobs-list) |  | Jun 23 |
-| Gifted Healthcare | [Travel Emergency Room Registered Nurse (RN) job in Memphis, TN - Memphis, TN](https://nursingjobs.now/jobs/gifted-healthcare/travel-emergency-room-registered-nurse-rn-job-in-memphis-tn-memphis-tn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): OR](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | $1,780-$3,626/wk | Dec 29 |
-| Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Case Manager / FT Days](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-case-manager-ft-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
-| Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Case Manager / PT Days](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-case-manager-pt-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | $1,472-$4,049/wk | Dec 29 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=rn-jobs-list) | $1,378-$2,855/wk | Dec 29 |
+| Coast Medical Service | [RN: Medical Surgical/Telemetry](https://nursingjobs.now/jobs/coast-medical-service/rn-medical-surgical-telemetry?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Cath Lab](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $1,890-$3,579/wk | Dec 30 |
+| Pulse Healthcare Services | [RN, OR](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-or?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - OR](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-or?utm_source=github&utm_medium=rn-jobs-list) | $1,618-$3,667/wk | Dec 30 |

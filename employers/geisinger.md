@@ -5,18 +5,20 @@ description: "Open registered nurse jobs at Geisinger, with the pay each posting
 
 # Geisinger: registered nurse jobs (2027)
 
-**30 open registered nurse jobs at Geisinger, from its own job site. Updated Dec 29, 2026.** [Geisinger on NursingJobs.Now](https://nursingjobs.now/employers/geisinger?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**30 open registered nurse jobs at Geisinger, from its own job site. Updated Dec 30, 2026.** [Geisinger on NursingJobs.Now](https://nursingjobs.now/employers/geisinger?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN - Registered Nurse - ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Scranton and Wilkes-Barre, PA |  | Dec 29 |
+| [RN - Registered Nurse - NEW Advanced Acute Care Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-new-advanced-acute-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 29 |
+| [RN- Registered Nurse- Advanced Acute Care Cardiac Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-cardiac-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 29 |
 | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 28 |
 | [RN- Registered Nurse- Advanced Acute Care Surgical Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-surgical-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
 | [RN- Registered Nurse- Critical Response](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-critical-response?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
-| [RN- Registered Nurse- ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
 | [Clinical Team Coordinator Registered Nurse- Advanced Acute Care Medical Surgical Unit](https://nursingjobs.now/jobs/geisinger/clinical-team-coordinator-registered-nurse-advanced-acute-care-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | [RN - Registered Nurse - Hospital Case Manager](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-hospital-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | [RN - Registered Nurse Navigator Triage - Population Health](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-navigator-triage-population-health?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 22 |
@@ -41,5 +43,3 @@ description: "Open registered nurse jobs at Geisinger, with the pay each posting
 | [RN - Registered Nurse - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 16 |
 | [RN - Registered Nurse - Operating Room](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, PA |  | Dec 16 |
 | [RN - Registered Nurse Per Diem - Advanced Acute Care Teaching Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-advanced-acute-care-teaching-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 16 |
-| [RN - Registered Nurse Trauma Education Outreach Coordinator](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-trauma-education-outreach-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 16 |
-| [Administrative Nurse Supervisor](https://nursingjobs.now/jobs/geisinger/administrative-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, PA |  | Dec 14 |
