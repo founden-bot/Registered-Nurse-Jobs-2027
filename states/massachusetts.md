@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, AMN Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,568 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Jersey (2027)"
-description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Virtua Health, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "2,930 open registered nurse jobs in New Jersey, at UnitedHealth Group, Virtua Health, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Jersey (2027)

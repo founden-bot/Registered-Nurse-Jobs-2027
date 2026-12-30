@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Hampshire (2027)"
-description: "1,286 open registered nurse jobs in New Hampshire, at Pulse Healthcare Services, Malone Healthcare, AMN Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,286 open registered nurse jobs in New Hampshire, at Advantis Medical, Lucid Staffing Solutions, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Hampshire (2027)

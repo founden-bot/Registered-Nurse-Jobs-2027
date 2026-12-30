@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in North Dakota (2027)"
-description: "759 open registered nurse jobs in North Dakota, at Sanford Health, Pulse Healthcare Services, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "759 open registered nurse jobs in North Dakota, at Sanford Health, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in North Dakota (2027)

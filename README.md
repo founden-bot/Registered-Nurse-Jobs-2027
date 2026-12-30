@@ -14,7 +14,7 @@ Jump to: [by state](#by-state), [by city](#by-city), [by specialty](#by-specialt
 
 ## By state
 
-Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more.
+Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more. A state without a figure has too few postings that say what they pay.
 
 | State | Open jobs | Pay in the postings, an hour |
 |---|---|---|
@@ -103,8 +103,10 @@ The counts are of the jobs on this list whose title names the work.
 
 - [Nurse Practitioner (NP) Jobs by State](https://github.com/founden-bot/Nurse-Practitioner-Jobs-2027)
 - [Travel Nurse Jobs by State](https://github.com/founden-bot/Travel-Nurse-Jobs-2027)
+- [Per Diem and PRN Nurse Jobs by State](https://github.com/founden-bot/Per-Diem-PRN-Nurse-Jobs-2027)
 - [LPN and LVN Jobs by State](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
+- [Nurse sign-on bonuses, with the amount and how long you must stay](https://github.com/founden-bot/Nurse-Sign-On-Bonuses-by-State-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
 - [Paid RN training programs (Periop 101, ICU, ER)](https://github.com/founden-bot/RN-Specialty-Training-Programs-2027)
