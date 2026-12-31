@@ -5,9 +5,9 @@ description: "Open registered nurse jobs at Central Vermont Medical Center, with
 
 # Central Vermont Medical Center: registered nurse jobs (2027)
 
-**13 open registered nurse jobs at Central Vermont Medical Center, from its own job site. Updated Dec 30, 2026.** [Central Vermont Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/central-vermont-medical-center?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**13 open registered nurse jobs at Central Vermont Medical Center, from its own job site. Updated Dec 31, 2026.** [Central Vermont Medical Center on NursingJobs.Now](https://nursingjobs.now/employers/central-vermont-medical-center?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All registered nurse jobs](../README.md)
 

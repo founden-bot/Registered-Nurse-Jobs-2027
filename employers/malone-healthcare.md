@@ -5,19 +5,21 @@ description: "Open registered nurse jobs at Malone Healthcare, with the pay each
 
 # Malone Healthcare: registered nurse jobs (2027)
 
-**8 open registered nurse jobs at Malone Healthcare, from its own job site. Updated Dec 30, 2026.** [Malone Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/malone-healthcare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**10 open registered nurse jobs at Malone Healthcare, from its own job site. Updated Dec 31, 2026.** [Malone Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/malone-healthcare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Cath Lab/EP - RN](https://nursingjobs.now/jobs/malone-healthcare/cath-lab-ep-rn?utm_source=github&utm_medium=rn-jobs-list) | Bridgeport, CT |  | Dec 30 |
-| [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) | Sitka, Juneau and 1 more, AK |  | Dec 30 |
-| [Home Health - RN](https://nursingjobs.now/jobs/malone-healthcare/home-health-rn?utm_source=github&utm_medium=rn-jobs-list) | Greenwich, CT |  | Dec 30 |
-| [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 30 |
-| [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 30 |
-| [Mother Baby/Postpartum - RN](https://nursingjobs.now/jobs/malone-healthcare/mother-baby-postpartum-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL | $1,572-$2,567/wk | Dec 30 |
-| [OR - RN](https://nursingjobs.now/jobs/malone-healthcare/or-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 30 |
-| [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, ME |  | Dec 29 |
+| [Case Manager - RN](https://nursingjobs.now/jobs/malone-healthcare/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, Bethel and 1 more, AK |  | Dec 31 |
+| [Cath Lab/EP - RN](https://nursingjobs.now/jobs/malone-healthcare/cath-lab-ep-rn?utm_source=github&utm_medium=rn-jobs-list) | Bridgeport, CT |  | Dec 31 |
+| [Cath Lab/IR - RN](https://nursingjobs.now/jobs/malone-healthcare/cath-lab-ir-rn?utm_source=github&utm_medium=rn-jobs-list) | Stuart, FL | $1,885-$2,976/wk | Dec 31 |
+| [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE |  | Dec 31 |
+| [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 31 |
+| [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 31 |
+| [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Florence, AL |  | Dec 31 |
+| [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=rn-jobs-list) | Prescott, Safford and 6 more, AZ |  | Dec 31 |
+| [OR - RN](https://nursingjobs.now/jobs/malone-healthcare/or-rn?utm_source=github&utm_medium=rn-jobs-list) | Lewes, DE |  | Dec 31 |
+| [PACU - RN](https://nursingjobs.now/jobs/malone-healthcare/pacu-rn?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT |  | Dec 31 |

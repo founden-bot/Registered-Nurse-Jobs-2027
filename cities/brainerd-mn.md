@@ -5,9 +5,9 @@ description: "8 open registered nurse jobs in Brainerd, Minnesota, with the pay 
 
 # RN Jobs in Brainerd, MN (2027)
 
-**8 open registered nurse jobs in Brainerd, MN, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Minnesota, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Brainerd, MN, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Minnesota, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Minnesota](../states/minnesota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MN&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 

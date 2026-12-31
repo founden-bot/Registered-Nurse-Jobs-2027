@@ -5,9 +5,9 @@ description: "Open registered nurse jobs at Hospital Sisters Health System, with
 
 # Hospital Sisters Health System: registered nurse jobs (2027)
 
-**14 open registered nurse jobs at Hospital Sisters Health System, from its own job site. Updated Dec 30, 2026.** [Hospital Sisters Health System on NursingJobs.Now](https://nursingjobs.now/employers/hospital-sisters-health-system?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**14 open registered nurse jobs at Hospital Sisters Health System, from its own job site. Updated Dec 31, 2026.** [Hospital Sisters Health System on NursingJobs.Now](https://nursingjobs.now/employers/hospital-sisters-health-system?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All registered nurse jobs](../README.md)
 

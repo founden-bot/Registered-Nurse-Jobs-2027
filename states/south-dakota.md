@@ -1,69 +1,76 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "773 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in South Dakota, at Malone Healthcare, Prime Time Healthcare, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
 
 Jobs whose page takes you straight to the application come first, then the newest.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New registered nurse jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=SD&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Rapid City](../cities/rapid-city-sd.md) (17), [Sioux Falls](../cities/sioux-falls-sd.md) (12), [Aberdeen](../cities/aberdeen-sd.md) (6), [Chamberlain](../cities/chamberlain-sd.md) (6)
+## Travel RN starts in SD
 
-Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (309), [Rapid City, SD](https://nursingjobs.now/occupations/registered-nurse/in/rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) (245), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (90).
+Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-**773 open in South Dakota. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $37.00 and $41.25, with $40.00 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 20 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
+
+By city: [Rapid City](../cities/rapid-city-sd.md) (26), [Sioux Falls](../cities/sioux-falls-sd.md) (15)
+
+Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (317), [Rapid City, SD](https://nursingjobs.now/occupations/registered-nurse/in/rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) (293), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (112).
+
+**835 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.00 and $41.25, with $40.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=rn-jobs-list) | De Smet and Tyndall, SD | $32-$48/hr | Dec 18 |
-| Sanford Health | [RN - Registered Nurse - Tyndall - PT - Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-tyndall-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 16 |
-| Avera Health | [Registered Nurse (RN) / May 2027 New Grad](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-may-2027-new-grad?utm_source=github&utm_medium=rn-jobs-list) | Mitchell and Aberdeen, SD | $33-$49.50/hr | Dec 15 |
-| Sanford Health | [RN - Tyndall - FT - Straight Nights](https://nursingjobs.now/jobs/sanford-health/rn-tyndall-ft-straight-nights?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 11 |
+| Maxim Healthcare Services | [RN Homecare Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights?utm_source=github&utm_medium=rn-jobs-list) | Reliance, SD |  | Dec 30 |
+| Avera Health | [Registered Nurse Coordinator (RN) / Med Surg Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-coordinator-rn-med-surg-unit?utm_source=github&utm_medium=rn-jobs-list) | Gettysburg, SD | $35.00 - $52.50/hour | Dec 17 |
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
 | Sanford Health | [RN - Medical Cardiopulmonary & Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Oct 30 |
 | Monument Health | [Inpatient RN - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/inpatient-rn-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $35.00 - $43.75/hour | Oct 1 |
-| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,419-$4,583/wk | Dec 30 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Rapid City, SD | $2,418-$3,788/wk | Dec 30 |
-| TotalMed | [Travel RN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-rn-clinic?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,430-$3,282/wk | Dec 30 |
-| AMN Healthcare | [Registered Nurse – Telemetry](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Yankton, SD |  | Dec 30 |
-| Coast Medical Service | [RN: PACU](https://nursingjobs.now/jobs/coast-medical-service/rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Dakota Dunes, SD |  | Dec 30 |
-| Coast Medical Service | [RN: Operating Room](https://nursingjobs.now/jobs/coast-medical-service/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Chamberlain, SD |  | Dec 30 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Chamberlain, SD |  | Dec 30 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): PACU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Dakota Dunes, SD | $1,683-$3,513/wk | Dec 30 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS-Tele](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms-tele?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $1,225-$3,278/wk | Dec 30 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms?utm_source=github&utm_medium=rn-jobs-list) | Chamberlain, SD |  | Dec 30 |
-| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | Canistota, Sioux Falls and 5 more, SD | $1,010-$2,628/wk | Dec 30 |
-| AMN Healthcare | [Registered Nurse – Postpartum](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-postpartum?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,442-$3,578/wk | Dec 30 |
+| Sanford Health | [RN - Registered Nurse - Orthopedics & Neurology - Rotating](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-orthopedics-neurology-rotating?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Aug 25 |
+| Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2095.76-$2342.32/wk | Dec 31 |
+| Prime Time Healthcare | [Travel RN NICU - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-nicu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2050.2-$2291.4/wk | Dec 31 |
+| Prime Time Healthcare | [Travel RN PICU - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-picu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2323.56-$2596.92/wk | Dec 31 |
+| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,419-$4,583/wk | Dec 31 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Rapid City, SD | $2,418-$3,788/wk | Dec 31 |
+| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | Mitchell and Flandreau, SD | $2,401-$5,132/wk | Dec 31 |
+| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Chamberlain, SD |  | Dec 31 |
+| Coast Medical Service | [RN: Stepdown (PCU)](https://nursingjobs.now/jobs/coast-medical-service/rn-stepdown-pcu?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 31 |
+| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | Canistota, Sioux Falls and 4 more, SD | $1,010-$2,624/wk | Dec 31 |
+| AMN Healthcare | [Registered Nurse – Progressive Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Rapid City, SD | $1,393-$3,854/wk | Dec 31 |
+| AMN Healthcare | [Registered Nurse – Home Health](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $1,678-$3,406/wk | Dec 31 |
+| OneStaff Medical | [Travel Registered Nurse RN Neonatal Intensive Care Unit NICU - Rapid City, SD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-neonatal-intensive-care-unit-nicu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2197.53/wk | Dec 31 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): OR](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Chamberlain, SD | $1,780-$3,626/wk | Dec 31 |
+| Malone Healthcare | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 31 |
+| Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 31 |
+| Malone Healthcare | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City and Spearfish, SD |  | Dec 31 |
+| Supplemental Health Care | [Travel NICU RN - Registered Nurse - Rapid City, SD](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nicu-rn-registered-nurse-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1948-$2121/wk | Dec 31 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 30 |
+| AMN Healthcare | [Registered Nurse – Outpatient Clinic](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-outpatient-clinic?utm_source=github&utm_medium=rn-jobs-list) | Rapid City and Sioux Falls, SD | $1,543-$2,983/wk | Dec 30 |
 | Pulse Healthcare Services | [RN, ER](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-er?utm_source=github&utm_medium=rn-jobs-list) | Madison, SD |  | Dec 30 |
-| Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
-| Malone Healthcare | [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
-| Malone Healthcare | [L&D - RN](https://nursingjobs.now/jobs/malone-healthcare/l-d-rn?utm_source=github&utm_medium=rn-jobs-list) | Rapid City and Spearfish, SD |  | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $1,439-$3,343/wk | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - OR](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Chamberlain, SD | $1,618-$3,667/wk | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Telemetry](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 30 |
-| Ventura MedStaff | [Travel Registered Nurse - SNF - Canistota, SD](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-snf-canistota-sd?utm_source=github&utm_medium=rn-jobs-list) | Canistota, SD | $2095/wk | Dec 30 |
-| Ventura MedStaff | [Travel Registered Nurse - SNF - Sioux Falls, SD](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-snf-sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $1,590-$2,167/wk | Dec 30 |
-| American Traveler | [Travel RN - ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,281-$3,051/wk | Dec 29 |
-| American Traveler | [Travel RN - Med/Surg - Long Term Care - Aberdeen, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-long-term-care-aberdeen-sd?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $2419/wk | Dec 29 |
-| Trustaff | [Travel Long Term - Nursing Home RN - Aberdeen, SD](https://nursingjobs.now/jobs/trustaff/travel-long-term-nursing-home-rn-aberdeen-sd?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $2,327/wk | Dec 29 |
-| Pulse Healthcare Services | [RN, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-ltc?utm_source=github&utm_medium=rn-jobs-list) | Brookings, Canistota and 1 more, SD |  | Dec 29 |
-| TRS Healthcare | [Travel Registered Nurse - Intensive Care Unit - Rapid City, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-intensive-care-unit-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,353-$3,004/wk | Dec 29 |
-| OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Madison, SD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-madison-sd?utm_source=github&utm_medium=rn-jobs-list) | Madison, SD | $2138.25/wk | Dec 29 |
-| American Traveler | [Travel RN - Labor & Delivery - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $3518.52/wk | Dec 29 |
-| TRS Healthcare | [Travel Registered Nurse - LTC/SNF/Rehab - Aberdeen, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ltc-snf-rehab-aberdeen-sd?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $2287.08/wk | Dec 29 |
-| TRS Healthcare | [Travel Licensed Practical/Vocational Nurse - LTC/SNF/Rehab - Aberdeen, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-ltc-snf-rehab-aberdeen-sd?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $1656.72/wk | Dec 29 |
-| Supplemental Health Care | [Travel Labor and Delivery Registered Nurse (RN) - Rapid City, SD](https://nursingjobs.now/jobs/supplemental-healthcare/travel-labor-and-delivery-registered-nurse-rn-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2126-$2299/wk | Dec 29 |
-| Supplemental Health Care | [Travel Registered Nurse - Progressive Care Unit - Rapid City, SD](https://nursingjobs.now/jobs/supplemental-healthcare/travel-registered-nurse-progressive-care-unit-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,769-$2,034/wk | Dec 29 |
-| Monument Health | [Ambulatory Telephone Triage Nurse - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/ambulatory-telephone-triage-nurse-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $32.00 - $40.00/hour | Dec 29 |
-| Monument Health | [Circulator RN / Orthopedic and Specialty Hospital - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/circulator-rn-orthopedic-and-specialty-hospital-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $32.00 - $40.00/hour | Dec 29 |
-| Atlas MedStaff | [RN: ER](https://nursingjobs.now/jobs/atlas-medstaff/rn-er?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, Chamberlain and 1 more, SD |  | Dec 29 |
-| Atlas MedStaff | [RN: ICU/CCU/Critical Care](https://nursingjobs.now/jobs/atlas-medstaff/rn-icu-ccu-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 29 |
-| Atlas MedStaff | [RN: L&D](https://nursingjobs.now/jobs/atlas-medstaff/rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | Rapid City and Chamberlain, SD |  | Dec 29 |
-| Avera Health | [Registered Nurse (RN) Supervisor / Same Day Surgery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-same-day-surgery?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 29 |
-| Avera Health | [Registered Nurse (RN) / Transplant Coordinator](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-transplant-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $35.00 - $52.50/hour | Dec 29 |
-| Avera Health | [RN/LPN](https://nursingjobs.now/jobs/avera-health/rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | White Lake, SD |  | Dec 29 |
+| Coast Medical Service | [RN: Case Management](https://nursingjobs.now/jobs/coast-medical-service/rn-case-management?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 30 |
+| TRS Healthcare | [Travel Registered Nurse - Neonatal Intensive Care Unit - Rapid City, SD](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-neonatal-intensive-care-unit-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2353.32/wk | Dec 30 |
+| OneStaff Medical | [Travel Registered Nurse RN Intensive Care Unit ICU - Rapid City, SD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-intensive-care-unit-icu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,198-$2,930/wk | Dec 30 |
+| American Traveler | [Travel RN - ICU - Rapid City, SD](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2,281-$3,051/wk | Dec 30 |
+| Voca Healthcare | [Travel RN - Clinic](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-clinic?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $56.55-$75.30/hr | Dec 30 |
+| Voca Healthcare | [Travel RN - Emergency](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $48.94-$78.25/hr | Dec 30 |
+| Voca Healthcare | [Travel RN - Endoscopy](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $55.13-$67.17/hr | Dec 30 |
+| Pulse Healthcare Services | [RN, LTC](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-ltc?utm_source=github&utm_medium=rn-jobs-list) | Brookings, Canistota and 1 more, SD |  | Dec 30 |
+| Converdia Health Staffing | [Travel RN - ICU / Med Surg](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-icu-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $2,112-$2,381/wk | Dec 30 |
+| Converdia Health Staffing | [Travel RN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-ltc?utm_source=github&utm_medium=rn-jobs-list) | Viborg, SD | $1,647-$2,448/wk | Dec 30 |
+| Converdia Health Staffing | [Travel RN - Med Surg](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Chamberlain, SD | $1,322-$2,587/wk | Dec 30 |
+| Modern Healthcare Solutions | [RN - Case Management](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-case-management?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
+| Modern Healthcare Solutions | [RN - Clinic](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-clinic?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
+| Modern Healthcare Solutions | [RN - Oncology](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-oncology?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
+| Astrya Global | [Nursing - MED-SURG](https://nursingjobs.now/jobs/astrya-global/nursing-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD |  | Dec 30 |
+| Astrya Global | [Nursing - PCU](https://nursingjobs.now/jobs/astrya-global/nursing-pcu?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 30 |
+| TGL MedStaff | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,401-$3,214/wk | Dec 30 |
+| TGL MedStaff | [Travel RN - CVOR](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-cvor?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,761-$3,033/wk | Dec 30 |
+| TGL MedStaff | [Travel RN - Endoscopy](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $1,551-$2,997/wk | Dec 30 |
+| Clear Choice Resources | [RN - LTC](https://nursingjobs.now/jobs/clear-choice-resources/rn-ltc?utm_source=github&utm_medium=rn-jobs-list) | Bon Homme County, Sioux Falls and 2 more, SD | $866-$2,021/wk | Dec 30 |
 

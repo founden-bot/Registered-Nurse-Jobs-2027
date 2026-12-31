@@ -5,22 +5,24 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 
 # UnitedHealth Group: registered nurse jobs (2027)
 
-**143 open registered nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 30, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**141 open registered nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 31, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Hospice RN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA | $71,640-$113,430/yr | Dec 30 |
+| [RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Tallahassee, FL | $32.65-$57.13/hr | Dec 30 |
+| [RN Hospice Nurse PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NJ | $36.35-$63.15/hr | Dec 30 |
+| [RN Registered Nurse Home Health Weekend](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health-weekend?utm_source=github&utm_medium=rn-jobs-list) | Rome, GA | $34.46 - $51.69 hourly | Dec 30 |
+| [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Huntsville and Moulton, AL |  | Dec 30 |
 | [Hospice RN Case Manager- Weekend On-Call- Sacramento, CA](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-weekend-on-call-sacramento-ca?utm_source=github&utm_medium=rn-jobs-list) | Sacramento, CA | $60.00 to $65.00 per hour | Dec 29 |
-| [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscumbia, AL |  | Dec 29 |
-| [RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Sunbury, Forty Fort and 3 more, PA | $30.83-$57.13/hr | Dec 29 |
 | [RN Hospice Admission Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admission-nurse?utm_source=github&utm_medium=rn-jobs-list) | East Hartford, CT | $87,560 - $131,340/year | Dec 29 |
 | [RN Hospice Case Manager / East Polk County](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager-east-polk-county?utm_source=github&utm_medium=rn-jobs-list) | Davenport, FL | $83,000 - $87,000/year | Dec 29 |
 | [RN Weekends Baylor (Berkley Home Health - Aurora)](https://nursingjobs.now/jobs/unitedhealth-group/rn-weekends-baylor-berkley-home-health-aurora?utm_source=github&utm_medium=rn-jobs-list) | Aurora, CO | $82,016 - $123,024/year | Dec 29 |
 | [Registered Nurse (Berkley Home Health - Aurora)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-berkley-home-health-aurora?utm_source=github&utm_medium=rn-jobs-list) | Aurora, CO | $39.90 - $59.85 hourly | Dec 29 |
-| [Registered Nurse - $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Kingston, NY | $38.09 - $57.13 hourly | Dec 29 |
 | [Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, Tucson and 1 more, AZ |  | Dec 29 |
 | [Weekday Oncall RN - Petersburg, WV - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekday-oncall-rn-petersburg-wv-full-time?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, WV | $79,000 - $87,000/year | Dec 29 |
 | [Full-Time Registered Nurse Cookeville, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-cookeville-tn?utm_source=github&utm_medium=rn-jobs-list) | Cookeville, TN | $34.46 - $51.69 hourly | Dec 28 |
@@ -28,18 +30,15 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 | [Hospice Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Jackson, Laurel and 2 more, MS | $71,640 - $107,460/year | Dec 28 |
 | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Campbell, CA |  | Dec 28 |
 | [RN Case Manager- Danbury](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-danbury?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 28 |
-| [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | College Park, Duluth and 5 more, GA | $32.65-$57.13/hr | Dec 28 |
-| [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Rogersville, Decatur and 1 more, AL | $30.83-$62.57/hr | Dec 28 |
+| [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Rogersville, Decatur and 1 more, AL | $30.83-$59.85/hr | Dec 28 |
 | [Registered Nurse - RN (Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Troy, AL | $32.65-$51.69/hr | Dec 28 |
 | [RN Weekends Baylor (At Home Healthcare - Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-weekends-baylor-at-home-healthcare-denver?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $82,016 - $123,024/year | Dec 27 |
 | [Case manager RN](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Altamonte Springs, FL |  | Dec 24 |
-| [Hospice RN Case Manager - Fayetteville](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-fayetteville?utm_source=github&utm_medium=rn-jobs-list) | Pembroke, NC | $71,640 - $107,460/year | Dec 24 |
 | [RN](https://nursingjobs.now/jobs/unitedhealth-group/rn?utm_source=github&utm_medium=rn-jobs-list) | Riverview, FL | $30.83-$51.69/hr | Dec 24 |
 | [RN Home Health Hinesville GA FT](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-hinesville-ga-ft?utm_source=github&utm_medium=rn-jobs-list) | Hinesville, GA | $32.65 - $48.97 hourly | Dec 24 |
 | [Registered Nurse, Home Health, Virginia Beach](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-virginia-beach?utm_source=github&utm_medium=rn-jobs-list) | Norfolk, VA | $34.46 - $51.69 hourly | Dec 24 |
 | [Hospice RN - Fayetteville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-fayetteville-nc-full-time?utm_source=github&utm_medium=rn-jobs-list) | Fayetteville, NC | $79,000 - $84,000/year | Dec 23 |
 | [RN Home Health Rincon GA PT](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-rincon-ga-pt?utm_source=github&utm_medium=rn-jobs-list) | Rincon, GA | $34.46 - $51.69 hourly | Dec 23 |
-| [RN Hospice Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Kingsport, TN | $36.35 to $54.55 per hour | Dec 23 |
 | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK | $75,620 - $113,430/year | Dec 23 |
 | [RN-Care Coordinator](https://nursingjobs.now/jobs/unitedhealth-group/rn-care-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Little Rock, AR | $38-$42/hour | Dec 23 |
 | [Weekend Oncall RN - Petersburg, WV - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekend-oncall-rn-petersburg-wv-full-time?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, WV | $79,000 - $87,000/year | Dec 23 |
@@ -49,21 +48,21 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 | [RN Case Manager - Hospice (Independence, MO)](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-independence-mo?utm_source=github&utm_medium=rn-jobs-list) | Independence, MO | $84,620 - $95,000/year | Dec 22 |
 | [RN Hospice Admissions Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admissions-nurse?utm_source=github&utm_medium=rn-jobs-list) | East Hartford, CT | $87,560 - $131,340/year | Dec 22 |
 | [Registered Nurse - Eastern Essex County](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-eastern-essex-county?utm_source=github&utm_medium=rn-jobs-list) | Nutley Township, NJ | $41.71 - $62.57 hourly | Dec 22 |
-| [Registered Nurse, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Moulton, AL |  | Dec 22 |
 | [Case Manager, RN - WellMed at Oak Cliff](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn-wellmed-at-oak-cliff?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX | $60,200 - $107,400/year | Dec 21 |
 | [Full-Time Registered Nurse Winchester, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-winchester-tn?utm_source=github&utm_medium=rn-jobs-list) | Winchester, TN | $32.65 - $48.97 hourly | Dec 21 |
 | [Medical Behavioral RN Case Manager - Field](https://nursingjobs.now/jobs/unitedhealth-group/medical-behavioral-rn-case-manager-field?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $60,200 - $107,400/year | Dec 21 |
 | [Part-Time Registered Nurse Poplar Bluff, MO](https://nursingjobs.now/jobs/unitedhealth-group/part-time-registered-nurse-poplar-bluff-mo?utm_source=github&utm_medium=rn-jobs-list) | Poplar Bluff, MO | $30.83 - $46.25 hourly | Dec 21 |
 | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $29 - $52 per hour | Dec 21 |
-| [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Montgomery and Tuscaloosa, AL | $71,640-$125,370/yr | Dec 21 |
+| [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscaloosa, AL | $71,640-$125,370/yr | Dec 21 |
 | [Registered Nurse - Admission](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-admission?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $83,580 - $125,370/year | Dec 21 |
 | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Fishkill and Mount Kisco, NY | $29.00 - $52.00 per hour | Dec 21 |
 | [Weekend RN - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-full-time?utm_source=github&utm_medium=rn-jobs-list) | Calico Rock, Mountain Home and 1 more, AR | $63,376-$100,656/yr | Dec 21 |
+| [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscumbia, AL |  | Dec 20 |
+| [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | College Park, Duluth and 5 more, GA | $32.65-$57.13/hr | Dec 20 |
 | [Home Health RN](https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn?utm_source=github&utm_medium=rn-jobs-list) | Charlton, MA | $26.60-$59.85/hr | Dec 18 |
 | [Hospice RN Admissions](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-admissions?utm_source=github&utm_medium=rn-jobs-list) | Greenville, NC | $75,620 - $113,430/year | Dec 18 |
 | [Hospice RN Case Manager - Asheville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-asheville-nc-full-time?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC | $71,640 - $107,460/year | Dec 18 |
 | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Bolivia, NC | $21.70-$53.15/hr | Dec 18 |
-| [RN (hourly) - Minden](https://nursingjobs.now/jobs/unitedhealth-group/rn-hourly-minden?utm_source=github&utm_medium=rn-jobs-list) | Minden, LA | $34.05 to $51.10 per hour | Dec 18 |
 | [RN Behavioral Health Psych Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-behavioral-health-psych-home-health?utm_source=github&utm_medium=rn-jobs-list) | Clinton, SC | $34.46 - $51.69 hourly | Dec 18 |
 | [RN Case Manager Hospice Clearfield County](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-clearfield-county?utm_source=github&utm_medium=rn-jobs-list) | Altoona, PA | $75,620 - $113,430/year | Dec 18 |
 | [RN Hospice Nurse - Orangeburg, SC](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-orangeburg-sc?utm_source=github&utm_medium=rn-jobs-list) | West Columbia, SC | $71,640 - $107,460/year | Dec 18 |
@@ -122,7 +121,6 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 | [RN Case Manager - Greenwich/Stamford](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-greenwich-stamford?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 8 |
 | [RN Case Manager - Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-home-health?utm_source=github&utm_medium=rn-jobs-list) | Agawam, MA | $34.46-$57.13/hr | Dec 8 |
 | [RN Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Monroe, GA | $36.27 - $54.41 hourly | Dec 8 |
-| [RN Registered Nurse Home Health Weekend](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health-weekend?utm_source=github&utm_medium=rn-jobs-list) | Rome, GA | $34.46 - $51.69 hourly | Dec 8 |
 | [Registered Nurse - Per Diem](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-per-diem?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, WV | $34.46 - $51.69 hourly | Dec 8 |
 | [Psychiatric RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Gainesville, GA | $36.06 to $44.23 Hourly | Dec 7 |
 | [RN \* Sign On Bonus $7,500 (At Home Healthcare-Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-sign-on-bonus-7-500-at-home-healthcare-denver?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $39.90 - $59.85 hourly | Dec 7 |

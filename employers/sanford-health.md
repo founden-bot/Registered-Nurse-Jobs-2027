@@ -5,9 +5,9 @@ description: "Open registered nurse jobs at Sanford Health, with the pay each po
 
 # Sanford Health: registered nurse jobs (2027)
 
-**22 open registered nurse jobs at Sanford Health, from its own job site. Updated Dec 30, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**19 open registered nurse jobs at Sanford Health, from its own job site. Updated Dec 31, 2026.** [Sanford Health on NursingJobs.Now](https://nursingjobs.now/employers/sanford-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [All registered nurse jobs](../README.md)
 
@@ -15,8 +15,6 @@ description: "Open registered nurse jobs at Sanford Health, with the pay each po
 |---|---|---|---|
 | [RN / Registered Nurse - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-days?utm_source=github&utm_medium=rn-jobs-list) | George, Algona and 3 more, IA | $32-$48/hr | Dec 18 |
 | [RN Long Term Care (LTC) - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Atkinson, Albion and 1 more, NE |  | Dec 17 |
-| [RN - Registered Nurse - Tyndall - PT - Days](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-tyndall-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 16 |
-| [RN - Tyndall - FT - Straight Nights](https://nursingjobs.now/jobs/sanford-health/rn-tyndall-ft-straight-nights?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 11 |
 | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73-$63.85/hr | Dec 7 |
 | [RN - Woodland - Full-time - Straight Weekends, Night shift](https://nursingjobs.now/jobs/sanford-health/rn-woodland-full-time-straight-weekends-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Dec 3 |
 | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
@@ -30,8 +28,7 @@ description: "Open registered nurse jobs at Sanford Health, with the pay each po
 | [RN - Registered Nurse - Woodland - PRN - Various Shifts](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-woodland-prn-various-shifts?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 10 |
 | [RN - Registered Nurse - Woodland - PT - Evening Shift](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-woodland-pt-evening-shift?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 10 |
 | [RN - Medical Cardiopulmonary & Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Oct 30 |
+| [Registered Nurse - Urology Clinic](https://nursingjobs.now/jobs/sanford-health/registered-nurse-urology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $29.50 - $44.50/hour | Oct 29 |
+| [RN - Mayville Acute Care](https://nursingjobs.now/jobs/sanford-health/rn-mayville-acute-care?utm_source=github&utm_medium=rn-jobs-list) | Mayville, ND | $34.00 - $48.00/hour | Oct 28 |
 | [Rn - Registered Nurse - FT - St Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-st-nights?utm_source=github&utm_medium=rn-jobs-list) | Waukon, IA | $32.00 - $48.00/hour | Oct 8 |
-| [RN Inpatient - Admissions Unit](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-admissions-unit?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $34.00 - $48.00/hour | Jul 17 |
-| [RN Traveler- 2E ICU](https://nursingjobs.now/jobs/sanford-health/rn-traveler-2e-icu?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 29 |
-| [RN Traveler- ICU Resource Team](https://nursingjobs.now/jobs/sanford-health/rn-traveler-icu-resource-team?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 29 |
-| [RN or LPN - Urology Clinic (Part Time)](https://nursingjobs.now/jobs/sanford-health/rn-or-lpn-urology-clinic-part-time?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $21.00 - $44.50/hour | Dec 29 |
+| [RN - Registered Nurse - Orthopedics & Neurology - Rotating](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-orthopedics-neurology-rotating?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Aug 25 |

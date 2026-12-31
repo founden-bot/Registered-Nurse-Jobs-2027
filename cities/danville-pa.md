@@ -5,18 +5,18 @@ description: "7 open registered nurse jobs in Danville, Pennsylvania, with the p
 
 # RN Jobs in Danville, PA (2027)
 
-**7 open registered nurse jobs in Danville, PA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Danville, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/occupations/registered-nurse/pennsylvania?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=PA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Geisinger | [RN - Registered Nurse Navigator Triage - Population Health](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-navigator-triage-population-health?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Geisinger | [RN - Registered Nurse - Advanced Acute Care Medical Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-medical-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Geisinger | [RN - Registered Nurse - Advanced Acute Care Orthopaedics](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-orthopaedics?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Geisinger | [RN - Registered Nurse - Medical ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-medical-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Geisinger | [RN-Registered Nurse-Advanced Acute Care Medical](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-medical?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Geisinger | [RN - Registered Nurse - Infusion](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
-| Geisinger | [RN - Registered Nurse - Medical ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-medical-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
-| Geisinger | [RN - Registered Nurse Regional - Vascular Access Team](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-regional-vascular-access-team?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
 | Geisinger | [RN - Registered Nurse - Advanced Acute Care Trauma](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-trauma?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
 | UnitedHealth Group | [Baylor Weekend RN](https://nursingjobs.now/jobs/unitedhealth-group/baylor-weekend-rn?utm_source=github&utm_medium=rn-jobs-list) | $70,832 - $106,248/year | Dec 11 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | $1,439-$3,343/wk | Dec 30 |
