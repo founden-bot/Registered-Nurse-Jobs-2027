@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Ventura MedStaff, with the pay each 
 
 # Ventura MedStaff: registered nurse jobs (2027)
 
-**94 open registered nurse jobs at Ventura MedStaff, from its own job site. Updated Dec 30, 2026.** [Ventura MedStaff on NursingJobs.Now](https://nursingjobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**93 open registered nurse jobs at Ventura MedStaff, from its own job site. Updated Dec 30, 2026.** [Ventura MedStaff on NursingJobs.Now](https://nursingjobs.now/employers/ventura-medstaff?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -41,7 +41,6 @@ description: "Open registered nurse jobs at Ventura MedStaff, with the pay each 
 | [Travel Registered Nurse - CVICU - Vicksburg, MS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvicu-vicksburg-ms?utm_source=github&utm_medium=rn-jobs-list) | Vicksburg, MS | $1843/wk | Dec 30 |
 | [Travel Registered Nurse - CVOR Tech - Bloomington, IL](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvor-tech-bloomington-il?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IL | $2491/wk | Dec 30 |
 | [Travel Registered Nurse - CVOR Tech - Springdale, AR](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvor-tech-springdale-ar?utm_source=github&utm_medium=rn-jobs-list) | Springdale, AR | $1839/wk | Dec 30 |
-| [Travel Registered Nurse - Cardiac - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-asheville-nc?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC | $2568/wk | Dec 30 |
 | [Travel Registered Nurse - Cardiac Telemetry - Springfield, MO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-telemetry-springfield-mo?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO | $1,879-$1,909/wk | Dec 30 |
 | [Travel Registered Nurse - Case Manager - Englewood, CO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-case-manager-englewood-co?utm_source=github&utm_medium=rn-jobs-list) | Englewood, CO | $2028/wk | Dec 30 |
 | [Travel Registered Nurse - Case Manager - Gainesville, FL](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-case-manager-gainesville-fl?utm_source=github&utm_medium=rn-jobs-list) | Gainesville, FL | $2147/wk | Dec 30 |

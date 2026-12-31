@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,603 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "3,603 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)
@@ -11,19 +11,17 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Boston](../cities/boston-ma.md) (15), [Worcester](../cities/worcester-ma.md) (13), [Framingham](../cities/framingham-ma.md) (6), [Pittsfield](../cities/pittsfield-ma.md) (6)
+By city: [Boston](../cities/boston-ma.md) (15), [Worcester](../cities/worcester-ma.md) (13), [Pittsfield](../cities/pittsfield-ma.md) (6), [Framingham](../cities/framingham-ma.md) (5)
 
 Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/registered-nurse/in/boston-ma?utm_source=github&utm_medium=rn-jobs-list) (2,610), [Worcester, MA](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list) (522), [Providence, RI](https://nursingjobs.now/occupations/registered-nurse/in/providence-ri?utm_source=github&utm_medium=rn-jobs-list) (511), [Springfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/springfield-ma?utm_source=github&utm_medium=rn-jobs-list) (329), [Pittsfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/pittsfield-ma?utm_source=github&utm_medium=rn-jobs-list) (148), [Barnstable Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/barnstable-town-ma?utm_source=github&utm_medium=rn-jobs-list) (108), [Amherst Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/amherst-town-ma?utm_source=github&utm_medium=rn-jobs-list) (72).
 
-**3,603 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $52.14 and $63.52, with $56.98 in the middle. The 82 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
+**3,603 open in Massachusetts. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $52.14 and $63.52, with $56.98 in the middle. The 79 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Medford, Brookline and 11 more, MA |  | Dec 29 |
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Chicopee, Hampden and 2 more, MA |  | Dec 29 |
 | Maxim Healthcare Services | [RN Homecare - Indian Orchard](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-indian-orchard?utm_source=github&utm_medium=rn-jobs-list) | Ludlow, MA | $50-53/hr | Dec 29 |
 | Maxim Healthcare Services | [RN - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Plymouth, MA | $30-$54/hr | Dec 29 |
-| DaVita | [Registered Nurse RN](https://nursingjobs.now/jobs/davita/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Fitchburg, MA |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Woburn, Millbury and 1 more, MA | $30.83-$62.57/hr | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wakefield, MA |  | Dec 28 |
 | Dana-Farber Cancer Institute | [Registered Nurse (RN), Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Cambridge and Boston, MA | $44.14 - $109.51/hour | Dec 23 |
@@ -34,7 +32,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Maxim Healthcare Services | [RN School Care - Registered Nurse / Lexington, MA](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-school-care-registered-nurse-lexington-ma?utm_source=github&utm_medium=rn-jobs-list) | Lexington, MA | $50-$56/hr | Dec 17 |
 | UnitedHealth Group | [Cardiology Registered Nurse Supervisor](https://nursingjobs.now/jobs/unitedhealth-group/cardiology-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Worcester, MA | $71,200 - $127,200/year | Dec 17 |
 | UnitedHealth Group | [RN Case Manager Hospice - Lawrence, MA](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-lawrence-ma?utm_source=github&utm_medium=rn-jobs-list) | Lawrence, MA | $98,000 - $103,000/year | Dec 17 |
-| VitalCore Health Strategies | [Registered Nurse](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Framingham, Lancaster and 3 more, MA |  | Dec 16 |
 | Dana-Farber Cancer Institute | [Registered Nurse (RN) Inpatient Oncology Float Pool](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Boston and Cambridge, MA | $44.14 - $109.51/hour | Dec 16 |
 | Maxim Healthcare Services | [RN Homecare - Weekend - Day Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekend-day-shifts?utm_source=github&utm_medium=rn-jobs-list) | Worcester, MA |  | Dec 16 |
 | Maxim Healthcare Services | [Homecare RN/LPN Nurse / Sandisfield, MA / All Shif](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-lpn-nurse-sandisfield-ma-all-shif?utm_source=github&utm_medium=rn-jobs-list) | Sandisfield, MA | $38-$42/hr | Dec 15 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Connecticut (2027)"
-description: "1,358 open registered nurse jobs in Connecticut, at UnitedHealth Group, TotalMed, Hartford HealthCare and others, with the pay each posting states. Updated every day."
+description: "1,358 open registered nurse jobs in Connecticut, at UnitedHealth Group, Coast Medical Service, White Glove Placement and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Connecticut (2027)

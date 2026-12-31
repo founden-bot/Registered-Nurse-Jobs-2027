@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Delaware (2027)"
-description: "413 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, TotalMed and others, with the pay each posting states. Updated every day."
+description: "413 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Delaware (2027)
@@ -15,13 +15,12 @@ By city: [Newark](../cities/newark-de.md) (35), [Wilmington](../cities/wilmingto
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,693), [Dover, DE](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list) (102).
 
-**413 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.50 and $54.74, with $54.74 in the middle. The 73 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
+**413 open in Delaware. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $44.50 and $54.74, with $54.74 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ChristianaCare | [Registered Nurse (RN) - Surgical Step-Down - Midnights - $20,000 Sign-On Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-step-down-midnights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 29 |
 | ChristianaCare | [Registered Nurse (RN) / Cardiology Short Stay Unit / $20K Night Shift Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiology-short-stay-unit-20k-night-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 24 |
-| VitalCore Health Strategies | [Registered Nurse (RN)](https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Georgetown, New Castle and 1 more, DE |  | Dec 23 |
 | ChristianaCare | [Registered Nurse - Full Time - Night with Day shift rotation - 36 hours per week - Medical Observations - Christiana Hospital](https://nursingjobs.now/jobs/christianacare/registered-nurse-full-time-night-with-day-shift-rotation-36-hours-per-week-medical?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
 | ChristianaCare | [Registered Nurse (RN) - Night Shift - Full time - Sign on Bonus - $20K -5C Medical](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-night-shift-full-time-sign-on-bonus-20k-5c-medical?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |
 | ChristianaCare | [Registered Nurse (RN) - Ortho Neuro Trauma - Day Shift!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-ortho-neuro-trauma-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 22 |

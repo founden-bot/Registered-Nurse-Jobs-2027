@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Greensboro, NC (2027)"
-description: "22 open registered nurse jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
+description: "24 open registered nurse jobs in Greensboro, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Greensboro, NC (2027)
 
-**22 open registered nurse jobs in Greensboro, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 514 registered nurse jobs in the Greensboro, NC area](https://nursingjobs.now/occupations/registered-nurse/in/greensboro-nc?utm_source=github&utm_medium=rn-jobs-list).
+**24 open registered nurse jobs in Greensboro, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 514 registered nurse jobs in the Greensboro, NC area](https://nursingjobs.now/occupations/registered-nurse/in/greensboro-nc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -27,8 +27,10 @@ description: "22 open registered nurse jobs in Greensboro, North Carolina, with 
 | Cone Health | [RN OR - PT Days](https://nursingjobs.now/jobs/cone-health/rn-or-pt-days?utm_source=github&utm_medium=rn-jobs-list) |  | Aug 26 |
 | Cone Health | [RN Guilford Neurologic Associates $8K Sign On Bonus](https://nursingjobs.now/jobs/cone-health/rn-guilford-neurologic-associates-8k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Aug 14 |
 | Cone Health | [Women's and Children's L&D Float Registered Nurse - 8,000 Sign On Bonus](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse-8-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Aug 12 |
+| Cone Health | [RN In house travel ED Nights $65 hour](https://nursingjobs.now/jobs/cone-health/rn-in-house-travel-ed-nights-65-hour?utm_source=github&utm_medium=rn-jobs-list) |  | Jul 30 |
 | Cone Health | [RN, Emergency Department (ER) – Sign-on Bonus!](https://nursingjobs.now/jobs/cone-health/rn-emergency-department-er-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Jul 15 |
 | Cone Health | [RN Specialty Coordinator- GYN OR](https://nursingjobs.now/jobs/cone-health/rn-specialty-coordinator-gyn-or?utm_source=github&utm_medium=rn-jobs-list) |  | Jul 7 |
+| Cone Health | [Drawbridge ED RN 30K SOBO](https://nursingjobs.now/jobs/cone-health/drawbridge-ed-rn-30k-sobo?utm_source=github&utm_medium=rn-jobs-list) |  | Jun 22 |
 | Cone Health | [Women's and Children's L&D Float Registered Nurse](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | May 11 |
 | ARMStaffing | [Travel RN ER - Greensboro, NC - $2117 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-greensboro-nc-2117-est-wkly-greensboro-nc?utm_source=github&utm_medium=rn-jobs-list) | $2117.04/wk | Dec 30 |
 | Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |

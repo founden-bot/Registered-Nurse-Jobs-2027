@@ -13,7 +13,6 @@ description: "23 open registered nurse jobs in Fort Smith, Arkansas, with the pa
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Mercy | [Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/mercy/registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Mercy | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Mercy | [Registered Nurse - PACU](https://nursingjobs.now/jobs/mercy/registered-nurse-pacu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Mercy | [Registered Nurse - Medical 4 (4200/4300) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-4-4200-4300-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 21 |
@@ -32,6 +31,7 @@ description: "23 open registered nurse jobs in Fort Smith, Arkansas, with the pa
 | Mercy | [Registered Nurse - Med Tele (5200/5400) Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-med-tele-5200-5400-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
 | Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
 | Mercy | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
 | AMN Healthcare | [Registered Nurse – Telemetry](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) - Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | $1,439-$3,343/wk | Dec 30 |

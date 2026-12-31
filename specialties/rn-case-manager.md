@@ -1,11 +1,11 @@
 ---
 title: "RN Case Manager Jobs (2027)"
-description: "42 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "43 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # RN Case Manager Jobs (2027)
 
-**42 open jobs whose title names this work, in 36 states. Updated Dec 30, 2026.**
+**43 open jobs whose title names this work, in 36 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -33,6 +33,7 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | UnitedHealth Group | [RN Case Manager - KENT/WASHINGTON COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-kent-washington-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WASHINGTON/SOUTH COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-washington-south-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
+| Samaritan Health Services | [Clinical Care Manager RN I](https://nursingjobs.now/jobs/samaritan-health-services/clinical-care-manager-rn-i?utm_source=github&utm_medium=rn-jobs-list) | Corvallis, OR | $39.69-$58.29/hr | Aug 31 |
 | ARMStaffing | [Travel RN Case Management - Richmond, VA - $2309 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-richmond-va-2309-est-wkly-richmond-va?utm_source=github&utm_medium=rn-jobs-list) | Richmond, VA | $2309/wk | Dec 30 |
 | ARMStaffing | [Travel RN Case Management - Sunnyvale, CA - $2328 Est. Wkly - Sunnyvale, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-sunnyvale-ca-2328-est-wkly-sunnyvale-ca?utm_source=github&utm_medium=rn-jobs-list) | Sunnyvale, CA | $2328.5/wk | Dec 30 |
 | Advantis Medical | [Case Manager Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/case-manager-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | Cheverly, MD | $1,317-$3,384/wk | Dec 30 |

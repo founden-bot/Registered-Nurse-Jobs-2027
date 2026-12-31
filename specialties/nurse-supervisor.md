@@ -5,7 +5,7 @@ description: "24 open jobs whose title says Nurse supervisor, with the place and
 
 # Nurse Supervisor Jobs (2027)
 
-**24 open jobs whose title names this work, in 28 states and Washington, DC. Updated Dec 30, 2026.**
+**24 open jobs whose title names this work, in 27 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -15,14 +15,14 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Assistant Nurse Manager](https://nursingjobs.now/jobs/providence/assistant-nurse-manager?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $53.7-$84.78/hr | Dec 29 |
 | Providence | [Assistant Nurse Manager - Pediatric ICU](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-pediatric-icu?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $53.7-$84.78/hr | Dec 25 |
 | Mercy | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 23 |
+| The University of Kansas Health System | [Transplant Nurse Supervisor (RN)-Surgery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-supervisor-rn-surgery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | Providence | [Supervisor Long Term Care RN - Seward](https://nursingjobs.now/jobs/providence/supervisor-long-term-care-rn-seward?utm_source=github&utm_medium=rn-jobs-list) | Seward, AK | $49.31-$76.56/hr | Dec 18 |
 | Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |
+| IU Health | [Assistant Nurse Manager - Maternity Services](https://nursingjobs.now/jobs/iu-health/assistant-nurse-manager-maternity-services?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 17 |
 | UnitedHealth Group | [Cardiology Registered Nurse Supervisor](https://nursingjobs.now/jobs/unitedhealth-group/cardiology-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Worcester, MA | $71,200 - $127,200/year | Dec 17 |
-| Rochester Regional Health | [Assistant Nurse Manager - General Surgical Unit - Rochester General Hospital - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/assistant-nurse-manager-general-surgical-unit-rochester-general-hospital-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $85,000.00 - $130,000.00/year | Dec 15 |
-| Providence | [Supervisor Clinic RN - Pediatrics](https://nursingjobs.now/jobs/providence/supervisor-clinic-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $47.33-$73.48/hr | Dec 11 |
-| Baptist Memorial Health Care | [Supervisor-Administrative House RN](https://nursingjobs.now/jobs/baptist-memorial-health-care/supervisor-administrative-house-rn?utm_source=github&utm_medium=rn-jobs-list) | Starkville, Oxford and 2 more, MS |  | Dec 10 |
 | Ochsner Health | [Supv OC Med Surg Tele SD (RN) - ICU Stepdown - Nights](https://nursingjobs.now/jobs/ochsner-health/supv-oc-med-surg-tele-sd-rn-icu-stepdown-nights?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Oct 13 |
 | University of Maryland Medical System | [Administrative Supervisor (RN)](https://nursingjobs.now/jobs/university-of-maryland-medical-system/administrative-supervisor-rn?utm_source=github&utm_medium=rn-jobs-list) | Easton, MD | $44.76 - $67.19/hr | Mar 26 |
 | ARMStaffing | [Travel RN House Supervisor - Waterloo, NY - $1961 Est. Wkly - Waterloo, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-house-supervisor-waterloo-ny-1961-est-wkly-waterloo-ny?utm_source=github&utm_medium=rn-jobs-list) | Waterloo, NY | $1961.8/wk | Dec 30 |

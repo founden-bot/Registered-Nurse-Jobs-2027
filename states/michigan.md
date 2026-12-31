@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Michigan (2027)"
-description: "2,539 open registered nurse jobs in Michigan, at Lucid Staffing Solutions, Bronson Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "2,539 open registered nurse jobs in Michigan, at Bronson Healthcare, ARMStaffing, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Michigan (2027)
@@ -15,11 +15,10 @@ By city: [Marquette](../cities/marquette-mi.md) (6), [Detroit](../cities/detroit
 
 Every open job by city area, with pay and employers: [Detroit, MI](https://nursingjobs.now/occupations/registered-nurse/in/detroit-mi?utm_source=github&utm_medium=rn-jobs-list) (792), [Grand Rapids, MI](https://nursingjobs.now/occupations/registered-nurse/in/grand-rapids-mi?utm_source=github&utm_medium=rn-jobs-list) (372), [South Bend, IN](https://nursingjobs.now/occupations/registered-nurse/in/south-bend-in?utm_source=github&utm_medium=rn-jobs-list) (212), [Ann Arbor, MI](https://nursingjobs.now/occupations/registered-nurse/in/ann-arbor-mi?utm_source=github&utm_medium=rn-jobs-list) (192), [Kalamazoo, MI](https://nursingjobs.now/occupations/registered-nurse/in/kalamazoo-mi?utm_source=github&utm_medium=rn-jobs-list) (173), [Traverse City, MI](https://nursingjobs.now/occupations/registered-nurse/in/traverse-city-mi?utm_source=github&utm_medium=rn-jobs-list) (130), [Muskegon, MI](https://nursingjobs.now/occupations/registered-nurse/in/muskegon-mi?utm_source=github&utm_medium=rn-jobs-list) (119), [Battle Creek, MI](https://nursingjobs.now/occupations/registered-nurse/in/battle-creek-mi?utm_source=github&utm_medium=rn-jobs-list) (105), [Lansing, MI](https://nursingjobs.now/occupations/registered-nurse/in/lansing-mi?utm_source=github&utm_medium=rn-jobs-list) (97), [Jackson, MI](https://nursingjobs.now/occupations/registered-nurse/in/jackson-mi?utm_source=github&utm_medium=rn-jobs-list) (87), [Niles, MI](https://nursingjobs.now/occupations/registered-nurse/in/niles-mi?utm_source=github&utm_medium=rn-jobs-list) (72), [Bay City, MI](https://nursingjobs.now/occupations/registered-nurse/in/bay-city-mi?utm_source=github&utm_medium=rn-jobs-list) (54), [Saginaw, MI](https://nursingjobs.now/occupations/registered-nurse/in/saginaw-mi?utm_source=github&utm_medium=rn-jobs-list) (52), [Flint, MI](https://nursingjobs.now/occupations/registered-nurse/in/flint-mi?utm_source=github&utm_medium=rn-jobs-list) (46), [Monroe, MI](https://nursingjobs.now/occupations/registered-nurse/in/monroe-mi?utm_source=github&utm_medium=rn-jobs-list) (19).
 
-**2,539 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.50 and $60.00, with $44.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/michigan?utm_source=github&utm_medium=rn-jobs-list).
+**2,539 open in Michigan. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $38.50 and $60.00, with $44.00 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/michigan?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Escanaba, MI | $30.83-$62.57/hr | Dec 28 |
 | Maxim Healthcare Services | [RN](https://nursingjobs.now/jobs/maxim-healthcare-services/rn?utm_source=github&utm_medium=rn-jobs-list) | Flint, Detroit and 11 more, MI | $35-$42/hr | Dec 18 |
 | UnitedHealth Group | [PPV Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/ppv-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Houghton, MI | $32.65 - $48.97 hourly | Dec 17 |
 | Maxim Healthcare Services | [RN - School](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-school?utm_source=github&utm_medium=rn-jobs-list) | Grand Rapids, MI | $38-$45/hr | Dec 9 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Hawaii (2027)"
-description: "404 open registered nurse jobs in Hawaii, at Advantis Medical, Stone Harbor Staffing Group (Tidepoint), TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "404 open registered nurse jobs in Hawaii, at Supplemental Health Care, Coast Medical Service, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Hawaii (2027)

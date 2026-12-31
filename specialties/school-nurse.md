@@ -5,7 +5,7 @@ description: "23 open jobs whose title says School nurse, with the place and the
 
 # School Nurse Jobs (2027)
 
-**23 open jobs whose title names this work, in 15 states. Updated Dec 30, 2026.**
+**23 open jobs whose title names this work, in 14 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -30,7 +30,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Maxim Healthcare Services | [RN Pediatric - School Position](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-school-position?utm_source=github&utm_medium=rn-jobs-list) | Newburgh, IN | $35 - $38/hour | Dec 14 |
 | Maxim Healthcare Services | [RN 1.1 School Nurse Lynwood](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-school-nurse-lynwood?utm_source=github&utm_medium=rn-jobs-list) | Lansing, IL | $38 - $42/hour | Dec 11 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - School PDN Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-school-pdn-nurse?utm_source=github&utm_medium=rn-jobs-list) | Spokane Valley, WA | $45 - $50 per hour | Dec 11 |
-| Maxim Healthcare Services | [1.1 RN School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | Poland, OH | $30-$47/hr | Dec 9 |
+| Maxim Healthcare Services | [1.1 RN School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $30-$47/hr | Dec 9 |
 | Maxim Healthcare Services | [RN - School](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-school?utm_source=github&utm_medium=rn-jobs-list) | Grand Rapids, MI | $38-$45/hr | Dec 9 |
 | Maxim Healthcare Services | [RN Homecare and School Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-and-school-nursing?utm_source=github&utm_medium=rn-jobs-list) | Danville, KY | $29/hr | Dec 9 |
 | Maxim Healthcare Services | [Full-Time Float RN - Home and School Care](https://nursingjobs.now/jobs/maxim-healthcare-services/full-time-float-rn-home-and-school-care?utm_source=github&utm_medium=rn-jobs-list) | Fairfax, VA | $50-$54/hour | Dec 8 |

@@ -31,7 +31,6 @@ description: "Open registered nurse jobs at Baptist Memorial Health Care, with t
 | [RN-Clinical Resident Nurse-7T Cardiac Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-clinical-resident-nurse-7t-cardiac-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | Dec 14 |
 | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | Dec 14 |
 | [RN-Seasonal Nurse No Benefits- 3 East Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-seasonal-nurse-no-benefits-3-east-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 14 |
-| [Supervisor-Administrative House RN](https://nursingjobs.now/jobs/baptist-memorial-health-care/supervisor-administrative-house-rn?utm_source=github&utm_medium=rn-jobs-list) | Starkville, Oxford and 2 more, MS |  | Dec 10 |
 | [RN Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Collierville and Somerville, TN |  | Dec 9 |
 | [RN- Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Starkville, New Albany and 1 more, MS |  | Dec 8 |
 | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Somerville, TN |  | Dec 4 |
@@ -58,3 +57,4 @@ description: "Open registered nurse jobs at Baptist Memorial Health Care, with t
 | [RN-PRN II - Med/Surg - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-crittenden?utm_source=github&utm_medium=rn-jobs-list) | West Memphis, AR |  | Sep 17 |
 | [RN 5PT Med/Surg 7P-7A (FT)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-5pt-med-surg-7p-7a-ft?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Aug 20 |
 | [RN- 3 East: Med/Surg Observation](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-east-med-surg-observation?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Jun 23 |
+| [RN-PRN II- Med/Surg 8T- Days or Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-8t-days-or-nights?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | May 15 |

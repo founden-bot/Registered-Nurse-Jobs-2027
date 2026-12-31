@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,601 open registered nurse jobs in Kansas, at Mercy, Lucid Staffing Solutions, Ascension and others, with the pay each posting states. Updated every day."
+description: "1,601 open registered nurse jobs in Kansas, at The University of Kansas Health System, Mercy, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)
@@ -11,16 +11,25 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=KS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Wichita](../cities/wichita-ks.md) (18), [Kansas City](../cities/kansas-city-ks.md) (6), [Overland Park](../cities/overland-park-ks.md) (6), [Pittsburg](../cities/pittsburg-ks.md) (6), [Lenexa](../cities/lenexa-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (18), [Kansas City](../cities/kansas-city-ks.md) (12), [Overland Park](../cities/overland-park-ks.md) (6), [Pittsburg](../cities/pittsburg-ks.md) (6), [Lenexa](../cities/lenexa-ks.md) (5)
 
 Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,134), [Wichita, KS](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list) (373), [Topeka, KS](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list) (168), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (99), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (68), [Lawrence, KS](https://nursingjobs.now/occupations/registered-nurse/in/lawrence-ks?utm_source=github&utm_medium=rn-jobs-list) (62), [Manhattan, KS](https://nursingjobs.now/occupations/registered-nurse/in/manhattan-ks?utm_source=github&utm_medium=rn-jobs-list) (57).
 
-**1,601 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.38 and $48.07, with $46.94 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
+**1,601 open in Kansas. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.38 and $48.07, with $46.94 in the middle. The 57 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Topeka and Fort Riley North, KS |  | Dec 29 |
 | Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 29 |
+| The University of Kansas Health System | [Behavioral Health & Psychiatric Nurse (RN)- Emergency Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-psychiatric-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| The University of Kansas Health System | [Clinical Nurse (RN) - Acute Inpatient Rehab](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-acute-inpatient-rehab?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| The University of Kansas Health System | [Clinical Nurse (RN) - Float Pool](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| The University of Kansas Health System | [Clinical Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| The University of Kansas Health System | [Registered Nurse - OR Circulator](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
+| The University of Kansas Health System | [Registered Nurse - Pre Op/PACU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
+| The University of Kansas Health System | [RN - Renal Unit](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-renal-unit?utm_source=github&utm_medium=rn-jobs-list) | Olathe, KS |  | Dec 20 |
+| The University of Kansas Health System | [Transplant Nurse Supervisor (RN)-Surgery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-supervisor-rn-surgery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| The University of Kansas Health System | [Unit Coordinator (RN) - Medical Telemetry](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/unit-coordinator-rn-medical-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lenexa, KS |  | Dec 15 |
 | Mercy | [RN Emergency Dept. (Nights)](https://nursingjobs.now/jobs/mercy/rn-emergency-dept-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 14 |
 | UnitedHealth Group | [10k SOB Full-Time Registered Nurse Kansas City](https://nursingjobs.now/jobs/unitedhealth-group/10k-sob-full-time-registered-nurse-kansas-city?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS | $34.46 - $51.69 hourly | Dec 14 |

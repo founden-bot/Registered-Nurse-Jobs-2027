@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "550 open registered nurse jobs in Nevada, at Maxim Healthcare Services, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "550 open registered nurse jobs in Nevada, at Malone Healthcare, Stone Harbor Staffing Group (Tidepoint), TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)
@@ -11,17 +11,16 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NV&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Reno](../cities/reno-nv.md) (26), [Las Vegas](../cities/las-vegas-nv.md) (11), [Elko](../cities/elko-nv.md) (9)
+By city: [Reno](../cities/reno-nv.md) (26), [Las Vegas](../cities/las-vegas-nv.md) (10), [Elko](../cities/elko-nv.md) (9)
 
 Every open job by city area, with pay and employers: [Reno, NV](https://nursingjobs.now/occupations/registered-nurse/in/reno-nv?utm_source=github&utm_medium=rn-jobs-list) (266), [Las Vegas, NV](https://nursingjobs.now/occupations/registered-nurse/in/las-vegas-nv?utm_source=github&utm_medium=rn-jobs-list) (168), [Carson City, NV](https://nursingjobs.now/occupations/registered-nurse/in/carson-city-nv?utm_source=github&utm_medium=rn-jobs-list) (40).
 
-**550 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.40 and $55.14, with $51.61 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nevada?utm_source=github&utm_medium=rn-jobs-list).
+**550 open in Nevada. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $46.40 and $55.14, with $51.61 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nevada?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [Home Health, Fallon RN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-fallon-rn?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV | $40 - $45/hour | Dec 8 |
 | Maxim Healthcare Services | [RN Homecare Nurses Needed](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-nurses-needed?utm_source=github&utm_medium=rn-jobs-list) | Las Vegas, NV | $40-$42/hr | Dec 8 |
-| Maxim Healthcare Services | [RN Private Duty Nursing - Part Time and Full Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing-part-time-and-full-time?utm_source=github&utm_medium=rn-jobs-list) | Las Vegas, NV | $40-$42/hr | Dec 8 |
 | Maxim Healthcare Services | [Home Health, RN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-rn?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV |  | Dec 2 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV | $2,422-$3,588/wk | Dec 30 |
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV | $2,419-$4,583/wk | Dec 30 |

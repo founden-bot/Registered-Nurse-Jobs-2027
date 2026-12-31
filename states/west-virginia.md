@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in West Virginia (2027)"
-description: "1,277 open registered nurse jobs in West Virginia, at Maxim Healthcare Services, UnitedHealth Group, Marshall Health Network and others, with the pay each posting states. Updated every day."
+description: "1,277 open registered nurse jobs in West Virginia, at Maxim Healthcare Services, UnitedHealth Group, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in West Virginia (2027)

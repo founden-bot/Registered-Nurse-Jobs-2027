@@ -1,11 +1,11 @@
 ---
 title: "OR Nurse Jobs (2027)"
-description: "103 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "105 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # OR Nurse Jobs (2027)
 
-**103 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
+**105 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -22,10 +22,12 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | IU Health | [Registered Nurse- Operating Room](https://nursingjobs.now/jobs/iu-health/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, Indianapolis and 2 more, IN |  | Dec 21 |
 | Springfield Clinic | [ASC Registered Nurse - OR (Sign-on Bonus available)](https://nursingjobs.now/jobs/springfield-clinic/asc-registered-nurse-or-sign-on-bonus-available?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $35.87-$53.82/hr | Dec 21 |
 | UnitedHealth Group | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $29 - $52 per hour | Dec 21 |
+| The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
+| The University of Kansas Health System | [Registered Nurse - OR Circulator](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | LifePoint Health | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Wilson and Clyde, NC |  | Dec 19 |
+| Hospital Sisters Health System | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Springfield and Effingham, IL | $34-$55.50/hr | Dec 17 |
 | ThedaCare | [Registered Nurse (RN) - Inpatient Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-inpatient-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Dec 17 |
 | Geisinger | [RN - Registered Nurse - Operating Room](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, PA |  | Dec 16 |
-| Rochester Regional Health | [Registered Nurse - Operating Room - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-operating-room-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94-$54.59/hr | Dec 16 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54.00 hourly | Dec 11 |
 | Mercy | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | Cone Health | [RN Outpatient OR](https://nursingjobs.now/jobs/cone-health/rn-outpatient-or?utm_source=github&utm_medium=rn-jobs-list) | Mebane, NC |  | Dec 4 |

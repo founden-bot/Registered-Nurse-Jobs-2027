@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Jersey (2027)"
-description: "2,939 open registered nurse jobs in New Jersey, at UnitedHealth Group, Atlantic Health, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "2,939 open registered nurse jobs in New Jersey, at UnitedHealth Group, Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Jersey (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Tennessee (2027)"
-description: "2,801 open registered nurse jobs in Tennessee, at UnitedHealth Group, Baptist Memorial Health Care, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "2,801 open registered nurse jobs in Tennessee, at UnitedHealth Group, Maxim Healthcare Services, Baptist Memorial Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Tennessee (2027)

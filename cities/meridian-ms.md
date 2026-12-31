@@ -19,5 +19,5 @@ description: "8 open registered nurse jobs in Meridian, Mississippi, with the pa
 | Baptist Memorial Health Care | [Seasonal RN Med Surg Unit](https://nursingjobs.now/jobs/baptist-memorial-health-care/seasonal-rn-med-surg-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 3 |
 | Ochsner Health | [RN - Nursery/ NICU - Full Time - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nursery-nicu-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Aug 28 |
 | Ochsner Health | [RN - ICU - PRN - Night](https://nursingjobs.now/jobs/ochsner-health/rn-icu-prn-night?utm_source=github&utm_medium=rn-jobs-list) |  | Apr 16 |
-| Ochsner Health | [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) |  | Mar 5 |
+| Ochsner Health | [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) |  | Mar 5, 2026 |
 | Tact Medical Staffing | [Travel Registered Nurse – Home Health - Meridian, MS](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-home-health-meridian-ms?utm_source=github&utm_medium=rn-jobs-list) | $2102.56/wk | Dec 30 |

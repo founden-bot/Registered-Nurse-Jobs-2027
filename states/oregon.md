@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oregon (2027)"
-description: "1,355 open registered nurse jobs in Oregon, at Fresenius Medical Care, Providence, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "1,355 open registered nurse jobs in Oregon, at Providence, Fresenius Medical Care, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oregon (2027)
@@ -15,7 +15,7 @@ By city: [Portland](../cities/portland-or.md) (16), [Lebanon](../cities/lebanon-
 
 Every open job by city area, with pay and employers: [Portland, OR](https://nursingjobs.now/occupations/registered-nurse/in/portland-or?utm_source=github&utm_medium=rn-jobs-list) (629), [Salem, OR](https://nursingjobs.now/occupations/registered-nurse/in/salem-or?utm_source=github&utm_medium=rn-jobs-list) (166), [Medford, OR](https://nursingjobs.now/occupations/registered-nurse/in/medford-or?utm_source=github&utm_medium=rn-jobs-list) (126), [Bend, OR](https://nursingjobs.now/occupations/registered-nurse/in/bend-or?utm_source=github&utm_medium=rn-jobs-list) (56), [Eugene, OR](https://nursingjobs.now/occupations/registered-nurse/in/eugene-or?utm_source=github&utm_medium=rn-jobs-list) (53), [Albany, OR](https://nursingjobs.now/occupations/registered-nurse/in/albany-or?utm_source=github&utm_medium=rn-jobs-list) (52), [Corvallis, OR](https://nursingjobs.now/occupations/registered-nurse/in/corvallis-or?utm_source=github&utm_medium=rn-jobs-list) (29).
 
-**1,355 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.63 and $71.36, with $67.79 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
+**1,355 open in Oregon. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $59.63 and $71.36, with $67.79 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oregon?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -33,6 +33,7 @@ Every open job by city area, with pay and employers: [Portland, OR](https://nurs
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Springfield, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-springfield-or?utm_source=github&utm_medium=rn-jobs-list) | Springfield, OR |  | Dec 8 |
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Eugene, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-eugene-or?utm_source=github&utm_medium=rn-jobs-list) | Eugene, OR |  | Dec 8 |
 | Providence | [RN - LVAD Cardiac Transplant](https://nursingjobs.now/jobs/providence/rn-lvad-cardiac-transplant?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Nov 5 |
+| Samaritan Health Services | [Clinical Care Manager RN I](https://nursingjobs.now/jobs/samaritan-health-services/clinical-care-manager-rn-i?utm_source=github&utm_medium=rn-jobs-list) | Corvallis, OR | $39.69-$58.29/hr | Aug 31 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Portland and Medford, OR | $2,422-$3,588/wk | Dec 30 |
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $2,419-$4,583/wk | Dec 30 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Hermiston, Medford and 1 more, OR | $2,424-$4,064/wk | Dec 30 |

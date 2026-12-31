@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,605 open registered nurse jobs in Minnesota, at Sanford Health, Hennepin Healthcare, HealthPartners and others, with the pay each posting states. Updated every day."
+description: "1,605 open registered nurse jobs in Minnesota, at Sanford Health, Coast Medical Service, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)

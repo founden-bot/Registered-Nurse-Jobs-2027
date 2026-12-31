@@ -1,11 +1,11 @@
 ---
 title: "Home Health RN Jobs (2027)"
-description: "169 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
+description: "164 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Home Health RN Jobs (2027)
 
-**169 open jobs whose title names this work, in 45 states. Updated Dec 30, 2026.**
+**164 open jobs whose title names this work, in 45 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -42,8 +42,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Maxim Healthcare Services | [RN - Homecare - Day Shift - $35 - $40 / Per Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-day-shift-35-40-per-hour?utm_source=github&utm_medium=rn-jobs-list) | Wentzville, MO | $35 - $40 / Per Hour | Dec 24 |
 | UnitedHealth Group | [RN Home Health Hinesville GA FT](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-hinesville-ga-ft?utm_source=github&utm_medium=rn-jobs-list) | Hinesville, GA | $32.65 - $48.97 hourly | Dec 24 |
 | UnitedHealth Group | [Registered Nurse, Home Health, Virginia Beach](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-virginia-beach?utm_source=github&utm_medium=rn-jobs-list) | Norfolk, VA | $34.46 - $51.69 hourly | Dec 24 |
-| Maxim Healthcare Services | [RN - Homecare - 1.1 - Ft. Meade](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-ft-meade?utm_source=github&utm_medium=rn-jobs-list) | Fort George Meade, MD | $35 - $42/hour | Dec 23 |
-| Maxim Healthcare Services | [RN - Homecare - 1.1 - Millersville](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-millersville?utm_source=github&utm_medium=rn-jobs-list) | Millersville Forest, MD | $35-$42/hr | Dec 23 |
 | Maxim Healthcare Services | [RN Homecare - $38/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-38-hour?utm_source=github&utm_medium=rn-jobs-list) | Glenwood, Shell Rock and 9 more, IA | $38 / hour | Dec 23 |
 | Maxim Healthcare Services | [RN Homecare - Dayshift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-dayshift?utm_source=github&utm_medium=rn-jobs-list) | New Knoxville, OH | $30-$35/hour | Dec 23 |
 | Maxim Healthcare Services | [RN Homecare - Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Bryan, OH | $30-$35/hour | Dec 23 |
@@ -54,7 +52,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Maxim Healthcare Services | [RN - Homecare (2nd/3rds)](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-2nd-3rds?utm_source=github&utm_medium=rn-jobs-list) | Toledo, OH | $30-$35/hour | Dec 22 |
 | Maxim Healthcare Services | [RN 1.1 Homecare - $38/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-38-hour?utm_source=github&utm_medium=rn-jobs-list) | Randolph and Pilger, NE | $38/hr | Dec 22 |
 | Maxim Healthcare Services | [RN 1.1 Homecare - $50/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-50-hour?utm_source=github&utm_medium=rn-jobs-list) | Wymore, NE | $50 / hour | Dec 22 |
-| Maxim Healthcare Services | [RN 1.1 Homecare - Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Joint Base Lewis McChord, WA | $42 - $50 / hour | Dec 22 |
 | Maxim Healthcare Services | [RN Homecare - Adult](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-adult?utm_source=github&utm_medium=rn-jobs-list) | Madisonville, KY | $30-$48/hr | Dec 22 |
 | Maxim Healthcare Services | [RN Homecare- Bucks County](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-bucks-county?utm_source=github&utm_medium=rn-jobs-list) | Langhorne, PA |  | Dec 22 |
 | Maxim Healthcare Services | [RN Homecare- Days, Nights, and Weekends!](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-days-nights-and-weekends?utm_source=github&utm_medium=rn-jobs-list) | Bala Cynwyd, PA |  | Dec 22 |
@@ -79,7 +76,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | UnitedHealth Group | [Weekend RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, AZ | $74,560 - $111,840/year | Dec 17 |
 | Maxim Healthcare Services | [RN Homecare - Avon](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-avon?utm_source=github&utm_medium=rn-jobs-list) | Avon, IL | $35 - $38/hour | Dec 16 |
 | Maxim Healthcare Services | [RN Homecare - Kilbourne, IL.](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-kilbourne-il?utm_source=github&utm_medium=rn-jobs-list) | Kilbourne, IL |  | Dec 16 |
-| Maxim Healthcare Services | [RN Homecare - Rantoul](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-rantoul?utm_source=github&utm_medium=rn-jobs-list) | Rantoul, IL | $ 35 - 38 / hour | Dec 16 |
 | Maxim Healthcare Services | [RN Homecare - Weekend - Day Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekend-day-shifts?utm_source=github&utm_medium=rn-jobs-list) | Abingdon, MD |  | Dec 16 |
 | Maxim Healthcare Services | [RN Homecare Nurse 1550 Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-nurse-1550-weekly?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL | $30 - $32/hour | Dec 16 |
 | Maxim Healthcare Services | [RN Homecare- Bloomington](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-bloomington?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IL | $35-$42/hr | Dec 16 |
@@ -143,7 +139,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Maxim Healthcare Services | [Registered Nurse (Nights) - Private Duty Home Care - $1,650/Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-nights-private-duty-home-care-1-650-weekly?utm_source=github&utm_medium=rn-jobs-list) | Apopka, FL | $1650/week | Dec 4 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Homecare / PDN](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-homecare-pdn?utm_source=github&utm_medium=rn-jobs-list) | French Lick, IN | $35-40/ per hour | Dec 4 |
 | UnitedHealth Group | [RN Home Health 10k Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC | $32.65 - $48.97 hourly | Dec 4 |
-| Maxim Healthcare Services | [RN Homecare Days - TPN](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-days-tpn?utm_source=github&utm_medium=rn-jobs-list) | Henrico, VA | $38 - $42.50/hour | Dec 3 |
 | Maxim Healthcare Services | [RN Homecare Night Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-night-shifts?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, VA | $40 - $45/hour | Dec 3 |
 | Maxim Healthcare Services | [Home Health, RN](https://nursingjobs.now/jobs/maxim-healthcare-services/home-health-rn?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV |  | Dec 2 |
 | Maxim Healthcare Services | [RN - Homecare (Weekly Pay)](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekly-pay?utm_source=github&utm_medium=rn-jobs-list) | Arcadia, FL | $ 28 - 30 / hour | Dec 2 |
@@ -165,3 +160,8 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | BAYADA Home Health Care | [Infant Home Care RN](https://nursingjobs.now/jobs/bayada/infant-home-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Seaford, DE | $41-$43/hr | Nov 12 |
 | ARMStaffing | [Travel RN Home Health - Rutland, VT - $2619 Est. Wkly - Rutland, VT](https://nursingjobs.now/jobs/armstaffing/travel-rn-home-health-rutland-vt-2619-est-wkly-rutland-vt?utm_source=github&utm_medium=rn-jobs-list) | Rutland, VT | $2619/wk | Dec 30 |
 | Advantis Medical | [Home Health Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/home-health-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | Huntsville, AL | $1,254-$3,084/wk | Dec 30 |
+| Compassus | [Home Health Registered Nurse - PRN](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Tawas City, MI |  | Dec 30 |
+| Compassus | [Home Health Registered Nurse- RN](https://nursingjobs.now/jobs/compassus/home-health-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Billings and Butte, MT |  | Dec 30 |
+| Malone Healthcare | [Home Health - RN](https://nursingjobs.now/jobs/malone-healthcare/home-health-rn?utm_source=github&utm_medium=rn-jobs-list) | Greenwich, CT |  | Dec 30 |
+| Tact Medical Staffing | [Travel Registered Nurse – Home Health - Bloomington, IN](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-home-health-bloomington-in?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN | $2102.56/wk | Dec 30 |
+| Tact Medical Staffing | [Travel Registered Nurse – Home Health - Dallas, GA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-home-health-dallas-ga?utm_source=github&utm_medium=rn-jobs-list) | Dallas, GA | $2102.56/wk | Dec 30 |

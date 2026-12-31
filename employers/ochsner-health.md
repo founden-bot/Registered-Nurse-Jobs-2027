@@ -45,4 +45,4 @@ description: "Open registered nurse jobs at Ochsner Health, with the pay each po
 | [RN - OUHC ICU - Full Time (Days)](https://nursingjobs.now/jobs/ochsner-health/rn-ouhc-icu-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Sep 14 |
 | [RN - Nursery/ NICU - Full Time - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nursery-nicu-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Aug 28 |
 | [RN - ICU - PRN - Night](https://nursingjobs.now/jobs/ochsner-health/rn-icu-prn-night?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Apr 16 |
-| [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Mar 5 |
+| [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Mar 5, 2026 |

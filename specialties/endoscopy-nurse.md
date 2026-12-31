@@ -1,11 +1,11 @@
 ---
 title: "Endo Nurse Jobs (2027)"
-description: "22 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
+description: "21 open jobs whose title says Endo nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Endo Nurse Jobs (2027)
 
-**22 open jobs whose title names this work, in 23 states. Updated Dec 30, 2026.**
+**21 open jobs whose title names this work, in 23 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -20,7 +20,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Mercy | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Providence | [Clinic RN - GI Liver and Pancreas Clinic](https://nursingjobs.now/jobs/providence/clinic-rn-gi-liver-and-pancreas-clinic?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $37.41-$58.08/hr | Dec 28 |
 | Endeavor Health | [Registered Nurse - GI Lab - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-gi-lab-days?utm_source=github&utm_medium=rn-jobs-list) | Evanston, Glenview and 2 more, IL | $37.25 - $57.74/hour | Dec 10 |
-| Carilion Clinic | [RN I - Endoscopy](https://nursingjobs.now/jobs/carilion-clinic/rn-i-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Roanoke, VA | $33.52 - $50.28/hour | Dec 3 |
 | Central Vermont Medical Center | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 23 |
 | ARMStaffing | [Travel RN Endoscopy - Camp Hill, PA - $2639 Est. Wkly - Camp Hill, PA](https://nursingjobs.now/jobs/armstaffing/travel-rn-endoscopy-camp-hill-pa-2639-est-wkly-camp-hill-pa?utm_source=github&utm_medium=rn-jobs-list) | Camp Hill, PA | $2639/wk | Dec 30 |
 | ARMStaffing | [Travel RN Endoscopy - Seattle, WA - $2309 Est. Wkly - Seattle, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-endoscopy-seattle-wa-2309-est-wkly-seattle-wa?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $2309/wk | Dec 30 |

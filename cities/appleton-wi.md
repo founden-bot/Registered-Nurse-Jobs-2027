@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Appleton, WI (2027)"
-description: "14 open registered nurse jobs in Appleton, Wisconsin, with the pay each posting states. Updated every day."
+description: "16 open registered nurse jobs in Appleton, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Appleton, WI (2027)
 
-**14 open registered nurse jobs in Appleton, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 113 registered nurse jobs in the Appleton, WI area](https://nursingjobs.now/occupations/registered-nurse/in/appleton-wi?utm_source=github&utm_medium=rn-jobs-list).
+**16 open registered nurse jobs in Appleton, WI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 113 registered nurse jobs in the Appleton, WI area](https://nursingjobs.now/occupations/registered-nurse/in/appleton-wi?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -20,8 +20,10 @@ description: "14 open registered nurse jobs in Appleton, Wisconsin, with the pay
 | Maxim Healthcare Services | [Homecare Nurse (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | $38-$50/hr | Dec 11 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - Family Practice](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 11 |
 | ThedaCare | [Inpatient Cardiac RN](https://nursingjobs.now/jobs/thedacare/inpatient-cardiac-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 1 |
+| ThedaCare | [RN - Cardiac Unit](https://nursingjobs.now/jobs/thedacare/rn-cardiac-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 1 |
 | ThedaCare | [RN - Inpatient Cardiac - Full Time](https://nursingjobs.now/jobs/thedacare/rn-inpatient-cardiac-full-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 1 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 1 |
+| ThedaCare | [Registered Nurse, Cardiac Unit](https://nursingjobs.now/jobs/thedacare/registered-nurse-cardiac-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 1 |
 | ThedaCare | [Registered Nurse (RN) - Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-surgical-services?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 18 |
 | ThedaCare | [Registered Nurse - Float Pool 1](https://nursingjobs.now/jobs/thedacare/registered-nurse-float-pool-1?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 24 |
 | ThedaCare | [Registered Nurse (RN) - Med/Surg](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | May 12 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,247 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "1,247 open registered nurse jobs in Mississippi, at Baptist Memorial Health Care, UnitedHealth Group, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)
@@ -11,7 +11,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 [New registered nurse jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=MS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-By city: [Jackson](../cities/jackson-ms.md) (15), [Vicksburg](../cities/vicksburg-ms.md) (14), [Meridian](../cities/meridian-ms.md) (8), [Southaven](../cities/southaven-ms.md) (8), [Starkville](../cities/starkville-ms.md) (8), [Gulfport](../cities/gulfport-ms.md) (7), [Flowood](../cities/flowood-ms.md) (5), [Natchez](../cities/natchez-ms.md) (5)
+By city: [Jackson](../cities/jackson-ms.md) (15), [Vicksburg](../cities/vicksburg-ms.md) (14), [Southaven](../cities/southaven-ms.md) (9), [Meridian](../cities/meridian-ms.md) (8), [Gulfport](../cities/gulfport-ms.md) (7), [Starkville](../cities/starkville-ms.md) (7), [Flowood](../cities/flowood-ms.md) (5), [Natchez](../cities/natchez-ms.md) (5)
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (576), [Jackson, MS](https://nursingjobs.now/occupations/registered-nurse/in/jackson-ms?utm_source=github&utm_medium=rn-jobs-list) (531), [Gulfport, MS](https://nursingjobs.now/occupations/registered-nurse/in/gulfport-ms?utm_source=github&utm_medium=rn-jobs-list) (237), [Hattiesburg, MS](https://nursingjobs.now/occupations/registered-nurse/in/hattiesburg-ms?utm_source=github&utm_medium=rn-jobs-list) (55).
 
@@ -37,7 +37,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Baptist Memorial Health Care | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | Dec 14 |
 | UnitedHealth Group | [Psych Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/psych-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS | $32.65 - $48.97 hourly | Dec 11 |
 | UnitedHealth Group | [Weekend Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/weekend-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS | $70,832-$100,656/yr | Dec 11 |
-| Baptist Memorial Health Care | [Supervisor-Administrative House RN](https://nursingjobs.now/jobs/baptist-memorial-health-care/supervisor-administrative-house-rn?utm_source=github&utm_medium=rn-jobs-list) | Starkville, Oxford and 2 more, MS |  | Dec 10 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Jackson, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-jackson-ms?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Dec 8 |
 | Baptist Memorial Health Care | [RN- Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Starkville, New Albany and 1 more, MS |  | Dec 8 |
@@ -58,8 +57,9 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Baptist Memorial Health Care | [RN- NM Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-nm-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Oxford, MS |  | Sep 24 |
 | Ochsner Health | [RN - Nursery/ NICU - Full Time - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nursery-nicu-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Aug 28 |
 | Baptist Memorial Health Care | [RN 5PT Med/Surg 7P-7A (FT)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-5pt-med-surg-7p-7a-ft?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Aug 20 |
+| Baptist Memorial Health Care | [RN-PRN II- Med/Surg 8T- Days or Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-8t-days-or-nights?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | May 15 |
 | Ochsner Health | [RN - ICU - PRN - Night](https://nursingjobs.now/jobs/ochsner-health/rn-icu-prn-night?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Apr 16 |
-| Ochsner Health | [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Mar 5 |
+| Ochsner Health | [RN - Critical Care/ ICU - PRN](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Mar 5, 2026 |
 | Gifted Healthcare | [Travel ICU Registered Nurse (RN) job in Vicksburg, MS - Vicksburg, MS](https://nursingjobs.now/jobs/gifted-healthcare/travel-icu-registered-nurse-rn-job-in-vicksburg-ms-vicksburg-ms?utm_source=github&utm_medium=rn-jobs-list) | Vicksburg, MS |  | Dec 30 |
 | Gifted Healthcare | [Travel PCU Registered Nurse (RN) job in Gulfport, MS - Gulfport, MS](https://nursingjobs.now/jobs/gifted-healthcare/travel-pcu-registered-nurse-rn-job-in-gulfport-ms-gulfport-ms?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS |  | Dec 30 |
 | Gifted Healthcare | [Travel Labor & Delivery Registered Nurse (RN) job in Vicksburg, MS - Vicksburg, MS](https://nursingjobs.now/jobs/gifted-healthcare/travel-labor-delivery-registered-nurse-rn-job-in-vicksburg-ms-vicksburg-ms?utm_source=github&utm_medium=rn-jobs-list) | Vicksburg, MS |  | Dec 30 |

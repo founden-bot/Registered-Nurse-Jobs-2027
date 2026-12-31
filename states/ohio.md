@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Ohio (2027)"
-description: "4,687 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Fresenius Medical Care, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "4,687 open registered nurse jobs in Ohio, at Maxim Healthcare Services, ARMStaffing, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Ohio (2027)
@@ -50,8 +50,8 @@ Every open job by city area, with pay and employers: [Cleveland, OH](https://nur
 | Maxim Healthcare Services | [RN Homecare - Young Adult](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-young-adult?utm_source=github&utm_medium=rn-jobs-list) | Nashport, OH | $30 - $33 / per hour | Dec 15 |
 | Maxim Healthcare Services | [RN Alliance](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-alliance?utm_source=github&utm_medium=rn-jobs-list) | Alliance, OH | $30 - $33 / per hour | Dec 10 |
 | Maxim Healthcare Services | [RN Canton Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-canton-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Canton, OH | $30 - $35/hour | Dec 10 |
-| Maxim Healthcare Services | [1.1 RN School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | Poland, OH | $30-$47/hr | Dec 9 |
 | Maxim Healthcare Services | [Registered Nurse - Pediatric Home Health RN - Flexible Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-pediatric-home-health-rn-flexible-shifts?utm_source=github&utm_medium=rn-jobs-list) | Cleveland Heights, OH | $30 - $40 / per hour | Dec 9 |
+| Maxim Healthcare Services | [RN - Full Time Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Strongsville, OH | $30 - $40 / per hour | Dec 9 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Cleveland, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-cleveland-oh?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Marion, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-marion-oh?utm_source=github&utm_medium=rn-jobs-list) | Marion, OH |  | Dec 8 |
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Amherst, OH](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-amherst-oh?utm_source=github&utm_medium=rn-jobs-list) | Amherst, OH |  | Oct 21 |

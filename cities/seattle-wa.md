@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Seattle, WA (2027)"
-description: "29 open registered nurse jobs in Seattle, Washington, with the pay each posting states. Updated every day."
+description: "32 open registered nurse jobs in Seattle, Washington, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Seattle, WA (2027)
 
-**29 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 1,485 registered nurse jobs in the Seattle, WA area](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list).
+**32 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 1,485 registered nurse jobs in the Seattle, WA area](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -13,6 +13,8 @@ description: "29 open registered nurse jobs in Seattle, Washington, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [RN - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | $36.08-$105.50/hr | Dec 29 |
+| Providence | [RN - Neuro Epilepsy](https://nursingjobs.now/jobs/providence/rn-neuro-epilepsy?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 29 |
 | Providence | [Clinic RN - SMG Centralized Triage](https://nursingjobs.now/jobs/providence/clinic-rn-smg-centralized-triage?utm_source=github&utm_medium=rn-jobs-list) | $43.82-$68.03/hr | Dec 23 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | $42.89-$93.51/hr | Dec 23 |
 | Providence | [RN - Pre-Op Phase II](https://nursingjobs.now/jobs/providence/rn-pre-op-phase-ii?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 23 |
@@ -21,6 +23,7 @@ description: "29 open registered nurse jobs in Seattle, Washington, with the pay
 | Providence | [RN - Pediatrics](https://nursingjobs.now/jobs/providence/rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 21 |
 | UnitedHealth Group | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | $29 - $52 per hour | Dec 21 |
 | Providence | [RN - Progressive Care Unit](https://nursingjobs.now/jobs/providence/rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $41.74-$93.51/hr | Dec 18 |
+| Providence | [Clinic RN - Physiatry](https://nursingjobs.now/jobs/providence/clinic-rn-physiatry?utm_source=github&utm_medium=rn-jobs-list) | $44.06-$69.55/hr | Dec 17 |
 | Providence | [Clinic RN - Rheumatology](https://nursingjobs.now/jobs/providence/clinic-rn-rheumatology?utm_source=github&utm_medium=rn-jobs-list) | $44.06-$69.55/hr | Dec 17 |
 | Providence | [RN - Family Medicine Clinic](https://nursingjobs.now/jobs/providence/rn-family-medicine-clinic?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 17 |
 | AMN Healthcare | [Registered Nurse – Telemetry](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |

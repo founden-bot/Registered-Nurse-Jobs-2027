@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "524 open registered nurse jobs in Idaho, at Lucid Staffing Solutions, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "524 open registered nurse jobs in Idaho, at Life Care Centers of America, Lucid Staffing Solutions, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)

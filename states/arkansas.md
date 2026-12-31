@@ -20,7 +20,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 29 |
-| Mercy | [Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/mercy/registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 29 |
 | Mercy | [Registered Nurse - Endoscopy](https://nursingjobs.now/jobs/mercy/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | Mercy | [Registered Nurse - PACU](https://nursingjobs.now/jobs/mercy/registered-nurse-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Cabot and Mena, AR | $30.83-$62.57/hr | Dec 28 |
@@ -54,6 +53,7 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Mercy | [Registered Nurse - Ortho](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 9 |
 | Mercy | [Registered Nurse](https://nursingjobs.now/jobs/mercy/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Paris and Fort Smith, AR |  | Dec 4 |
 | Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
+| Mercy | [Registered Nurse - Surgical ICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 4 |
 | Baptist Memorial Health Care | [RN-PRN II - Med/Surg - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-crittenden?utm_source=github&utm_medium=rn-jobs-list) | West Memphis, AR |  | Sep 17 |
 | Gifted Healthcare | [Travel Operating Room Registered Nurse (RN) job in Harrison, AR - Harrison, AR](https://nursingjobs.now/jobs/gifted-healthcare/travel-operating-room-registered-nurse-rn-job-in-harrison-ar-harrison-ar?utm_source=github&utm_medium=rn-jobs-list) | Harrison, AR |  | Dec 30 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Harrison, AR - Harrison, AR](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-harrison-ar-harrison-ar?utm_source=github&utm_medium=rn-jobs-list) | Harrison, AR |  | Dec 30 |

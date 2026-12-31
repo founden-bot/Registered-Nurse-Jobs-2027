@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in North Dakota (2027)"
-description: "760 open registered nurse jobs in North Dakota, at Sanford Health, Lucid Staffing Solutions, TotalMed and others, with the pay each posting states. Updated every day."
+description: "760 open registered nurse jobs in North Dakota, at Sanford Health, Lucid Staffing Solutions, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in North Dakota (2027)

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "773 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Monument Health and others, with the pay each posting states. Updated every day."
+description: "773 open registered nurse jobs in South Dakota, at Sanford Health, Avera Health, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)

@@ -62,6 +62,7 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/exeter-nh.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/fargo-nd.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/farmington-ct.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/farmington-nm.html
+https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/fishers-in.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/florence-al.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/florence-sc.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/flowood-ms.html
@@ -117,6 +118,7 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lewes-de.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lewiston-id.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lewiston-me.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lexington-ky.html
+https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/liberty-mo.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lincoln-city-or.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lincoln-me.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/little-rock-ar.html
@@ -184,7 +186,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/reno-nv.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/richardson-tx.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/richland-wa.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/richmond-va.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/roanoke-va.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/roaring-spring-pa.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/rochester-ny.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/rock-hill-sc.html
@@ -193,7 +194,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/rogers-ar.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/roseburg-or.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/rutland-vt.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/salem-or.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/salem-va.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/salisbury-md.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/salt-lake-city-ut.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/san-antonio-tx.html
@@ -246,7 +246,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/ascension.htm
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/atlas-medstaff.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/baptist-memorial-health-care.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/bayada.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/carilion-clinic.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/cell-staff.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/central-vermont-medical-center.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/christianacare.html
@@ -261,6 +260,7 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/fresenius-med
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/geisinger.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/gifted-healthcare.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/glens-falls-hospital.html
+https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/hospital-sisters-health-system.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/iu-health.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/kaiser-permanente.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/life-care-centers-of-america.html
@@ -278,11 +278,11 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/optalis-healt
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/prime-time-healthcare.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/providence.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/pulse-healthcare-services.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/rochester-regional-health.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/sanford-health.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/stone-harbor-staffing.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/supplemental-healthcare.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/tact-medical-staffing.html
+https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/the-university-of-kansas-health-system.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/thedacare.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/totalmed.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/triage-staffing.html
@@ -307,7 +307,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/med-surg-nu
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/mother-baby-nurse.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/nicu-nurse.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/nurse-educator.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/nurse-navigator.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/nurse-supervisor.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/oncology-nurse.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/specialties/or-nurse.html

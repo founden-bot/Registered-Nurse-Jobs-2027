@@ -1,11 +1,11 @@
 ---
 title: "NICU Nurse Jobs (2027)"
-description: "23 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
+description: "21 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # NICU Nurse Jobs (2027)
 
-**23 open jobs whose title names this work, in 25 states. Updated Dec 30, 2026.**
+**21 open jobs whose title names this work, in 25 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,10 +21,8 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | UVM Health | [Registered Nurse - NICU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 21 |
 | Geisinger | [RN - Registered Nurse - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 16 |
 | Providence | [RN - Experienced Level III/IV NICU](https://nursingjobs.now/jobs/providence/rn-experienced-level-iii-iv-nicu?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 14 |
-| IU Health | [Registered Nurse- NICU](https://nursingjobs.now/jobs/iu-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Avon and Muncie, IN |  | Dec 8 |
 | Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
-| Carilion Clinic | [RN I - NICU](https://nursingjobs.now/jobs/carilion-clinic/rn-i-nicu?utm_source=github&utm_medium=rn-jobs-list) | Roanoke, VA | $33.52 - $50.28/hour | Dec 3 |
-| Carilion Clinic | [Registered Nurse RN - NICU - Nights](https://nursingjobs.now/jobs/carilion-clinic/registered-nurse-rn-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Roanoke, VA | $33.52 - $50.28/hour | Nov 30 |
+| Hospital Sisters Health System | [Registered Nurse (RN) NICU](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 2 |
 | Ochsner Health | [RN - NICU - Ochsner Baptist - FT](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Nov 17 |
 | Ochsner Health | [Registered Nurse (RN) - NICU - OMC Baton Rouge - Full Time, Nights (7P-7A)](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-rn-nicu-omc-baton-rouge-full-time-nights-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA |  | Oct 28 |
 | Cone Health | [Women's and Children's RN Float - Pediatrics/NICU](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-rn-float-pediatrics-nicu?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Sep 14 |

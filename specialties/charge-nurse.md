@@ -1,11 +1,11 @@
 ---
 title: "Charge Nurse Jobs (2027)"
-description: "49 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
+description: "46 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Charge Nurse Jobs (2027)
 
-**49 open jobs whose title names this work, in 19 states. Updated Dec 30, 2026.**
+**46 open jobs whose title names this work, in 18 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -21,7 +21,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | LifePoint Health | [Charge (RN) Neuro Sciences](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-sciences?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
 | Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Bend, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-bend-or?utm_source=github&utm_medium=rn-jobs-list) | Bend, OR |  | Dec 16 |
-| Fresenius Medical Care | [Charge Registered Nurse - RN - Chicago, IL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-chicago-il?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL |  | Dec 11 |
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Apex, NC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-apex-nc?utm_source=github&utm_medium=rn-jobs-list) | Apex, NC |  | Dec 10 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Rocky Mount, NC](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-rocky-mount-nc?utm_source=github&utm_medium=rn-jobs-list) | Rocky Mount, NC |  | Dec 9 |
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Columbia, SC](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-columbia-sc?utm_source=github&utm_medium=rn-jobs-list) | Columbia, SC |  | Dec 9 |
@@ -31,7 +30,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Brandon, FL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-brandon-fl?utm_source=github&utm_medium=rn-jobs-list) | Brandon, FL |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Cleveland, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-cleveland-oh?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - El Cajon, CA](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-el-cajon-ca?utm_source=github&utm_medium=rn-jobs-list) | El Cajon, CA | $25.00 - $69.00/hour | Dec 8 |
-| Fresenius Medical Care | [Charge Registered Nurse - RN - Hollywood, FL](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-hollywood-fl?utm_source=github&utm_medium=rn-jobs-list) | Hollywood, FL |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Jackson, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-jackson-ms?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Marion, OH](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-marion-oh?utm_source=github&utm_medium=rn-jobs-list) | Marion, OH |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Meridian, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-meridian-ms?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 8 |
@@ -51,7 +49,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Springfield, OR](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-springfield-or?utm_source=github&utm_medium=rn-jobs-list) | Springfield, OR |  | Dec 8 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Fayetteville, NY](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-fayetteville-ny?utm_source=github&utm_medium=rn-jobs-list) | Fayetteville, NY |  | Dec 4 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Brookhaven, MS](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-brookhaven-ms?utm_source=github&utm_medium=rn-jobs-list) | Brookhaven, MS |  | Nov 20 |
-| Fresenius Medical Care | [Clinical Coordinator - Charge Registered Nurse - Dialysis - Lauderhill, FL](https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-lauderhill-fl?utm_source=github&utm_medium=rn-jobs-list) | Lauderhill, FL |  | Nov 18 |
 | Upson Regional Medical Center | [Charge Nurse](https://nursingjobs.now/jobs/upson-regional-medical-center/charge-nurse?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA |  | Nov 18 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Days](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Nights](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |

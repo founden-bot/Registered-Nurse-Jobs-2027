@@ -189,7 +189,6 @@
     "KY",
     "MD",
     "MA",
-    "MI",
     "MS",
     "OR",
     "WV"
@@ -1407,7 +1406,6 @@
     "KY",
     "NV",
     "NM",
-    "NC",
     "PA",
     "UT"
    ],
@@ -2897,17 +2895,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Interventional Radiology",
-   "employer": "Mercy",
-   "where": "Fort Smith, AR",
-   "states": [
-    "AR"
-   ],
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Endoscopy",
    "employer": "Mercy",
    "where": "Fort Smith, AR",
@@ -3239,6 +3226,17 @@
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse - Surgical ICU (Nights)",
+   "employer": "Mercy",
+   "where": "Fort Smith, AR",
+   "states": [
+    "AR"
+   ],
+   "specialty": "ICU nurse",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN-PRN II - Med/Surg - Crittenden",
    "employer": "Baptist Memorial Health Care",
    "where": "West Memphis, AR",
@@ -3503,10 +3501,10 @@
     "CA",
     "DC",
     "ID",
-    "MA",
     "NE",
     "NV",
     "NJ",
+    "NC",
     "RI",
     "SC",
     "TX",
@@ -3611,18 +3609,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN",
-   "employer": "Maxim Healthcare Services",
-   "where": "Oxnard, CA",
-   "states": [
-    "CA",
-    "MI"
-   ],
-   "pay": "$35–$42/hr",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Hospice Admissions RN",
    "employer": "VITAS Healthcare",
    "where": "Palmdale, Fresno and 13 more, CA",
@@ -3681,17 +3667,6 @@
    "pay": "$38 - $50 / per hour",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-auburn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN NOC SHIFT",
-   "employer": "Maxim Healthcare Services",
-   "where": "Camarillo, CA",
-   "states": [
-    "CA"
-   ],
-   "pay": "$35 - $38 / per hour",
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-noc-shift?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse HHD - Home Hemodialysis",
@@ -4646,16 +4621,6 @@
    "url": "https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiology-short-stay-unit-20k-night-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN)",
-   "employer": "VitalCore Health Strategies",
-   "where": "Georgetown, New Castle and 1 more, DE",
-   "states": [
-    "DE"
-   ],
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Full Time - Night with Day shift rotation - 36 hours per week - Medical Observations - Christiana Hospital",
    "employer": "ChristianaCare",
    "where": "Newark, DE",
@@ -5344,8 +5309,7 @@
    "where": "Middletown, DE",
    "states": [
     "DE",
-    "RI",
-    "SC"
+    "RI"
    ],
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
@@ -5843,17 +5807,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-mederi-caretenders-hospice?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Charge Registered Nurse - RN - Hollywood, FL",
-   "employer": "Fresenius Medical Care",
-   "where": "Hollywood, FL",
-   "states": [
-    "FL"
-   ],
-   "specialty": "Charge nurse",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-hollywood-fl?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Charge Registered Nurse - RN - Venice, FL",
    "employer": "Fresenius Medical Care",
    "where": "Venice, FL",
@@ -6040,17 +5993,6 @@
    "pay": "$32.65 - $48.97 hourly",
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-hh-graduate-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Clinical Coordinator - Charge Registered Nurse - Dialysis - Lauderhill, FL",
-   "employer": "Fresenius Medical Care",
-   "where": "Lauderhill, FL",
-   "states": [
-    "FL"
-   ],
-   "specialty": "Charge nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/clinical-coordinator-charge-registered-nurse-dialysis-lauderhill-fl?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Travel Emergency Room Registered Nurse (RN) job in MARGATE, FL - Margate, FL",
@@ -7212,6 +7154,17 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-lake-zurich-il?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield and Highland, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$30.50–$51/hr",
+   "posted_on": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "ASC Registered Nurse - OR (Sign-on Bonus available)",
    "employer": "Springfield Clinic",
    "where": "Springfield, IL",
@@ -7234,6 +7187,18 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-lincoln-il?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) OR",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield and Effingham, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34–$55.50/hr",
+   "specialty": "OR nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Homecare - Country Club Hills",
@@ -7341,18 +7306,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-peoria?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN Homecare - Rantoul",
-   "employer": "Maxim Healthcare Services",
-   "where": "Rantoul, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$ 35 - 38 / hour",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-rantoul?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Homecare- Springfield",
    "employer": "Maxim Healthcare Services",
    "where": "Springfield, IL",
@@ -7411,17 +7364,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-de-land-il?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Charge Registered Nurse - RN - Chicago, IL",
-   "employer": "Fresenius Medical Care",
-   "where": "Chicago, IL",
-   "states": [
-    "IL"
-   ],
-   "specialty": "Charge nurse",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-chicago-il?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN 1.1 School Nurse Lynwood",
    "employer": "Maxim Healthcare Services",
    "where": "Lansing, IL",
@@ -7456,6 +7398,18 @@
    "specialty": "Endo nurse",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-gi-lab-days?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) Interventional Radiology",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "Cath lab nurse",
+   "posted_on": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Homecare Chicago",
@@ -7564,6 +7518,18 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/school-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN) Postpartum",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "Mother-baby nurse",
+   "posted_on": "2026-12-04",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-postpartum?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN Novice Nurse Program",
    "employer": "Maxim Healthcare Services",
    "where": "Rockford, IL",
@@ -7596,6 +7562,18 @@
    "pay": "$34.46 - $51.69 hourly",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-3-000-00-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) NICU",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "NICU nurse",
+   "posted_on": "2026-12-02",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "School Nurse",
@@ -7655,18 +7633,6 @@
    "url": "https://nursingjobs.now/jobs/endeavor-health/rn-surgery-days?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Wound Care - Per Diem",
-   "employer": "Endeavor Health",
-   "where": "Chicago, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$37.25 - $57.74/hour",
-   "specialty": "Wound nurse",
-   "posted_on": "2026-11-24",
-   "url": "https://nursingjobs.now/jobs/endeavor-health/rn-wound-care-per-diem?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - OR - Days",
    "employer": "Endeavor Health",
    "where": "Naperville, Elmhurst and 2 more, IL",
@@ -7677,6 +7643,28 @@
    "specialty": "OR nurse",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-or-days?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Medical Unit Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "posted_on": "2026-11-20",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/medical-unit-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) - W",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "posted_on": "2026-11-20",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-w?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Resident-Rot- LOH Nursing Admin",
@@ -7748,6 +7736,87 @@
    "specialty": "OR nurse",
    "posted_on": "2026-11-16",
    "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-or-days-evenings?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "CVCU Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/cvcu-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Intermediate Care Unit Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "Tele nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/intermediate-care-unit-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Neuro Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/neuro-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Neurology, Oncology, & Surgical Registered Nurse RN",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "Oncology nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-oncology-surgical-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Orthopedics Registered Nurse (RN)",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/orthopedics-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "PRN SANE Registered Nurse (RN), Emergency Department",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "ER nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) CVICU",
+   "employer": "Hospital Sisters Health System",
+   "where": "Springfield, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$34.00 - $51.00/hour",
+   "specialty": "ICU nurse",
+   "posted_on": "2026-11-16",
+   "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN/LPN - OB 1st",
@@ -7878,6 +7947,18 @@
    "specialty": "Med-surg nurse",
    "posted_on": "2026-11-06",
    "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-days?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Cardiovascular Medical Surgical Care Unit - Nights",
+   "employer": "Endeavor Health",
+   "where": "Glenview, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$37.25 - $57.74/hour",
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Inpatient RN Emergency Medicine, SANE",
@@ -8093,6 +8174,17 @@
    "url": "https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-urbana-il?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse-Orthopedics-Ambulatory",
+   "employer": "IU Health",
+   "where": "Fort Wayne, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "Clinic RN",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-orthopedics-ambulatory?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN - Case Manager",
    "employer": "IU Health",
    "where": "Indianapolis, Carmel and 1 more, IN",
@@ -8159,6 +8251,17 @@
    "pay": "$50 - $55 / per hour",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-veteran-care?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse- Adult Med/Surg",
+   "employer": "IU Health",
+   "where": "Fishers and Bedford, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-adult-med-surg?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Endoscopy",
@@ -8339,6 +8442,17 @@
    "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-ped-med-surg-riley-ft-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Assistant Nurse Manager - Maternity Services",
+   "employer": "IU Health",
+   "where": "Fishers, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "Nurse supervisor",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/iu-health/assistant-nurse-manager-maternity-services?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Registered Nurse - Ambulatory Procedural - Urgent Care - Southside UCC - PT Days",
    "employer": "IU Health",
    "where": "Lafayette, IN",
@@ -8394,6 +8508,17 @@
    "specialty": "ER nurse",
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-west-region-ed-pool-ft-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days",
+   "employer": "IU Health",
+   "where": "Paoli, IN",
+   "states": [
+    "IN"
+   ],
+   "specialty": "Infusion nurse",
+   "posted_on": "2026-12-15",
+   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Resource - Methodist/University - ICU/PCU - FT Nights",
@@ -8485,15 +8610,15 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-school-position?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Clinical Nurse-Navigator",
+   "title": "Registered Nurse- Cardiac Cath Lab",
    "employer": "IU Health",
-   "where": "Bloomington, IN",
+   "where": "Fishers, IN",
    "states": [
     "IN"
    ],
-   "specialty": "Nurse navigator",
+   "specialty": "Cath lab nurse",
    "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/iu-health/clinical-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list"
+   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Homecare - Part Time",
@@ -8528,49 +8653,6 @@
    "pay": "$36.27 - $54.41 hourly",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-admit-weekend?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse- NICU",
-   "employer": "IU Health",
-   "where": "Avon and Muncie, IN",
-   "states": [
-    "IN"
-   ],
-   "specialty": "NICU nurse",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Ambulatory Procedural - Urgent Care - West Lafayette - PT Days",
-   "employer": "IU Health",
-   "where": "West Lafayette, IN",
-   "states": [
-    "IN"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-west-lafayette-pt-days?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Ambulatory - EOHS - SCR - FT Days",
-   "employer": "IU Health",
-   "where": "Bloomington, IN",
-   "states": [
-    "IN"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-eohs-scr-ft-days?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - 4E Acuity Adaptable (FT/Days)",
-   "employer": "IU Health",
-   "where": "Bloomington, IN",
-   "states": [
-    "IN"
-   ],
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/iu-health/registered-nurse-4e-acuity-adaptable-ft-days?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Homecare - Pediatrics",
@@ -9104,6 +9186,101 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Behavioral Health & Psychiatric Nurse (RN)- Emergency Department",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-psychiatric-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Clinical Nurse (RN) - Acute Inpatient Rehab",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-acute-inpatient-rehab?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Clinical Nurse (RN) - Float Pool",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Clinical Nurse (RN) - Labor & Delivery",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "L&D nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - OR Circulator",
+   "employer": "The University of Kansas Health System",
+   "where": "Great Bend, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "OR nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse - Pre Op/PACU",
+   "employer": "The University of Kansas Health System",
+   "where": "Great Bend, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "PACU nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN - Renal Unit",
+   "employer": "The University of Kansas Health System",
+   "where": "Olathe, KS",
+   "states": [
+    "KS"
+   ],
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-renal-unit?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Transplant Nurse Supervisor (RN)-Surgery",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "Nurse supervisor",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-supervisor-rn-surgery?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Unit Coordinator (RN) - Medical Telemetry",
+   "employer": "The University of Kansas Health System",
+   "where": "Kansas City, KS",
+   "states": [
+    "KS"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/unit-coordinator-rn-medical-telemetry?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Emergency Dept. (Nights)",
@@ -10669,30 +10846,6 @@
    "url": "https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-lewiston-me?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Homecare - 1.1 - Ft. Meade",
-   "employer": "Maxim Healthcare Services",
-   "where": "Fort George Meade, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$35 - $42/hour",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-ft-meade?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Homecare - 1.1 - Millersville",
-   "employer": "Maxim Healthcare Services",
-   "where": "Millersville Forest, MD",
-   "states": [
-    "MD"
-   ],
-   "pay": "$35-$42/hr",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-millersville?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Surgical Specialty Unit - Full-Time Night Shift - 36 hours per week - Union Hospital - Maryland",
    "employer": "ChristianaCare",
    "where": "Elkton, MD",
@@ -11096,16 +11249,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse RN",
-   "employer": "DaVita",
-   "where": "Fitchburg, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/davita/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN), Inpatient Oncology",
    "employer": "Dana-Farber Cancer Institute",
    "where": "Cambridge and Boston, MA",
@@ -11188,16 +11331,6 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-lawrence-ma?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse",
-   "employer": "VitalCore Health Strategies",
-   "where": "Framingham, Lancaster and 3 more, MA",
-   "states": [
-    "MA"
-   ],
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/vitalcore-health-strategies/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) Inpatient Oncology Float Pool",
@@ -11631,6 +11764,17 @@
    "specialty": "Nurse supervisor",
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN",
+   "employer": "Maxim Healthcare Services",
+   "where": "Flint, Detroit and 11 more, MI",
+   "states": [
+    "MI"
+   ],
+   "pay": "$35–$42/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "PPV Registered Nurse Home Health",
@@ -12406,17 +12550,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/psych-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Supervisor-Administrative House RN",
-   "employer": "Baptist Memorial Health Care",
-   "where": "Starkville, Oxford and 2 more, MS",
-   "states": [
-    "MS"
-   ],
-   "specialty": "Nurse supervisor",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/supervisor-administrative-house-rn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Charge Registered Nurse - RN - Meridian, MS",
    "employer": "Fresenius Medical Care",
    "where": "Meridian, MS",
@@ -12634,6 +12767,17 @@
    "specialty": "Med-surg nurse",
    "posted_on": "2026-08-20",
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-5pt-med-surg-7p-7a-ft?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN-PRN II- Med/Surg 8T- Days or Nights",
+   "employer": "Baptist Memorial Health Care",
+   "where": "Southaven, MS",
+   "states": [
+    "MS"
+   ],
+   "specialty": "Med-surg nurse",
+   "posted_on": "2026-05-15",
+   "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-8t-days-or-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - ICU - PRN - Night",
@@ -13051,17 +13195,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-full-time-nights-aurora-er?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - GI Clinic - Mercy Hospital Jefferson",
-   "employer": "Mercy",
-   "where": "Festus, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/mercy/registered-nurse-gi-clinic-mercy-hospital-jefferson?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN - Children's Neurology",
    "employer": "Mercy",
    "where": "St. Louis, MO",
@@ -13180,17 +13313,6 @@
    "url": "https://nursingjobs.now/jobs/mercy/rn-specialty-cardiology-clinic?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Primary Care Nurse RN or LPN - Mercy Clinic Old Tesson",
-   "employer": "Mercy",
-   "where": "St. Louis, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-or-lpn-mercy-clinic-old-tesson?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse, RN, Ortho, FT, Nights, Weekend",
    "employer": "Mercy",
    "where": "St. Louis, MO",
@@ -13221,17 +13343,6 @@
    "specialty": "Tele nurse",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mercy/rn-cardiac-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - ED - Part Time- Mids (1pm-1:30am)",
-   "employer": "Mercy",
-   "where": "Washington, MO",
-   "states": [
-    "MO"
-   ],
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - Interventional Care Unit Part Time",
@@ -13309,6 +13420,61 @@
    "pay": "$30.83 - $46.25 hourly",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/part-time-registered-nurse-poplar-bluff-mo?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "PRN Registered Nurse (RN) - Surgical OR",
+   "employer": "The University of Kansas Health System",
+   "where": "Liberty, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "OR nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse (RN) - Progressive Care Unit",
+   "employer": "The University of Kansas Health System",
+   "where": "Liberty, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-12-20",
+   "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Interventional Care RN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Cath lab nurse",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/interventional-care-rn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "IP Skin, Wound, & Ostomy Registered Nurse (Nights)",
+   "employer": "Mercy",
+   "where": "Springfield, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Wound nurse",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/ip-skin-wound-ostomy-registered-nurse-nights?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Nurse Educator / Clinician - Diabetes - RN",
+   "employer": "Mercy",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "specialty": "Nurse educator",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Afterhours RN-7on/7off",
@@ -14067,17 +14233,6 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-nurses-needed?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN Private Duty Nursing - Part Time and Full Time",
-   "employer": "Maxim Healthcare Services",
-   "where": "Las Vegas, NV",
-   "states": [
-    "NV"
-   ],
-   "pay": "$40-$42/hr",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing-part-time-and-full-time?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Home Health, RN",
@@ -15009,48 +15164,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Cardiac Stroke Center - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-stroke-center-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - EP Lab - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Acute General Medicine - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Telemetry - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-telemetry-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Float Pool",
    "employer": "Glens Falls Hospital",
    "where": "Glens Falls, NY",
@@ -15085,16 +15198,6 @@
    "url": "https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-crisis-services-unit?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Infusion",
    "employer": "UnitedHealth Group",
    "where": "Fishkill and Mount Kisco, NY",
@@ -15105,39 +15208,6 @@
    "specialty": "Infusion nurse",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Inpatient Pediatric - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "Peds nurse",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-pediatric-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Oncology Infusion - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "Infusion nurse",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-oncology-infusion-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac Step Down Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-19",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) Supervisor",
@@ -15152,52 +15222,6 @@
    "url": "https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Acute Neurology and Stroke - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82 - $53.47/hour",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-neurology-and-stroke-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - PACU - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.83 - $53.47/hour",
-   "specialty": "PACU nurse",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-pacu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Med Surg/Complex Care - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$38.67–$53.47/hr",
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-med-surg-complex-care-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Medical Short-Stay Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$38.66–$53.47/hr",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-medical-short-stay-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Home Health RN, Middle Westchester County",
    "employer": "UnitedHealth Group",
    "where": "Hawthorne, NY",
@@ -15210,148 +15234,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn-middle-westchester-county?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse - Cardiac ICU - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.75–$54.58/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Labor and Delivery - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$38.67–$53.47/hr",
-   "specialty": "L&D nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-labor-and-delivery-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Operating Room - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94–$54.59/hr",
-   "specialty": "OR nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-operating-room-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Assistant Nurse Manager - General Surgical Unit - Rochester General Hospital - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$85,000.00 - $130,000.00/year",
-   "specialty": "Nurse supervisor",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/assistant-nurse-manager-general-surgical-unit-rochester-general-hospital-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiothoracic ICU - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.58/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiothoracic-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Acute General Medicine/Telemetry - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$38.67 - $51.92/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-telemetry-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Clinical Resource RN - Newark, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Newark, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.83 - $54.08/hour",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/clinical-resource-rn-newark-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac Cath Lab Holding - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.59/hour",
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-cath-lab-holding-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Inpatient Oncology/Hematology - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82 - $53.47/hour",
-   "specialty": "Oncology nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-oncology-hematology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Surgical Step Down Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.58/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-surgical-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac Evaluation Unit - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82 - $53.47/hour",
-   "posted_on": "2026-12-06",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-evaluation-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Interventional Cardiology - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82 - $53.47/hour",
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-06",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-cardiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Charge Registered Nurse - RN - Fayetteville, NY",
    "employer": "Fresenius Medical Care",
    "where": "Fayetteville, NY",
@@ -15361,76 +15243,6 @@
    "specialty": "Charge nurse",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-fayetteville-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Clinical Nurse Leader - Med/Surg - Full-Time - Newark, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Newark, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$42.18 - $55.43/hour",
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/clinical-nurse-leader-med-surg-full-time-newark-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Labor and Delivery - OB ED RN - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$38.67 - $51.92/hour",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/labor-and-delivery-ob-ed-rn-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Cardiac EP Lab - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.58/hour",
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Emergency Department - Batavia, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Batavia, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.59/hour",
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-batavia-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - Emergency Department - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$40.94 - $54.58/hour",
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse - General Medicine - Rochester, NY",
-   "employer": "Rochester Regional Health",
-   "where": "Rochester, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$39.82 - $53.47/hour",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) - Obstetrics/Snuggery",
@@ -15853,6 +15665,17 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-sciences?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN) Emergency Department (ED)",
+   "employer": "LifePoint Health",
+   "where": "Hickory, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-12-16",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN LTC Per Diem Annie Penn Nursing Center",
    "employer": "Cone Health",
    "where": "Reidsville, NC",
@@ -15963,17 +15786,6 @@
    "specialty": "Med-surg nurse",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse (RN) Cardiovascular Progressive Care Unit (CVPCU)",
-   "employer": "LifePoint Health",
-   "where": "Hickory, NC",
-   "states": [
-    "NC"
-   ],
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cardiovascular-progressive-care-unit-cvpcu?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) Cardiovascular Intensive Care Unit (CVICU)",
@@ -16142,17 +15954,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse, ICU",
-   "employer": "LifePoint Health",
-   "where": "Rutherfordton and Sanford, NC",
-   "states": [
-    "NC"
-   ],
-   "specialty": "ICU nurse",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) Operating Room Circulator (OR)",
    "employer": "LifePoint Health",
    "where": "Hickory, NC",
@@ -16218,16 +16019,6 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-neuro-science?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse, 2nd Medical",
-   "employer": "LifePoint Health",
-   "where": "Rutherfordton, NC",
-   "states": [
-    "NC"
-   ],
-   "posted_on": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-2nd-medical?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) Medical Intensive Care Unit (MICU)",
    "employer": "LifePoint Health",
    "where": "Hickory, NC",
@@ -16237,17 +16028,6 @@
    "specialty": "ICU nurse",
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-intensive-care-unit-micu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse, Medical-Surgical (4th Surgical)",
-   "employer": "LifePoint Health",
-   "where": "Rutherfordton, NC",
-   "states": [
-    "NC"
-   ],
-   "specialty": "Med-surg nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-medical-surgical-4th-surgical?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) Urgent Care",
@@ -16304,6 +16084,16 @@
    "url": "https://nursingjobs.now/jobs/cone-health/armc-ed-rn-per-diem-unit-based?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN) Inpatient Rehabilitation",
+   "employer": "LifePoint Health",
+   "where": "Hickory, NC",
+   "states": [
+    "NC"
+   ],
+   "posted_on": "2026-10-22",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-inpatient-rehabilitation?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "ED RN Per Diem Annie Penn Hospital",
    "employer": "Cone Health",
    "where": "Reidsville, NC",
@@ -16336,6 +16126,17 @@
    "url": "https://nursingjobs.now/jobs/cone-health/drawbridge-ed-rn-7p-7a-30k-sobo?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse (RN) PCU/Telemetry",
+   "employer": "LifePoint Health",
+   "where": "Clyde, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "Tele nurse",
+   "posted_on": "2026-09-18",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pcu-telemetry?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN Inpatient Oncology - FT nights $8k sign-on",
    "employer": "Cone Health",
    "where": "Greensboro, NC",
@@ -16366,6 +16167,17 @@
    "specialty": "NICU nurse",
    "posted_on": "2026-09-14",
    "url": "https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-rn-float-pediatrics-nicu?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "MedCenter High Point ED RN 8K SOBO 7p-7a",
+   "employer": "Cone Health",
+   "where": "High Point, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-09-03",
+   "url": "https://nursingjobs.now/jobs/cone-health/medcenter-high-point-ed-rn-8k-sobo-7p-7a?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Moses Cone ED Part Time RN 3p-11p or 3p-3a",
@@ -16433,6 +16245,17 @@
    "url": "https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse-8-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "RN In house travel ED Nights $65 hour",
+   "employer": "Cone Health",
+   "where": "Greensboro, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-07-30",
+   "url": "https://nursingjobs.now/jobs/cone-health/rn-in-house-travel-ed-nights-65-hour?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "ARMC Labor & Delivery Registered Nurse - Per Diem",
    "employer": "Cone Health",
    "where": "Burlington, NC",
@@ -16464,6 +16287,17 @@
    "specialty": "OR nurse",
    "posted_on": "2026-07-07",
    "url": "https://nursingjobs.now/jobs/cone-health/rn-specialty-coordinator-gyn-or?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Drawbridge ED RN 30K SOBO",
+   "employer": "Cone Health",
+   "where": "Greensboro, NC",
+   "states": [
+    "NC"
+   ],
+   "specialty": "ER nurse",
+   "posted_on": "2026-06-22",
+   "url": "https://nursingjobs.now/jobs/cone-health/drawbridge-ed-rn-30k-sobo?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Women's and Children's L&D Float Registered Nurse",
@@ -16602,29 +16436,6 @@
    "pay": "$1879/wk",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-acute-care-sylva-nc?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Travel Registered Nurse - Cardiac - Asheville, NC",
-   "employer": "Ventura MedStaff",
-   "where": "Asheville, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$2568/wk",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-asheville-nc?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Travel Nurse - Emergency Room $2,079/wk - Franklin, NC",
-   "employer": "Nomad Health",
-   "where": "Franklin, NC",
-   "states": [
-    "NC"
-   ],
-   "pay": "$2079/wk",
-   "specialty": "ER nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/nomad-health/travel-nurse-emergency-room-2-079-wk-franklin-nc?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Inpatient - Admissions Unit",
@@ -17076,19 +16887,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-canton-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "1.1 RN School Nurse",
-   "employer": "Maxim Healthcare Services",
-   "where": "Poland, OH",
-   "states": [
-    "OH",
-    "RI"
-   ],
-   "pay": "$30–$47/hr",
-   "specialty": "School nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse - Pediatric Home Health RN - Flexible Shifts",
    "employer": "Maxim Healthcare Services",
    "where": "Cleveland Heights, OH",
@@ -17098,6 +16896,17 @@
    "pay": "$30 - $40 / per hour",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-pediatric-home-health-rn-flexible-shifts?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN - Full Time Night Shift",
+   "employer": "Maxim Healthcare Services",
+   "where": "Strongsville, OH",
+   "states": [
+    "OH"
+   ],
+   "pay": "$30 - $40 / per hour",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Charge Registered Nurse - RN - Cleveland, OH",
@@ -17773,7 +17582,8 @@
    "where": "Newberg, Milwaukie and 2 more, OR",
    "states": [
     "OR",
-    "TX"
+    "TX",
+    "WA"
    ],
    "pay": "$36.08–$105.50/hr",
    "specialty": "Med-surg nurse",
@@ -17880,6 +17690,18 @@
    "pay": "$57.3-$82.6/hr",
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/providence/rn-lvad-cardiac-transplant?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Clinical Care Manager RN I",
+   "employer": "Samaritan Health Services",
+   "where": "Corvallis, OR",
+   "states": [
+    "OR"
+   ],
+   "pay": "$39.69-$58.29/hr",
+   "specialty": "RN case manager",
+   "posted_on": "2026-08-31",
+   "url": "https://nursingjobs.now/jobs/samaritan-health-services/clinical-care-manager-rn-i?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Resident - ICU",
@@ -18939,6 +18761,18 @@
    "specialty": "Peds nurse",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nurses-wanted-make-your-evenings-meaningful-rn-lpn?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "1.1 RN School Nurse",
+   "employer": "Maxim Healthcare Services",
+   "where": "Providence, RI",
+   "states": [
+    "RI"
+   ],
+   "pay": "$30–$47/hr",
+   "specialty": "School nurse",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-school-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Case Manager - EAST BAY/PAWTUCKET/CENTRAL FALLS",
@@ -20751,7 +20585,8 @@
    "employer": "Providence",
    "where": "Lubbock, TX",
    "states": [
-    "TX"
+    "TX",
+    "WA"
    ],
    "pay": "$36.08–$80.78/hr",
    "specialty": "ER nurse",
@@ -22150,29 +21985,6 @@
    "url": "https://nursingjobs.now/jobs/brattleboro-retreat/rn-staff-flex-adolescents-young-adults-unit-pt-day-shift?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Trauma PCU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-trauma-pcu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Vascular ICU, 8 CST",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-vascular-icu-8-cst?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse, Home Health, Virginia Beach",
    "employer": "UnitedHealth Group",
    "where": "Norfolk, VA",
@@ -22195,53 +22007,6 @@
    "url": "https://nursingjobs.now/jobs/westminster-canterbury-of-lynchburg/registered-nurse-rn-healthcare-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Inpatient Dialysis",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Dialysis nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-inpatient-dialysis?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Progressive Care Unit - CNRVMC - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Christiansburg, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-progressive-care-unit-cnrvmc-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Nursery/Postpartum/OBOR - CNRVMC - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Christiansburg, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Mother-baby nurse",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-nursery-postpartum-obor-cnrvmc-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Western Region Resource Pool - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Christiansburg, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-western-region-resource-pool-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Hospice Registered Nurse Weekend",
    "employer": "UnitedHealth Group",
    "where": "Chesapeake, VA",
@@ -22252,18 +22017,6 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-weekend?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Medical ICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-medical-icu?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse - Homecare - Ventilator",
@@ -22300,29 +22053,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-adult-trach-vent-care?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Interventional Radiology Nurse - RN",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$36.87 - $55.31/hour",
-   "specialty": "Cath lab nurse",
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/interventional-radiology-nurse-rn?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN Team Lead - Practice, OBGYN-Salem",
-   "employer": "Carilion Clinic",
-   "where": "Salem, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$30.47 - $45.71/hour",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-team-lead-practice-obgyn-salem?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN - Weekly Pay",
    "employer": "Maxim Healthcare Services",
    "where": "Newport News, VA",
@@ -22332,112 +22062,6 @@
    "pay": "$35-$45/hr",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-weekly-pay?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Cardiac Vascular Post-Surgical PCU, CST",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-cardiac-vascular-post-surgical-pcu-cst?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Medical Cardiology PCU, 9 CST",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-medical-cardiology-pcu-9-cst?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Medical Progressive Care",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-medical-progressive-care?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - ICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Cardiac Surgery ICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-cardiac-surgery-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Practice RN - Salem VelocityCare - FT",
-   "employer": "Carilion Clinic",
-   "where": "Salem, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$30.47 - $45.71/hour",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/practice-rn-salem-velocitycare-ft?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Neuro Vascular Step Down",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-neuro-vascular-step-down?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Surgical ICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-surgical-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Inpatient Surgical Unit",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-inpatient-surgical-unit?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse Home Health - Baylor",
@@ -22487,42 +22111,6 @@
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-wytheville-va-full-time?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN I - PICU - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-picu-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - Endoscopy",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Endo nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-endoscopy?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN I - NICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "NICU nurse",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-i-nicu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Pediatric Homecare - Part Time RN",
    "employer": "Maxim Healthcare Services",
    "where": "Stafford, VA",
@@ -22544,18 +22132,6 @@
    "specialty": "Peds nurse",
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-private-duty-nursing-colonial-beach?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN Homecare Days - TPN",
-   "employer": "Maxim Healthcare Services",
-   "where": "Henrico, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$38 - $42.50/hour",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-03",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-days-tpn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Homecare Night Shifts",
@@ -22603,64 +22179,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-tpn-evening-shift?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Neuro ICU",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-neuro-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - PACU - Post Op - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "PACU nurse",
-   "posted_on": "2026-12-01",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-pacu-post-op-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Carilion Travel RN - E/N",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$59.00 - $59.00/hour",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/carilion-travel-rn-e-n?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse RN - NICU - Nights",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "NICU nurse",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/registered-nurse-rn-nicu-nights?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN Team Lead - Comprehensive Medical Care",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$39.00 - $62.40/hour",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-team-lead-comprehensive-medical-care?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN)-Cardiac Care-Full Time Nights",
    "employer": "Mary Washington Healthcare",
    "where": "Stafford and Fredericksburg, VA",
@@ -22672,16 +22190,15 @@
    "url": "https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-cardiac-care-full-time-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN Oncology - RPT",
-   "employer": "Carilion Clinic",
-   "where": "Roanoke, VA",
+   "title": "Registered Nurse (RN) - Acute Care - Nights",
+   "employer": "VCU Health",
+   "where": "South Hill, VA",
    "states": [
     "VA"
    ],
-   "pay": "$33.52 - $50.28/hour",
-   "specialty": "Oncology nurse",
-   "posted_on": "2026-10-16",
-   "url": "https://nursingjobs.now/jobs/carilion-clinic/rn-oncology-rpt?utm_source=github&utm_medium=rn-jobs-list"
+   "pay": "$34.00 - $49.50/hour",
+   "posted_on": "2026-11-06",
+   "url": "https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-acute-care-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Certified Occupational Health Registered Nurse",
@@ -22867,6 +22384,29 @@
    "url": "https://nursingjobs.now/jobs/providence/acute-care-rn-renal-medical?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "RN - Neuro Epilepsy",
+   "employer": "Providence",
+   "where": "Seattle, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$50.8-$93.51/hr",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/providence/rn-neuro-epilepsy?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Assistant Nurse Manager",
+   "employer": "Providence",
+   "where": "Spokane, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$53.7-$84.78/hr",
+   "specialty": "Nurse supervisor",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/providence/assistant-nurse-manager?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN Registered Nurse $7,500 Sign-On Bonus",
    "employer": "Life Care Centers of America",
    "where": "Richland, WA",
@@ -22983,18 +22523,6 @@
    "url": "https://nursingjobs.now/jobs/providence/rn-recovery?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN 1.1 Homecare - Night Shift",
-   "employer": "Maxim Healthcare Services",
-   "where": "Joint Base Lewis McChord, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$42 - $50 / hour",
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-night-shift?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Home Healthcare",
    "employer": "Maxim Healthcare Services",
    "where": "Tacoma, WA",
@@ -23101,6 +22629,17 @@
    "url": "https://nursingjobs.now/jobs/providence/rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "RN - Emergency Psych",
+   "employer": "Providence",
+   "where": "Spokane, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$44.51-$85.7/hr",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/providence/rn-emergency-psych?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN) - Home/School Nurse",
    "employer": "Maxim Healthcare Services",
    "where": "Colville, WA",
@@ -23148,6 +22687,18 @@
    "url": "https://nursingjobs.now/jobs/providence/clinic-rn-rheumatology?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Clinic RN - Physiatry",
+   "employer": "Providence",
+   "where": "Seattle, Bothell and 2 more, WA",
+   "states": [
+    "WA"
+   ],
+   "pay": "$44.06-$69.55/hr",
+   "specialty": "Clinic RN",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/providence/clinic-rn-physiatry?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "RN - Quality Assurance",
    "employer": "Providence",
    "where": "Spokane, WA",
@@ -23171,29 +22722,6 @@
    "url": "https://nursingjobs.now/jobs/providence/rn-family-medicine-clinic?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "RN - Pediatric ICU",
-   "employer": "Providence",
-   "where": "Spokane, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$44.51-$85.7/hr",
-   "specialty": "ICU nurse",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/providence/rn-pediatric-icu?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Surgery Services",
-   "employer": "Providence",
-   "where": "Everett, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$51.55-$105.5/hr",
-   "posted_on": "2026-12-12",
-   "url": "https://nursingjobs.now/jobs/providence/rn-surgery-services?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "RN Registered Nurse $10k Sign-On Bonus",
    "employer": "Life Care Centers of America",
    "where": "Kennewick, WA",
@@ -23203,41 +22731,6 @@
    "pay": "$49-$59.73/hr",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Orthopedics",
-   "employer": "Providence",
-   "where": "Olympia, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$47.69–$94.06/hr",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/providence/rn-orthopedics?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Supervisor Clinic RN - Pediatrics",
-   "employer": "Providence",
-   "where": "Spokane, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$47.33-$73.48/hr",
-   "specialty": "Nurse supervisor",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/providence/supervisor-clinic-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Clinic RN - NEUROLOGY",
-   "employer": "Providence",
-   "where": "Richland, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$39.19-$60.84/hr",
-   "specialty": "Clinic RN",
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/providence/clinic-rn-neurology?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse (RN) - School PDN Nurse",
@@ -23250,18 +22743,6 @@
    "specialty": "School nurse",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-school-pdn-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "RN - Progressive Care - NIGHTS",
-   "employer": "Providence",
-   "where": "Olympia, WA",
-   "states": [
-    "WA"
-   ],
-   "pay": "$47.69-$94.06/hr",
-   "specialty": "Tele nurse",
-   "posted_on": "2026-12-08",
-   "url": "https://nursingjobs.now/jobs/providence/rn-progressive-care-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Travel Nurse - Pediatric ICU (PICU) $2,980/wk - Tacoma, WA",
@@ -23867,6 +23348,16 @@
    "url": "https://nursingjobs.now/jobs/thedacare/inpatient-cardiac-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse, Cardiac Unit",
+   "employer": "ThedaCare",
+   "where": "Appleton, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/thedacare/registered-nurse-cardiac-unit?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN) - Trauma/Surgical Services",
    "employer": "ThedaCare",
    "where": "Neenah, WI",
@@ -23887,6 +23378,16 @@
    "specialty": "OR nurse",
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-trauma-surgical-services-every-weekend-program?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN - Cardiac Unit",
+   "employer": "ThedaCare",
+   "where": "Appleton, WI",
+   "states": [
+    "WI"
+   ],
+   "posted_on": "2026-12-01",
+   "url": "https://nursingjobs.now/jobs/thedacare/rn-cardiac-unit?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN Clinical Nurse (Ambulatory)",
@@ -23929,6 +23430,17 @@
    "pay": "$36.78/hr",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-nursing-support-services-float-pool?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "RN Clinical Nurse (Ambulatory) - New Grads Welcome",
+   "employer": "ThedaCare",
+   "where": "Neenah, WI",
+   "states": [
+    "WI"
+   ],
+   "specialty": "Clinic RN",
+   "posted_on": "2026-11-23",
+   "url": "https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse",
@@ -24015,6 +23527,17 @@
    "specialty": "ER nurse",
    "posted_on": "2026-03-10",
    "url": "https://nursingjobs.now/jobs/thedacare/rn-ed-casual-various-shifts?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Trauma ICU RN - Full Time",
+   "employer": "ThedaCare",
+   "where": "Neenah, WI",
+   "states": [
+    "WI"
+   ],
+   "specialty": "ICU nurse",
+   "posted_on": "2026-03-05",
+   "url": "https://nursingjobs.now/jobs/thedacare/trauma-icu-rn-full-time?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Travel Local Stepdown Registered Nurse (RN) job in Milwaukee, WI - Milwaukee, WI",

@@ -1,11 +1,11 @@
 ---
 title: "Nurse Educator Jobs (2027)"
-description: "11 open jobs whose title says Nurse educator, with the place and the pay each posting states. Updated every day."
+description: "12 open jobs whose title says Nurse educator, with the place and the pay each posting states. Updated every day."
 ---
 
 # Nurse Educator Jobs (2027)
 
-**11 open jobs whose title names this work, in 10 states. Updated Dec 30, 2026.**
+**12 open jobs whose title names this work, in 11 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -15,6 +15,7 @@ Every open job by city area, with pay and employers: [Miami-Fort Lauderdale, FL]
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Nurse Educator / Clinician - Diabetes - RN](https://nursingjobs.now/jobs/mercy/nurse-educator-clinician-diabetes-rn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 18 |
 | IU Health | [RN - Educator](https://nursingjobs.now/jobs/iu-health/rn-educator?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 14 |
 | LifePoint Health | [Registered Nurse - RN - Perioperative - OR Educator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-perioperative-or-educator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 10 |
 | LifePoint Health | [Registered Nurse - RN - CVICU Educator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cvicu-educator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Oct 7 |

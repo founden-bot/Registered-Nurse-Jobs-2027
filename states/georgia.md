@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Georgia (2027)"
-description: "3,896 open registered nurse jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "3,896 open registered nurse jobs in Georgia, at UnitedHealth Group, Maxim Healthcare Services, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Georgia (2027)

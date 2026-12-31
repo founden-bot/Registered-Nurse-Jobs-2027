@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in District of Columbia (2027)"
-description: "424 open registered nurse jobs in District of Columbia, at Supplemental Health Care, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "424 open registered nurse jobs in District of Columbia, at Supplemental Health Care, Prime Time Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in District of Columbia (2027)

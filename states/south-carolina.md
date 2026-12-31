@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Carolina (2027)"
-description: "2,220 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Fresenius Medical Care and others, with the pay each posting states. Updated every day."
+description: "2,220 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Carolina (2027)
@@ -15,7 +15,7 @@ By city: [Florence](../cities/florence-sc.md) (13), [Columbia](../cities/columbi
 
 Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/registered-nurse/in/charlotte-nc?utm_source=github&utm_medium=rn-jobs-list) (1,135), [Charleston, SC](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list) (511), [Augusta, GA](https://nursingjobs.now/occupations/registered-nurse/in/augusta-ga?utm_source=github&utm_medium=rn-jobs-list) (433), [Columbia, SC](https://nursingjobs.now/occupations/registered-nurse/in/columbia-sc?utm_source=github&utm_medium=rn-jobs-list) (329), [Florence, SC](https://nursingjobs.now/occupations/registered-nurse/in/florence-sc?utm_source=github&utm_medium=rn-jobs-list) (310), [Greenville, SC](https://nursingjobs.now/occupations/registered-nurse/in/greenville-sc?utm_source=github&utm_medium=rn-jobs-list) (278), [Spartanburg, SC](https://nursingjobs.now/occupations/registered-nurse/in/spartanburg-sc?utm_source=github&utm_medium=rn-jobs-list) (122), [Hilton Head Island, SC](https://nursingjobs.now/occupations/registered-nurse/in/hilton-head-island-sc?utm_source=github&utm_medium=rn-jobs-list) (115), [Myrtle Beach, SC](https://nursingjobs.now/occupations/registered-nurse/in/myrtle-beach-sc?utm_source=github&utm_medium=rn-jobs-list) (109), [Sumter, SC](https://nursingjobs.now/occupations/registered-nurse/in/sumter-sc?utm_source=github&utm_medium=rn-jobs-list) (60).
 
-**2,220 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.13 and $45.71, with $41.14 in the middle. The 66 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
+**2,220 open in South Carolina. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $35.13 and $45.71, with $41.14 in the middle. The 65 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -23,7 +23,6 @@ Every open job by city area, with pay and employers: [Charlotte, NC](https://nur
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Beaufort and West Columbia, SC |  | Dec 29 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Greenville, SC |  | Dec 28 |
 | UnitedHealth Group | [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Darlington, Columbia and 5 more, SC | $32.65-$57.13/hr | Dec 28 |
-| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Irmo, Greenville and 9 more, SC |  | Dec 24 |
 | Fresenius Medical Care | [Charge Registered Nurse - RN - Georgetown, SC](https://nursingjobs.now/jobs/fresenius-medical-care/charge-registered-nurse-rn-georgetown-sc?utm_source=github&utm_medium=rn-jobs-list) | Georgetown, SC |  | Dec 18 |
 | MUSC Health | [Registered Nurse II - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-10e-orthopedics?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 18 |
 | MUSC Health | [Registered Nurse II - 6E Stepdown Transplant](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-6e-stepdown-transplant?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 18 |

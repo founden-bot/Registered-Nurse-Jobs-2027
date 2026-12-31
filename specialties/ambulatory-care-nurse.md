@@ -1,11 +1,11 @@
 ---
 title: "Clinic RN Jobs (2027)"
-description: "46 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "44 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Clinic RN Jobs (2027)
 
-**46 open jobs whose title names this work, in 20 states and Washington, DC. Updated Dec 30, 2026.**
+**44 open jobs whose title names this work, in 20 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -15,16 +15,16 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| IU Health | [Registered Nurse-Orthopedics-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-orthopedics-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne, IN |  | Dec 29 |
 | Mercy | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
-| Mercy | [Registered Nurse - GI Clinic - Mercy Hospital Jefferson](https://nursingjobs.now/jobs/mercy/registered-nurse-gi-clinic-mercy-hospital-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 28 |
 | IU Health | [Registered Nurse - Ambulatory - IM Continuity Clinic - FT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-im-continuity-clinic-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 24 |
 | Mercy | [RN-Specialty Cardiology Clinic](https://nursingjobs.now/jobs/mercy/rn-specialty-cardiology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Joplin, MO |  | Dec 23 |
 | Providence | [Clinic RN](https://nursingjobs.now/jobs/providence/clinic-rn?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $37.41-$60.84/hr | Dec 23 |
 | Providence | [Clinic RN - SMG Centralized Triage](https://nursingjobs.now/jobs/providence/clinic-rn-smg-centralized-triage?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $43.82-$68.03/hr | Dec 23 |
-| Mercy | [Primary Care Nurse RN or LPN - Mercy Clinic Old Tesson](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-or-lpn-mercy-clinic-old-tesson?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | Mercy | [Registered Nurse (RN) - Pain Management & Spine Clinic, PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pain-management-spine-clinic-prn?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 22 |
 | UnitedHealth Group | [RN Senior Advantage Clinic](https://nursingjobs.now/jobs/unitedhealth-group/rn-senior-advantage-clinic?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $29.00 to $52.00 per hour | Dec 18 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - Urgent Care - Southside UCC - PT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-southside-ucc-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 17 |
+| Providence | [Clinic RN - Physiatry](https://nursingjobs.now/jobs/providence/clinic-rn-physiatry?utm_source=github&utm_medium=rn-jobs-list) | Seattle, Bothell and 2 more, WA | $44.06-$69.55/hr | Dec 17 |
 | Providence | [Clinic RN - Rheumatology](https://nursingjobs.now/jobs/providence/clinic-rn-rheumatology?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $44.06-$69.55/hr | Dec 17 |
 | Providence | [RN - Family Medicine Clinic](https://nursingjobs.now/jobs/providence/rn-family-medicine-clinic?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 17 |
 | ThedaCare | [RN Clinical Nurse (Urgent Care)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Appleton, New London and 1 more, WI |  | Dec 17 |
@@ -33,14 +33,12 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | IU Health | [Registered Nurse - Pre Admission Testing Clinic](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-admission-testing-clinic?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 15 |
 | IU Health | [Registered Nurse-Allergy-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-allergy-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 14 |
 | IU Health | [Registered Nurse-Urology-Ambulatory Triage](https://nursingjobs.now/jobs/iu-health/registered-nurse-urology-ambulatory-triage?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 14 |
-| Providence | [Clinic RN - NEUROLOGY](https://nursingjobs.now/jobs/providence/clinic-rn-neurology?utm_source=github&utm_medium=rn-jobs-list) | Richland, WA | $39.19-$60.84/hr | Dec 11 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - Family Practice](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) | Appleton and Menasha, WI |  | Dec 11 |
 | Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 9 |
-| IU Health | [Registered Nurse - Ambulatory - EOHS - SCR - FT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-eohs-scr-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 8 |
-| IU Health | [Registered Nurse - Ambulatory Procedural - Urgent Care - West Lafayette - PT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-urgent-care-west-lafayette-pt-days?utm_source=github&utm_medium=rn-jobs-list) | West Lafayette, IN |  | Dec 8 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Shawano, Appleton and 2 more, WI |  | Dec 1 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Rheumatology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-rheumatology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 30 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Orthopedics and Sports Clinical Coordinator II](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-orthopedics-and-sports-clinical-coordinator-ii?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $41.98 - $64.81/hour | Nov 25 |
+| ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 23 |
 | LifePoint Health | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Clyde, NC |  | Nov 18 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Cardiology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 12 |
 | Bronson Healthcare | [Registered Nurse - Surgery - Part-time - 60 hrs/pp - Walnut Outpatient Surgery](https://nursingjobs.now/jobs/bronson-healthcare/registered-nurse-surgery-part-time-60-hrs-pp-walnut-outpatient-surgery?utm_source=github&utm_medium=rn-jobs-list) | Michigan |  | Dec 30 |

@@ -1,11 +1,11 @@
 ---
 title: "ER Nurse Jobs (2027)"
-description: "180 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "181 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ER Nurse Jobs (2027)
 
-**180 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
+**181 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -28,7 +28,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | IU Health | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/iu-health/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Fishers, Fort Wayne and 4 more, IN |  | Dec 23 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $42.89-$93.51/hr | Dec 23 |
 | Geisinger | [RN- Registered Nurse- ED](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-ed?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 22 |
-| Mercy | [RN - ED - Part Time- Mids (1pm-1:30am)](https://nursingjobs.now/jobs/mercy/rn-ed-part-time-mids-1pm-1-30am?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 22 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-days?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 22 |
 | Cone Health | [ARMC ED RN WEO 30K SOBO 11a-11p/7a-7p](https://nursingjobs.now/jobs/cone-health/armc-ed-rn-weo-30k-sobo-11a-11p-7a-7p?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Dec 21 |
 | Cone Health | [Moses Cone ED RN Part Time Days](https://nursingjobs.now/jobs/cone-health/moses-cone-ed-rn-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 21 |
@@ -39,6 +38,7 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Geisinger | [RN - Registered Nurse Regional Float I - Emergency Department](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-regional-float-i-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Muncy, PA |  | Dec 17 |
 | LifePoint Health | [Registered Nurse - RN - Emergency](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista and Lake Havasu City, AZ |  | Dec 17 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 12-12 - $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-12-12-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 17 |
+| LifePoint Health | [Registered Nurse (RN) Emergency Department (ED)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency-department-ed?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 16 |
 | Mercy | [Registered Nurse - Emergency Department (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-emergency-department-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 16 |
 | IU Health | [Registered Nurse - Resource - West Region ED Pool - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-west-region-ed-pool-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 15 |
 | Endeavor Health | [Registered Nurse-Emergency Department-Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-emergency-department-night?utm_source=github&utm_medium=rn-jobs-list) | Evanston, Elmhurst and 3 more, IL | $37.25 - $57.74/hour | Dec 14 |
@@ -51,13 +51,12 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids1p-1a 10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids1p-1a-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 9 |
 | Baptist Memorial Health Care | [RN- Emergency Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Starkville, New Albany and 1 more, MS |  | Dec 8 |
 | Sanford Health | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73-$63.85/hr | Dec 7 |
-| Rochester Regional Health | [Registered Nurse - Emergency Department - Batavia, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-batavia-ny?utm_source=github&utm_medium=rn-jobs-list) | Batavia, NY | $40.94 - $54.59/hour | Dec 3 |
-| Rochester Regional Health | [Registered Nurse - Emergency Department - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 3 |
 | ChristianaCare | [Registered Nurse (RN) - Wilmington Emergency Department - Part Time - Midnights (40 Hours Per Pay)](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-wilmington-emergency-department-part-time-midnights-40-hours-per-pay?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 2 |
 | ChristianaCare | [Registered Nurse (RN) - Middletown Emergency Department - 7 a - 7p - Part Time - Weekends](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-middletown-emergency-department-7-a-7p-part-time-weekends?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE | $42.11 - $67.37/hour | Nov 30 |
 | Central Vermont Medical Center | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $37.14-$58.79/hr | Nov 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 1-1 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-1-1-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 24 |
 | ChristianaCare | [Registered Nurse (RN)- Christiana Emergency Department - Midnights -$20,000 Sign On](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-christiana-emergency-department-midnights-20-000-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Nov 23 |
+| Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 3-3 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-3-3-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 16 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Emergency Department / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-emergency-department-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 14 |
 | ThedaCare | [Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Waupaca, WI |  | Nov 13 |
@@ -70,8 +69,11 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | UW Health | [Inpatient RN Emergency Medicine, SANE](https://nursingjobs.now/jobs/uw-health/inpatient-rn-emergency-medicine-sane?utm_source=github&utm_medium=rn-jobs-list) | Rockford, IL | $46-$48/hr | Sep 23 |
 | Mercy | [RN Emergency Department Part-Time](https://nursingjobs.now/jobs/mercy/rn-emergency-department-part-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Sep 18 |
 | Providence | [RN - Emergency Room - Part Time - Kodiak](https://nursingjobs.now/jobs/providence/rn-emergency-room-part-time-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $41.7-$62.54/hr | Sep 17 |
+| Cone Health | [MedCenter High Point ED RN 8K SOBO 7p-7a](https://nursingjobs.now/jobs/cone-health/medcenter-high-point-ed-rn-8k-sobo-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | High Point, NC |  | Sep 3 |
 | Cone Health | [Moses Cone ED Part Time RN 3p-11p or 3p-3a](https://nursingjobs.now/jobs/cone-health/moses-cone-ed-part-time-rn-3p-11p-or-3p-3a?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Sep 1 |
+| Cone Health | [RN In house travel ED Nights $65 hour](https://nursingjobs.now/jobs/cone-health/rn-in-house-travel-ed-nights-65-hour?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Jul 30 |
 | Cone Health | [RN, Emergency Department (ER) – Sign-on Bonus!](https://nursingjobs.now/jobs/cone-health/rn-emergency-department-er-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Jul 15 |
+| Cone Health | [Drawbridge ED RN 30K SOBO](https://nursingjobs.now/jobs/cone-health/drawbridge-ed-rn-30k-sobo?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Jun 22 |
 | ThedaCare | [Registered Nurse – Emergency Department](https://nursingjobs.now/jobs/thedacare/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Shawano, WI |  | Mar 30 |
 | ThedaCare | [RN ED – Casual – Various Shifts](https://nursingjobs.now/jobs/thedacare/rn-ed-casual-various-shifts?utm_source=github&utm_medium=rn-jobs-list) | Berlin, WI |  | Mar 10 |
 | AMN Healthcare | [Registered Nurse – Pediatric Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-pediatric-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL | $1,337-$3,820/wk | Dec 30 |
@@ -155,7 +157,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - St Paul, NE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-st-paul-ne?utm_source=github&utm_medium=rn-jobs-list) | St. Paul, NE | $2308/wk | Dec 29 |
 | FMOL Health | [Registered Nurse PRN Premium - Emergency Department](https://nursingjobs.now/jobs/fmol-health/registered-nurse-prn-premium-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Dec 29 |
 | Fastaff Travel Nursing | [Travel Emergency Room RN - Hartford, CT](https://nursingjobs.now/jobs/fastaff/travel-emergency-room-rn-hartford-ct?utm_source=github&utm_medium=rn-jobs-list) | Hartford, CT | $3,089-$3,299/wk | Dec 29 |
-| Nomad Health | [Travel Nurse - Emergency Room $2,079/wk - Franklin, NC](https://nursingjobs.now/jobs/nomad-health/travel-nurse-emergency-room-2-079-wk-franklin-nc?utm_source=github&utm_medium=rn-jobs-list) | Franklin, NC | $2079/wk | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Dover, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-dover-de?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $2,216-$2,437/wk | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Fort Madison, IA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-fort-madison-ia?utm_source=github&utm_medium=rn-jobs-list) | Fort Madison, IA | $2267.13/wk | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Frankfort, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-frankfort-ky?utm_source=github&utm_medium=rn-jobs-list) | Frankfort, KY | $1,677-$1,916/wk | Dec 29 |
@@ -164,4 +165,3 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Madison, SD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-madison-sd?utm_source=github&utm_medium=rn-jobs-list) | Madison, SD | $2138.25/wk | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Reno, NV](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-reno-nv?utm_source=github&utm_medium=rn-jobs-list) | Reno, NV | $1,979-$2,859/wk | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Saint Paul, NE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-saint-paul-ne?utm_source=github&utm_medium=rn-jobs-list) | St. Paul, NE | $2093.61/wk | Dec 29 |
-| OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Shreveport, LA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-shreveport-la?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA | $1,800-$1,920/wk | Dec 29 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Asheville, NC (2027)"
-description: "14 open registered nurse jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
+description: "13 open registered nurse jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Asheville, NC (2027)
 
-**14 open registered nurse jobs in Asheville, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 665 registered nurse jobs in the Asheville, NC area](https://nursingjobs.now/occupations/registered-nurse/in/asheville-nc?utm_source=github&utm_medium=rn-jobs-list).
+**13 open registered nurse jobs in Asheville, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all 665 registered nurse jobs in the Asheville, NC area](https://nursingjobs.now/occupations/registered-nurse/in/asheville-nc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -26,4 +26,3 @@ description: "14 open registered nurse jobs in Asheville, North Carolina, with t
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | $1,439-$3,343/wk | Dec 30 |
 | Tact Medical Staffing | [Travel Registered Nurse – Emergency Room - Asheville, NC](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-emergency-room-asheville-nc?utm_source=github&utm_medium=rn-jobs-list) | $1,787-$2,203/wk | Dec 30 |
 | TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | $2,401-$5,132/wk | Dec 30 |
-| Ventura MedStaff | [Travel Registered Nurse - Cardiac - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-asheville-nc?utm_source=github&utm_medium=rn-jobs-list) | $2568/wk | Dec 30 |

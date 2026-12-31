@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,803 open registered nurse jobs in Maryland, at ChristianaCare, UnitedHealth Group, Ascension and others, with the pay each posting states. Updated every day."
+description: "1,803 open registered nurse jobs in Maryland, at ChristianaCare, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)
@@ -15,13 +15,11 @@ By city: [Baltimore](../cities/baltimore-md.md) (21), [Elkton](../cities/elkton-
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,693), [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,595), [Baltimore, MD](https://nursingjobs.now/occupations/registered-nurse/in/baltimore-md?utm_source=github&utm_medium=rn-jobs-list) (1,029), [Hagerstown, MD](https://nursingjobs.now/occupations/registered-nurse/in/hagerstown-md?utm_source=github&utm_medium=rn-jobs-list) (144), [Lexington Park, MD](https://nursingjobs.now/occupations/registered-nurse/in/lexington-park-md?utm_source=github&utm_medium=rn-jobs-list) (135), [Salisbury, MD](https://nursingjobs.now/occupations/registered-nurse/in/salisbury-md?utm_source=github&utm_medium=rn-jobs-list) (16).
 
-**1,803 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
+**1,803 open in Maryland. Updated Dec 30, 2026.** Half of the hourly pay in these postings is between $40.82 and $48.75, with $46.00 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Salisbury, MD | $30.83-$62.57/hr | Dec 28 |
-| Maxim Healthcare Services | [RN - Homecare - 1.1 - Ft. Meade](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-ft-meade?utm_source=github&utm_medium=rn-jobs-list) | Fort George Meade, MD | $35 - $42/hour | Dec 23 |
-| Maxim Healthcare Services | [RN - Homecare - 1.1 - Millersville](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-1-1-millersville?utm_source=github&utm_medium=rn-jobs-list) | Millersville Forest, MD | $35-$42/hr | Dec 23 |
 | ChristianaCare | [Registered Nurse (RN) - Surgical Specialty Unit - Full-Time Night Shift - 36 hours per week - Union Hospital - Maryland](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-specialty-unit-full-time-night-shift-36-hours-per-week-union?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 22 |
 | BAYADA Home Health Care | [Registered Nurse, Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Forest Hill, Owings Mills and 16 more, MD |  | Dec 21 |
 | UnitedHealth Group | [Registered Nurse - Admission](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-admission?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $83,580 - $125,370/year | Dec 21 |

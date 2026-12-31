@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Utah (2027)"
-description: "391 open registered nurse jobs in Utah, at Intermountain Health, Lucid Staffing Solutions, TotalMed and others, with the pay each posting states. Updated every day."
+description: "391 open registered nurse jobs in Utah, at ARMStaffing, Maxim Healthcare Services, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Utah (2027)

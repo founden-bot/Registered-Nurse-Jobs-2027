@@ -1,11 +1,11 @@
 ---
 title: "Peds Nurse Jobs (2027)"
-description: "36 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "35 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Peds Nurse Jobs (2027)
 
-**36 open jobs whose title names this work, in 20 states. Updated Dec 30, 2026.**
+**35 open jobs whose title names this work, in 19 states. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -29,7 +29,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric & Adult Home](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list) | Escondido, CA | $ 38 / per hour | Dec 21 |
 | Mercy | [RN Peds](https://nursingjobs.now/jobs/mercy/rn-peds?utm_source=github&utm_medium=rn-jobs-list) | Joplin, MO |  | Dec 21 |
 | Providence | [RN - Pediatrics](https://nursingjobs.now/jobs/providence/rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 21 |
-| Rochester Regional Health | [Registered Nurse - Inpatient Pediatric - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-pediatric-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 20 |
 | IU Health | [Registered Nurse-Pediatric-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-pediatric-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 18 |
 | Maxim Healthcare Services | [Overnight Pediatric RN](https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-pediatric-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler, AZ | $40 - $42 per hour | Dec 18 |
 | Maxim Healthcare Services | [RN Peds Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-peds-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Lawrenceburg, KY | $30 - $33 per hour | Dec 18 |

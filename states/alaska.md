@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "591 open registered nurse jobs in Alaska, at Providence, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "591 open registered nurse jobs in Alaska, at Providence, Coast Medical Service, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)

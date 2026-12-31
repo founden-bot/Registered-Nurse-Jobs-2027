@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "704 open registered nurse jobs in Montana, at Supplemental Health Care, Lucid Staffing Solutions, TotalMed and others, with the pay each posting states. Updated every day."
+description: "704 open registered nurse jobs in Montana, at Supplemental Health Care, Lucid Staffing Solutions, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)

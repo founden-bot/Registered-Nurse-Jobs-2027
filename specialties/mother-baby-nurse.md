@@ -17,8 +17,8 @@ Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](htt
 |---|---|---|---|---|
 | Mercy | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | IU Health | [Registered Nurse- Mother Baby](https://nursingjobs.now/jobs/iu-health/registered-nurse-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 23 |
-| Carilion Clinic | [RN - Nursery/Postpartum/OBOR - CNRVMC - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-nursery-postpartum-obor-cnrvmc-nights?utm_source=github&utm_medium=rn-jobs-list) | Christiansburg, VA | $33.52 - $50.28/hour | Dec 22 |
 | Providence | [RN - Family Maternity](https://nursingjobs.now/jobs/providence/rn-family-maternity?utm_source=github&utm_medium=rn-jobs-list) | Colville, WA | $41.99-$75.97/hr | Dec 19 |
+| Hospital Sisters Health System | [Registered Nurse (RN) Postpartum](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-postpartum?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 4 |
 | UVM Health | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/uvm-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 2 |
 | Providence | [RN - Mother Baby](https://nursingjobs.now/jobs/providence/rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 10 |
 | AMN Healthcare | [Registered Nurse – Postpartum](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-postpartum?utm_source=github&utm_medium=rn-jobs-list) | Gilbert and Fort Defiance, AZ | $1,442-$3,578/wk | Dec 30 |

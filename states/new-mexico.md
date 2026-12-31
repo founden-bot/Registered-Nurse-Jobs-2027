@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Mexico (2027)"
-description: "1,160 open registered nurse jobs in New Mexico, at Lucid Staffing Solutions, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,160 open registered nurse jobs in New Mexico, at ARMStaffing, Lucid Staffing Solutions, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Mexico (2027)

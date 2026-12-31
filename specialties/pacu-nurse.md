@@ -1,11 +1,11 @@
 ---
 title: "PACU Nurse Jobs (2027)"
-description: "32 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
+description: "31 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # PACU Nurse Jobs (2027)
 
-**32 open jobs whose title names this work, in 36 states and Washington, DC. Updated Dec 30, 2026.**
+**31 open jobs whose title names this work, in 35 states and Washington, DC. Updated Dec 30, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
@@ -23,9 +23,8 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | UVM Health | [Registered Nurse - Perianesthesia - Pre-Op](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pre-op?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Sierra Vista, AZ |  | Dec 22 |
 | IU Health | [Registered Nurse - Pre-Op/PACU - Full-Time/Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-op-pacu-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne, IN |  | Dec 21 |
-| Rochester Regional Health | [Registered Nurse - PACU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-pacu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.83 - $53.47/hour | Dec 17 |
+| The University of Kansas Health System | [Registered Nurse - Pre Op/PACU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Central Vermont Medical Center | [Registered Nurse - Pre-op/PACU](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 3 |
-| Carilion Clinic | [RN - PACU - Post Op - Nights](https://nursingjobs.now/jobs/carilion-clinic/rn-pacu-post-op-nights?utm_source=github&utm_medium=rn-jobs-list) | Roanoke, VA | $33.52 - $50.28/hour | Dec 1 |
 | Providence | [RN - Post Anesthesia Care Unit](https://nursingjobs.now/jobs/providence/rn-post-anesthesia-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $44.16-$77.58/hr | Nov 30 |
 | LifePoint Health | [Registered Nurse (RN) - Clinic ASU/PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-asu-pacu?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 25 |
 | UVM Health | [Registered Nurse - Perianesthesia - PACU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pacu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $39.42 - $64.62/hour | Sep 16 |

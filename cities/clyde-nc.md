@@ -13,9 +13,9 @@ description: "6 open registered nurse jobs in Clyde, North Carolina, with the pa
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | LifePoint Health | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 19 |
 | LifePoint Health | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
 | LifePoint Health | [Registered Nurse (RN) Women's Services](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-women-s-services?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
 | LifePoint Health | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 18 |
+| LifePoint Health | [Registered Nurse (RN) PCU/Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pcu-telemetry?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 18 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS-Tele](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms-tele?utm_source=github&utm_medium=rn-jobs-list) | $1,225-$3,278/wk | Dec 30 |
