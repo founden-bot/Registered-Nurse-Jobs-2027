@@ -32,7 +32,7 @@ Open to US applicants. Check each listing for required experience, state restric
 - [Registered Nurse](https://nursingjobs.now/jobs/ixo/registered-nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · IXO · $71/hr
 - [Nursing & Allied Health: Healthcare Data Review](https://nursingjobs.now/jobs/mercor/nursing-allied-health-healthcare-data-review?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · Mercor · $60–$110/hr
 - [Clinical Documentation & Medical Necessity Reviewer (RN/LPN)](https://nursingjobs.now/jobs/mercor/clinical-documentation-medical-necessity-reviewer-rn-lpn?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · Mercor · $68/hr
-- [Nurse](https://nursingjobs.now/jobs/superannotate/nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · SuperAnnotate (SME) · up to $65/hr
+- [Nurse](https://nursingjobs.now/jobs/superannotate/nurse?at=38ce2cb2-6d25-4c60-ba26-424833ec82aa&utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · SuperAnnotate (SME) · up to $65/hr
 
 [Compare the posted rates and estimate income for your hours](https://nursingjobs.now/remote-clinical-ai-jobs?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list)
 
