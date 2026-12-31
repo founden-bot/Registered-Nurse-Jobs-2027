@@ -12,6 +12,30 @@ Your license has to be valid where the patients are: a compact (multistate) RN l
 
 Jump to: [by state](#by-state), [by city](#by-city), [by specialty](#by-specialty), [by employer](#by-employer), [jobs](#jobs)
 
+**Additional openings checked Dec 31, 2026.**
+
+## Travel RN starts
+
+Choose a first day of work. Confirm the onboarding deadline with the agency.
+
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2,216 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3,066 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 454 contracts
+
+## Remote clinical AI projects
+
+Open to US applicants. Check each listing for required experience, state restrictions and hours.
+
+- [Registered Nurse Expert](https://nursingjobs.now/jobs/afterquery/registered-nurse-expert?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · AfterQuery · $68/hr
+- [Registered Nurse](https://nursingjobs.now/jobs/micro1/registered-nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · micro1 · $60–$70/hr
+- [Registered Nurse](https://nursingjobs.now/jobs/turing/registered-nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · Turing · Rate not listed
+- [Registered Nurse](https://nursingjobs.now/jobs/ixo/registered-nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · IXO · $71/hr
+- [Nursing & Allied Health: Healthcare Data Review](https://nursingjobs.now/jobs/mercor/nursing-allied-health-healthcare-data-review?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · Mercor · $60–$110/hr
+- [Clinical Documentation & Medical Necessity Reviewer (RN/LPN)](https://nursingjobs.now/jobs/mercor/clinical-documentation-medical-necessity-reviewer-rn-lpn?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · Mercor · $68/hr
+- [Nurse](https://nursingjobs.now/jobs/superannotate/nurse?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list) · SuperAnnotate (SME) · up to $65/hr
+
+[Compare the posted rates and estimate income for your hours](https://nursingjobs.now/remote-clinical-ai-jobs?utm_campaign=us-clinical-openings&utm_source=github&utm_medium=rn-jobs-list)
+
 ## By state
 
 Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more. A state without a figure has too few postings that say what they pay.
