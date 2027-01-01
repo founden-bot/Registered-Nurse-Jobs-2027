@@ -5,33 +5,33 @@ description: "22 open registered nurse jobs in Wichita, Kansas, with the pay eac
 
 # RN Jobs in Wichita, KS (2027)
 
-**22 open registered nurse jobs in Wichita, KS, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 449 registered nurse jobs in the Wichita, KS area](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list).
+**22 open registered nurse jobs in Wichita, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 483 registered nurse jobs in the Wichita, KS area](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Kansas](../states/kansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=KS&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ARMStaffing | [Travel RN ICU - Wichita, KS - $2159 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-wichita-ks-2159-est-wkly-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | $2159.8/wk | Dec 31 |
-| ARMStaffing | [Travel RN ICU - Wichita, KS - $2231 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-wichita-ks-2231-est-wkly-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | $2231.8/wk | Dec 31 |
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
-| Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,047-$3,170/wk | Dec 31 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Coast Medical Service | [RN: Stepdown (PCU)](https://nursingjobs.now/jobs/coast-medical-service/rn-stepdown-pcu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Compassus | [Hospice Admissions Registered Nurse](https://nursingjobs.now/jobs/compassus/hospice-admissions-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Compassus | [Hospice Registered Nurse Case Manager](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,365-$3,587/wk | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | $1,759-$3,825/wk | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | $1,637-$2,906/wk | Dec 31 |
-| Malone Healthcare | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,367-$3,931/wk | Dec 31 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | $1,592-$4,049/wk | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $2,422-$3,588/wk | Dec 31 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | $2,418-$3,788/wk | Dec 31 |
-| Ventura MedStaff | [Travel Registered Nurse - CCU - Wichita, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-ccu-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | $2257/wk | Dec 31 |
-| Ventura MedStaff | [Travel Registered Nurse - NICU - Wichita, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-nicu-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) | $1,933-$2,167/wk | Dec 31 |
-| AMN Healthcare | [Registered Nurse – Assisted Living Nurse - Long-Term Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-assisted-living-nurse-long-term-care?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
-| Ascension | [Registered Nurse](https://nursingjobs.now/jobs/ascension/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $33.69-$57.05/hr | Dec 30 |
-| Ascension | [Registered Nurse Med Surg](https://nursingjobs.now/jobs/ascension/registered-nurse-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Concentric Healthcare Solutions | [Registered Nurse - ER](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-er?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - MedSurg](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-medsurg?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Concentric Healthcare Solutions | [TRAVEL - RN - OR (701) - Wesley MC - 6:30A - 7P](https://nursingjobs.now/jobs/concentric-healthcare-solutions/travel-rn-or-701-wesley-mc-6-30a-7p?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Converdia Health Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,648-$2,801/wk | Jan 1 |
+| Converdia Health Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $1,959-$3,347/wk | Jan 1 |
+| Gifted Healthcare | [Travel Local LTAC Registered Nurse (RN) job in Wichita, KS - Wichita, KS](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-ltac-registered-nurse-rn-job-in-wichita-ks-wichita-ks?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [RN - CVICU](https://nursingjobs.now/jobs/health-advocates-network/rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Openwork Health | [Travel RN - CVICU](https://nursingjobs.now/jobs/openwork-health/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,656-$2,632/wk | Jan 1 |
+| Openwork Health | [Travel RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/openwork-health/travel-rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $2,119-$3,222/wk | Jan 1 |
+| Openwork Health | [Travel RN - ER](https://nursingjobs.now/jobs/openwork-health/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $1,877-$3,167/wk | Jan 1 |
+| Skyline Med Staff | [Travel RN - CVICU](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,670-$2,629/wk | Jan 1 |
+| Skyline Med Staff | [Travel RN - ER](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,473-$2,685/wk | Jan 1 |
+| TGL MedStaff | [Travel RN - CVICU](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,314-$2,826/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,798-$2,821/wk | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $2,383-$3,089/wk | Jan 1 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | $2,418-$3,788/wk | Jan 1 |
+| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | $2,408-$5,132/wk | Jan 1 |
+| TotalMed | [Travel RN - Intensive Care (ICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-intensive-care-icu?utm_source=github&utm_medium=rn-jobs-list) | $2,409-$5,078/wk | Jan 1 |
+| Voca Healthcare | [Travel RN - CVICU](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $56.94-$74.44/hr | Jan 1 |
+| Voca Healthcare | [Travel RN - Emergency](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | $48.94-$78.94/hr | Jan 1 |
+| Voca Healthcare | [Travel RN - ICU - Intensive Care Unit](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-icu-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $47-$82.45/hr | Jan 1 |

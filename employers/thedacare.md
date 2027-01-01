@@ -5,15 +5,15 @@ description: "Open registered nurse jobs at ThedaCare, with the pay each posting
 
 # ThedaCare: registered nurse jobs (2027)
 
-**30 open registered nurse jobs at ThedaCare, from its own job site. Updated Dec 31, 2026.** [ThedaCare on NursingJobs.Now](https://nursingjobs.now/employers/thedacare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**30 open registered nurse jobs at ThedaCare, from its own job site. Updated Jan 1, 2027.** [ThedaCare on NursingJobs.Now](https://nursingjobs.now/employers/thedacare?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) | Neenah, Appleton and 4 more, WI |  | Dec 29 |
+| [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) | Fond du Lac, Appleton and 5 more, WI |  | Dec 31 |
 | [RN Clinical Supervisor](https://nursingjobs.now/jobs/thedacare/rn-clinical-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Appleton, Berlin and 1 more, WI |  | Dec 18 |
 | [Registered Nurse (RN) - Medical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-medical-services?utm_source=github&utm_medium=rn-jobs-list) | Neenah and Appleton, WI |  | Dec 18 |
 | [RN Clinical Nurse (Urgent Care)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Appleton, New London and 1 more, WI |  | Dec 17 |

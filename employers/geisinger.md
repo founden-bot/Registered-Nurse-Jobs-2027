@@ -5,14 +5,15 @@ description: "Open registered nurse jobs at Geisinger, with the pay each posting
 
 # Geisinger: registered nurse jobs (2027)
 
-**30 open registered nurse jobs at Geisinger, from its own job site. Updated Dec 31, 2026.** [Geisinger on NursingJobs.Now](https://nursingjobs.now/employers/geisinger?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**30 open registered nurse jobs at Geisinger, from its own job site. Updated Jan 1, 2027.** [Geisinger on NursingJobs.Now](https://nursingjobs.now/employers/geisinger?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN - Registered Nurse - Critical Care Float - GWV](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-critical-care-float-gwv?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 31 |
 | [RN - Registered Nurse - Advanced Acute Care Medical Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-medical-unit?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 30 |
 | [RN - Registered Nurse - Advanced Acute Care Orthopaedics](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-orthopaedics?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 30 |
 | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Lewistown, PA |  | Dec 30 |
@@ -23,7 +24,6 @@ description: "Open registered nurse jobs at Geisinger, with the pay each posting
 | [RN- Registered Nurse- Advanced Acute Care Cardiac Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-cardiac-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Scranton, PA |  | Dec 29 |
 | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 28 |
 | [RN- Registered Nurse- Advanced Acute Care Surgical Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-surgical-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
-| [RN- Registered Nurse- Critical Response](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-critical-response?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 24 |
 | [Clinical Team Coordinator Registered Nurse- Advanced Acute Care Medical Surgical Unit](https://nursingjobs.now/jobs/geisinger/clinical-team-coordinator-registered-nurse-advanced-acute-care-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | [RN - Registered Nurse - Hospital Case Manager](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-hospital-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | [RN- Registered Nurse- Advanced Acute Care Teaching Telemetry Unit](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-advanced-acute-care-teaching-telemetry-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |

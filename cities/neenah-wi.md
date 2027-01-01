@@ -1,19 +1,18 @@
 ---
 title: "RN Jobs in Neenah, WI (2027)"
-description: "11 open registered nurse jobs in Neenah, Wisconsin, with the pay each posting states. Updated every day."
+description: "10 open registered nurse jobs in Neenah, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Neenah, WI (2027)
 
-**11 open registered nurse jobs in Neenah, WI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 125 registered nurse jobs in the Oshkosh, WI area](https://nursingjobs.now/occupations/registered-nurse/in/oshkosh-wi?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Neenah, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 121 registered nurse jobs in the Oshkosh, WI area](https://nursingjobs.now/occupations/registered-nurse/in/oshkosh-wi?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ThedaCare | [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | ThedaCare | [Registered Nurse (RN) - Medical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-medical-services?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | ThedaCare | [Trauma ER RN - Part Time & Limited Weekends](https://nursingjobs.now/jobs/thedacare/trauma-er-rn-part-time-limited-weekends?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
 | ThedaCare | [Registered Nurse (RN) - Medical Services (Every Other Weekend)](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-medical-services-every-other-weekend?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 7 |

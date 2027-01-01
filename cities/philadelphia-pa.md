@@ -1,26 +1,27 @@
 ---
 title: "RN Jobs in Philadelphia, PA (2027)"
-description: "11 open registered nurse jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
+description: "12 open registered nurse jobs in Philadelphia, Pennsylvania, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Philadelphia, PA (2027)
 
-**11 open registered nurse jobs in Philadelphia, PA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 1,762 registered nurse jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list).
+**12 open registered nurse jobs in Philadelphia, PA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,813 registered nurse jobs in the Philadelphia, PA area](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Pennsylvania](../states/pennsylvania.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=PA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 15 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Temple Health | [NURSE ASST 3S Med Surg 36Hr Day Shift (7am-7:30pm) Chestnut Hill Hospital](https://nursingjobs.now/jobs/temple-health/nurse-asst-3s-med-surg-36hr-day-shift-7am-7-30pm-chestnut-hill-hospital?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Temple Health | [RN Pool Nurse, Bone Marrow Inpatient Per Diem](https://nursingjobs.now/jobs/temple-health/rn-pool-nurse-bone-marrow-inpatient-per-diem?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | $2,419-$4,583/wk | Dec 31 |
-| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $2,424-$4,064/wk | Dec 31 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | $2,418-$3,788/wk | Dec 31 |
-| White Glove Placement | [Travel RN - Operating Room Jobs in Philadelphia, PA - Philadelphia, PA](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-operating-room-jobs-in-philadelphia-pa-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | $2,568-$2,969/wk | Dec 31 |
-| White Glove Placement | [Travel RN - Radiology Jobs in Philadelphia, PA - Philadelphia, PA](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-radiology-jobs-in-philadelphia-pa-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | $2690-$2806/wk | Dec 31 |
+| AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ER](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-er?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Health Advocates Network | [RN - Interventional Radiology](https://nursingjobs.now/jobs/health-advocates-network/rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $2,383-$3,089/wk | Jan 1 |
+| Talent4Health | [Travel RN - Ambulatory/Clinic RN](https://nursingjobs.now/jobs/talent4health/travel-rn-ambulatory-clinic-rn?utm_source=github&utm_medium=rn-jobs-list) | $1,371-$2,302/wk | Jan 1 |
+| Talent4Health | [Travel RN - ICU - Intensive Care Unit](https://nursingjobs.now/jobs/talent4health/travel-rn-icu-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $1,797-$3,272/wk | Jan 1 |
+| Temple Health | [Registered Nurse Float Dept 36HR Night Flex (7pm-7:30am)- Chestnut Hill Hospital](https://nursingjobs.now/jobs/temple-health/registered-nurse-float-dept-36hr-night-flex-7pm-7-30am-chestnut-hill-hospital?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $2,424-$4,064/wk | Jan 1 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | $2,418-$3,788/wk | Jan 1 |
+| White Glove Placement | [Travel RN - ICU Jobs in Philadelphia, PA - Philadelphia, PA](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-icu-jobs-in-philadelphia-pa-philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) | $2527-$2619/wk | Jan 1 |

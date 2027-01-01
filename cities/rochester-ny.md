@@ -1,27 +1,51 @@
 ---
 title: "RN Jobs in Rochester, NY (2027)"
-description: "12 open registered nurse jobs in Rochester, New York, with the pay each posting states. Updated every day."
+description: "36 open registered nurse jobs in Rochester, New York, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rochester, NY (2027)
 
-**12 open registered nurse jobs in Rochester, NY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 1,005 registered nurse jobs in the Rochester, NY area](https://nursingjobs.now/occupations/registered-nurse/in/rochester-ny?utm_source=github&utm_medium=rn-jobs-list).
+**36 open registered nurse jobs in Rochester, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,047 registered nurse jobs in the Rochester, NY area](https://nursingjobs.now/occupations/registered-nurse/in/rochester-ny?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in New York](../states/new-york.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=NY&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ARMStaffing | [Travel RN ER - Rochester, NY - $2512 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-rochester-ny-2512-est-wkly-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2512.8/wk | Dec 31 |
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
-| Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,641-$3,447/wk | Dec 31 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Coast Medical Service | [RN: Stepdown (PCU)](https://nursingjobs.now/jobs/coast-medical-service/rn-stepdown-pcu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Gifted Healthcare | [Travel Operating Room Registered Nurse (RN) job in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/gifted-healthcare/travel-operating-room-registered-nurse-rn-job-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [Med Surg/Tele - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-tele-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Tact Medical Staffing | [Travel Registered Nurse – Emergency Room - Rochester, NY](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-emergency-room-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2,375-$3,356/wk | Dec 31 |
-| TotalMed | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | $2,445-$3,038/wk | Dec 31 |
-| White Glove Placement | [Travel RN - ICU Jobs in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-icu-jobs-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2,253-$2,391/wk | Dec 31 |
-| Pulse Healthcare Services | [RN, ICU](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Rochester Regional Health | [Registered Nurse - Interventional Radiology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-radiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Rochester Regional Health | [Registered Nurse - Operating Room - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-operating-room-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Rochester Regional Health | [Registered Nurse - Cardiac Stroke Center - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-stroke-center-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| Rochester Regional Health | [Registered Nurse - EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| Rochester Regional Health | [Registered Nurse - Acute General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 27 |
+| Rochester Regional Health | [Registered Nurse - Telemetry - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-telemetry-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 27 |
+| Rochester Regional Health | [Registered Nurse - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Rochester Regional Health | [Registered Nurse - Inpatient Pediatric - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-pediatric-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 20 |
+| Rochester Regional Health | [Registered Nurse - Cardiac Step Down Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 19 |
+| Rochester Regional Health | [Registered Nurse (RN) - Med Surg/Complex Care - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-med-surg-complex-care-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $38.67-$53.47/hr | Dec 17 |
+| Rochester Regional Health | [Registered Nurse (RN) - Medical Short-Stay Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-medical-short-stay-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $38.66-$53.47/hr | Dec 17 |
+| Rochester Regional Health | [Registered Nurse - Acute Neurology and Stroke - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-neurology-and-stroke-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 17 |
+| Rochester Regional Health | [Registered Nurse - PACU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-pacu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.83 - $53.47/hour | Dec 17 |
+| Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.75-$54.58/hr | Dec 16 |
+| Rochester Regional Health | [Registered Nurse - Labor and Delivery - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-labor-and-delivery-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $38.67-$53.47/hr | Dec 16 |
+| Rochester Regional Health | [Assistant Nurse Manager - General Surgical Unit - Rochester General Hospital - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/assistant-nurse-manager-general-surgical-unit-rochester-general-hospital-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $85,000.00 - $130,000.00/year | Dec 15 |
+| Rochester Regional Health | [Registered Nurse - Cardiothoracic ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiothoracic-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.58/hour | Dec 9 |
+| Rochester Regional Health | [Registered Nurse - Acute General Medicine/Telemetry - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-acute-general-medicine-telemetry-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $38.67 - $51.92/hour | Dec 8 |
+| Rochester Regional Health | [Registered Nurse - Cardiac Cath Lab Holding - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-cath-lab-holding-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.59/hour | Dec 7 |
+| Rochester Regional Health | [Registered Nurse - Inpatient Oncology/Hematology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-oncology-hematology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 7 |
+| Rochester Regional Health | [Registered Nurse - Surgical Step Down Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-surgical-step-down-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.58/hour | Dec 7 |
+| Rochester Regional Health | [Registered Nurse - Cardiac Evaluation Unit - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-evaluation-unit-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 6 |
+| Rochester Regional Health | [Registered Nurse - Interventional Cardiology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-cardiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 6 |
+| Rochester Regional Health | [Labor and Delivery - OB ED RN - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/labor-and-delivery-ob-ed-rn-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $38.67 - $51.92/hour | Dec 3 |
+| Rochester Regional Health | [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.58/hour | Dec 3 |
+| Rochester Regional Health | [Registered Nurse - Emergency Department - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-emergency-department-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $40.94 - $54.58/hour | Dec 3 |
+| Rochester Regional Health | [Registered Nurse - General Medicine - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-general-medicine-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $39.82 - $53.47/hour | Dec 3 |
+| Health Advocates Network | [RN - Cath Lab](https://nursingjobs.now/jobs/health-advocates-network/rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Modern Healthcare Solutions | [RN - Med Surg Tele](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-med-surg-tele?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $1,877-$3,167/wk | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Endoscopy](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | $1,704-$2,732/wk | Jan 1 |
+| TGL MedStaff | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | $1,611-$3,214/wk | Jan 1 |
+| TGL MedStaff | [Travel RN - Endoscopy](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | $1,551-$2,997/wk | Jan 1 |
+| Voca Healthcare | [Travel RN - Dialysis](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | $61.50-$65.42/hr | Jan 1 |
+| White Glove Placement | [Travel RN - Emergency Room Jobs in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-emergency-room-jobs-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2,336-$3,407/wk | Jan 1 |
+| White Glove Placement | [Travel RN - Medical Surgical Jobs in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-medical-surgical-jobs-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | $2,130-$2,969/wk | Jan 1 |

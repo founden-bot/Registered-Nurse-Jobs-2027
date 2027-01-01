@@ -1,29 +1,33 @@
 ---
 title: "RN Jobs in Denver, CO (2027)"
-description: "14 open registered nurse jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "18 open registered nurse jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Denver, CO (2027)
 
-**14 open registered nurse jobs in Denver, CO, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 1,420 registered nurse jobs in the Denver, CO area](https://nursingjobs.now/occupations/registered-nurse/in/denver-co?utm_source=github&utm_medium=rn-jobs-list).
+**18 open registered nurse jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,482 registered nurse jobs in the Denver, CO area](https://nursingjobs.now/occupations/registered-nurse/in/denver-co?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Colorado](../states/colorado.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CO&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Intermountain Health | [Registered Nurse Electrophysiology Lab EP](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-electrophysiology-lab-ep?utm_source=github&utm_medium=rn-jobs-list) | $43.09 - $66.47/hour | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Life Care Centers of America | [Staff Development Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/staff-development-coordinator-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Intermountain Health | [Registered Nurse Mom Baby Postpartum](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-mom-baby-postpartum?utm_source=github&utm_medium=rn-jobs-list) | $37.45-$57.29/hr | Dec 28 |
+| Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | UnitedHealth Group | [RN Weekends Baylor (At Home Healthcare - Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-weekends-baylor-at-home-healthcare-denver?utm_source=github&utm_medium=rn-jobs-list) | $82,016 - $123,024/year | Dec 27 |
+| Intermountain Health | [Registered Nurse Clinical Advancement](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-clinical-advancement?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 21 |
+| Intermountain Health | [Registered Nurse Telemetry](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 21 |
+| Intermountain Health | [RN Care Manager](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager?utm_source=github&utm_medium=rn-jobs-list) | $41.20 - $62.17/hour | Dec 20 |
+| Intermountain Health | [Registered Nurse Respiratory Oncology](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-respiratory-oncology?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 14 |
+| Intermountain Health | [Registered Nurse Emergency Department $25,000 Sign On Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-emergency-department-25-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 7 |
 | UnitedHealth Group | [RN \* Sign On Bonus $7,500 (At Home Healthcare-Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-sign-on-bonus-7-500-at-home-healthcare-denver?utm_source=github&utm_medium=rn-jobs-list) | $39.90 - $59.85 hourly | Dec 7 |
-| Denver Health | [RN Registered Nurse - PRN - Denver CARES](https://nursingjobs.now/jobs/denver-health/rn-registered-nurse-prn-denver-cares?utm_source=github&utm_medium=rn-jobs-list) | $36.32 - $54.48 / hr | Sep 22 |
-| ARMStaffing | [Travel RN CVICU - Denver, CO - $2733 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-denver-co-2733-est-wkly-denver-co?utm_source=github&utm_medium=rn-jobs-list) | $2733.57/wk | Dec 31 |
-| ARMStaffing | [Travel RN L&D - Denver, CO - $1966 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-denver-co-1966-est-wkly-denver-co?utm_source=github&utm_medium=rn-jobs-list) | $1966.8/wk | Dec 31 |
-| Kaiser Permanente | [Registered Nurse - Urology, Denver](https://nursingjobs.now/jobs/kaiser-permanente/registered-nurse-urology-denver?utm_source=github&utm_medium=rn-jobs-list) | $49.17-$73.42/hr | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | $1,759-$3,825/wk | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | $1,637-$2,906/wk | Dec 31 |
-| Supplemental Health Care | [Travel CVOR Registered Nurse (RN) - Denver, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-cvor-registered-nurse-rn-denver-co?utm_source=github&utm_medium=rn-jobs-list) | $2,400-$2,812/wk | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=rn-jobs-list) | $2,419-$4,583/wk | Dec 31 |
-| Ventura MedStaff | [Travel Registered Nurse - CVOR - Denver, CO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvor-denver-co?utm_source=github&utm_medium=rn-jobs-list) | $2774/wk | Dec 31 |
-| Ventura MedStaff | [Travel Registered Nurse - L&D - Denver, CO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-l-d-denver-co?utm_source=github&utm_medium=rn-jobs-list) | $1940/wk | Dec 31 |
-| Coast Medical Service | [RN: Mother/Baby](https://nursingjobs.now/jobs/coast-medical-service/rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Intermountain Health | [Registered Nurse Labor and Delivery $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Nov 25 |
+| Intermountain Health | [Registered Nurse NICU $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Nov 25 |
+| Intermountain Health | [Registered Nurse Cardiovascular Operating Room](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiovascular-operating-room?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Sep 8 |
+| AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $1,699-$2,674/wk | Jan 1 |

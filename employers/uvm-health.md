@@ -5,20 +5,20 @@ description: "Open registered nurse jobs at UVM Health, with the pay each postin
 
 # UVM Health: registered nurse jobs (2027)
 
-**20 open registered nurse jobs at UVM Health, from its own job site. Updated Dec 31, 2026.** [UVM Health on NursingJobs.Now](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**20 open registered nurse jobs at UVM Health, from its own job site. Updated Jan 1, 2027.** [UVM Health on NursingJobs.Now](https://nursingjobs.now/employers/uvm-health?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [Registered Nurse - Inpatient Psychiatry](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-psychiatry?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 31 |
 | [Registered Nurse - Ambulatory Infusion Center](https://nursingjobs.now/jobs/uvm-health/registered-nurse-ambulatory-infusion-center?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | [Registered Nurse - Perianesthesia - Pre-Op](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pre-op?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | [Registered Nurse - NICU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 21 |
 | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/uvm-health/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |
 | [Registered Nurse - Inpatient Hematology/Oncology](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-hematology-oncology?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |
-| [Registered Nurse - Inpatient Psychiatry](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-psychiatry?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 17 |
 | [Registered Nurse - Vascular Access](https://nursingjobs.now/jobs/uvm-health/registered-nurse-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 15 |
 | [Registered Nurse – McClure 5 – Neurosurgery Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-mcclure-5-neurosurgery-unit?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 11 |
 | [Registered Nurse - Inpatient Medical Intensive Care Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-medical-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 7 |

@@ -5,18 +5,18 @@ description: "7 open registered nurse jobs in Apple Valley, California, with the
 
 # RN Jobs in Apple Valley, CA (2027)
 
-**7 open registered nurse jobs in Apple Valley, CA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Apple Valley, CA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/occupations/registered-nurse/california?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in California](../states/california.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=CA&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Providence | [RN Emergency - Full Time - Night](https://nursingjobs.now/jobs/providence/rn-emergency-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | $56.34-$85.55/hr | Dec 29 |
-| Providence | [RN - Operating Room - Full Time](https://nursingjobs.now/jobs/providence/rn-operating-room-full-time?utm_source=github&utm_medium=rn-jobs-list) | $52.47-$85.55/hr | Dec 28 |
 | Providence | [RN - NICU FT Night](https://nursingjobs.now/jobs/providence/rn-nicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | $56.34-$85.55/hr | Dec 22 |
 | Providence | [RN - Emergency FT Evening](https://nursingjobs.now/jobs/providence/rn-emergency-ft-evening?utm_source=github&utm_medium=rn-jobs-list) | $56.34-$85.55/hr | Dec 21 |
 | Providence | [RN - North Telemetry - PD Night Shift](https://nursingjobs.now/jobs/providence/rn-north-telemetry-pd-night-shift?utm_source=github&utm_medium=rn-jobs-list) | $56.34-$85.55/hr | Dec 18 |
 | Providence | [RN - Float Pool - Per Diem Day](https://nursingjobs.now/jobs/providence/rn-float-pool-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | $56.25-$95/hr | Dec 17 |
 | Providence | [RN - North Telemetry - FT Nights](https://nursingjobs.now/jobs/providence/rn-north-telemetry-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | $56.34-$85.55/hr | Dec 17 |
+| Modern Healthcare Solutions | [RN - NICU](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-nicu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

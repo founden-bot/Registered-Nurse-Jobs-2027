@@ -1,19 +1,19 @@
 ---
 title: "RN Jobs in Appleton, WI (2027)"
-description: "19 open registered nurse jobs in Appleton, Wisconsin, with the pay each posting states. Updated every day."
+description: "18 open registered nurse jobs in Appleton, Wisconsin, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Appleton, WI (2027)
 
-**19 open registered nurse jobs in Appleton, WI, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 118 registered nurse jobs in the Appleton, WI area](https://nursingjobs.now/occupations/registered-nurse/in/appleton-wi?utm_source=github&utm_medium=rn-jobs-list).
+**18 open registered nurse jobs in Appleton, WI, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 122 registered nurse jobs in the Appleton, WI area](https://nursingjobs.now/occupations/registered-nurse/in/appleton-wi?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wisconsin](../states/wisconsin.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=WI&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| ThedaCare | [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| ThedaCare | [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | ThedaCare | [RN Clinical Supervisor](https://nursingjobs.now/jobs/thedacare/rn-clinical-supervisor?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | ThedaCare | [Registered Nurse (RN) - Medical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-medical-services?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | ThedaCare | [RN Clinical Nurse (Urgent Care)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-urgent-care?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
@@ -31,4 +31,3 @@ description: "19 open registered nurse jobs in Appleton, Wisconsin, with the pay
 | ThedaCare | [ED RN - Full Time Mid Shift](https://nursingjobs.now/jobs/thedacare/ed-rn-full-time-mid-shift?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 29 |
 | ThedaCare | [ED RN - Day Shift](https://nursingjobs.now/jobs/thedacare/ed-rn-day-shift?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 20 |
 | ThedaCare | [Registered Nurse (RN) - Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-surgical-services?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 18 |
-| Ascension | [Registered Nurse](https://nursingjobs.now/jobs/ascension/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $33.69-$57.05/hr | Dec 30 |

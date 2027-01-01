@@ -5,19 +5,19 @@ description: "8 open registered nurse jobs in Richardson, Texas, with the pay ea
 
 # RN Jobs in Richardson, TX (2027)
 
-**8 open registered nurse jobs in Richardson, TX, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/occupations/registered-nurse/texas?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Richardson, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/occupations/registered-nurse/texas?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Texas](../states/texas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=TX&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Nights $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-nights-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - PRN/Nights](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-prn-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Methodist Health System (Dallas) | [Registered Nurse - FT - Nights - Labor and Delivery](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-nights-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Methodist Health System (Dallas) | [Registered Nurse - Med Surg - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-med-surg-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 2 - Post Partum](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-2-post-partum?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
+| Methodist Health System (Dallas) | [RN Clinical Team Leader - Mental Health - Older Adult](https://nursingjobs.now/jobs/methodist-health-system-dallas/rn-clinical-team-leader-mental-health-older-adult?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 12-12 - $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-12-12-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
-| Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 11p-11a $10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-11p-11a-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
-| Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids1p-1a 10K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids1p-1a-10k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
-| Methodist Health System (Dallas) | [Registered Nurse - FT - Medical Intermediate Care (IMC)](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-medical-intermediate-care-imc?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 24 |
-| Methodist Health System (Dallas) | [Registered Nurse - PRN - TIER 1 - Medical ICU](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-medical-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 18 |
-| Methodist Health System (Dallas) | [Registered Nurse - Intermediate Care Unit - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-intermediate-care-unit-prn?utm_source=github&utm_medium=rn-jobs-list) |  | Oct 16 |
-| Methodist Health System (Dallas) | [Registered Nurse - Surgical Intermediate Care - FT Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-surgical-intermediate-care-ft-days?utm_source=github&utm_medium=rn-jobs-list) |  | Aug 31 |

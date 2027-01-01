@@ -1,13 +1,13 @@
 ---
 title: "RN Jobs in Rogers, AR (2027)"
-description: "10 open registered nurse jobs in Rogers, Arkansas, with the pay each posting states. Updated every day."
+description: "7 open registered nurse jobs in Rogers, Arkansas, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rogers, AR (2027)
 
-**10 open registered nurse jobs in Rogers, AR, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 140 registered nurse jobs in the Fayetteville, AR area](https://nursingjobs.now/occupations/registered-nurse/in/fayetteville-ar?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Rogers, AR, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 151 registered nurse jobs in the Fayetteville, AR area](https://nursingjobs.now/occupations/registered-nurse/in/fayetteville-ar?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Arkansas](../states/arkansas.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AR&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
@@ -20,6 +20,3 @@ description: "10 open registered nurse jobs in Rogers, Arkansas, with the pay ea
 | Mercy | [Registered Nurse - Intensive Care Unit](https://nursingjobs.now/jobs/mercy/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
 | Mercy | [Registered Nurse - Med Surg](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
 | Mercy | [Registered Nurse Cardiac/Neuro](https://nursingjobs.now/jobs/mercy/registered-nurse-cardiac-neuro?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
-| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 10 |
-| Mercy | [Registered Nurse - Ortho](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
-| Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |

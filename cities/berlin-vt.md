@@ -1,13 +1,13 @@
 ---
 title: "RN Jobs in Berlin, VT (2027)"
-description: "14 open registered nurse jobs in Berlin, Vermont, with the pay each posting states. Updated every day."
+description: "13 open registered nurse jobs in Berlin, Vermont, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Berlin, VT (2027)
 
-**14 open registered nurse jobs in Berlin, VT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
+**13 open registered nurse jobs in Berlin, VT, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Vermont](../states/vermont.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=VT&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
@@ -26,4 +26,3 @@ description: "14 open registered nurse jobs in Berlin, Vermont, with the pay eac
 | Central Vermont Medical Center | [Registered Nurse - Quality Improvement Consultant](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-quality-improvement-consultant?utm_source=github&utm_medium=rn-jobs-list) | $43.71 - $65.57/hour | Oct 27 |
 | Central Vermont Medical Center | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | $38.07 - $58.79/hour | Oct 7 |
 | Central Vermont Medical Center | [Registered Nurse - Oncology Infusion](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-oncology-infusion?utm_source=github&utm_medium=rn-jobs-list) | $38.07 - $58.79/hour | Oct 6 |
-| Supplemental Health Care | [Travel Psych Registered Nurse - RN - Berlin, VT](https://nursingjobs.now/jobs/supplemental-healthcare/travel-psych-registered-nurse-rn-berlin-vt?utm_source=github&utm_medium=rn-jobs-list) | $2154-$2366/wk | Dec 30 |

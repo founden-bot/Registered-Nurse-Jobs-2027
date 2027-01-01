@@ -1,13 +1,13 @@
 ---
 title: "RN Jobs in Kodiak, AK (2027)"
-description: "9 open registered nurse jobs in Kodiak, Alaska, with the pay each posting states. Updated every day."
+description: "7 open registered nurse jobs in Kodiak, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kodiak, AK (2027)
 
-**9 open registered nurse jobs in Kodiak, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/registered-nurse/alaska?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in Kodiak, AK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/occupations/registered-nurse/alaska?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=AK&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
@@ -18,7 +18,5 @@ description: "9 open registered nurse jobs in Kodiak, Alaska, with the pay each 
 | Providence | [RN - Long Term Care Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-kodiak?utm_source=github&utm_medium=rn-jobs-list) | $47.36-$71.04/hr | Dec 2 |
 | Providence | [RN - Operating Room - Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-operating-room-per-diem-kodiak?utm_source=github&utm_medium=rn-jobs-list) | $42.64-$63.95/hr | Oct 28 |
 | Providence | [RN - Medical Surgical - Kodiak](https://nursingjobs.now/jobs/providence/rn-medical-surgical-kodiak?utm_source=github&utm_medium=rn-jobs-list) | $47.36-$71.04/hr | Oct 22 |
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
-| Converdia Health Staffing | [Travel RN - ER](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,473-$3,758/wk | Dec 30 |
-| Health Advocates Network | [RN - ER](https://nursingjobs.now/jobs/health-advocates-network/rn-er?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
-| Pulse Healthcare Services | [RN, ER](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-er?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Skyline Med Staff | [Travel RN - ER](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | $1,473-$2,685/wk | Jan 1 |
+| Voca Healthcare | [Travel RN - Emergency](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | $48.94-$78.94/hr | Jan 1 |

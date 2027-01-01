@@ -5,19 +5,16 @@ description: "Open registered nurse jobs at Pediatric Home Service, with the pay
 
 # Pediatric Home Service: registered nurse jobs (2027)
 
-**8 open registered nurse jobs at Pediatric Home Service, from its own job site. Updated Dec 31, 2026.** [Pediatric Home Service on NursingJobs.Now](https://nursingjobs.now/employers/pediatric-home-service?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**5 open registered nurse jobs at Pediatric Home Service, from its own job site. Updated Jan 1, 2027.** [Pediatric Home Service on NursingJobs.Now](https://nursingjobs.now/employers/pediatric-home-service?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All registered nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Full Time Night Private Duty RN or LVN for Teen in Lewisville](https://nursingjobs.now/jobs/pediatric-home-service/full-time-night-private-duty-rn-or-lvn-for-teen-in-lewisville?utm_source=github&utm_medium=rn-jobs-list) | Lewisville, TX |  | Dec 31 |
-| [Home Health RN/LPN / Overnight Shifts near Cottage Grove](https://nursingjobs.now/jobs/pediatric-home-service/home-health-rn-lpn-overnight-shifts-near-cottage-grove?utm_source=github&utm_medium=rn-jobs-list) | Cottage Grove, MN | $25.00 - $31.00/hour | Dec 31 |
-| [Overnight Shift / Pediatric Home Health RN/LPNs near Le Sueur, MN](https://nursingjobs.now/jobs/pediatric-home-service/overnight-shift-pediatric-home-health-rn-lpns-near-le-sueur-mn?utm_source=github&utm_medium=rn-jobs-list) | Roseville, MN | $25.00 - $31.00/hour | Dec 31 |
-| [Partime RN or LVN for Toddler in Wylie, TX](https://nursingjobs.now/jobs/pediatric-home-service/partime-rn-or-lvn-for-toddler-in-wylie-tx?utm_source=github&utm_medium=rn-jobs-list) | Lavon, Plano and 2 more, TX |  | Dec 31 |
-| [Pediatric Home Health RN/LPNs near Mountain Lake](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rn-lpns-near-mountain-lake?utm_source=github&utm_medium=rn-jobs-list) | Mountain Lake, MN | $25.00 - $31.00/hour | Dec 31 |
-| [Pediatric Home Health RNs/LPNs near Elkhorn](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-home-health-rns-lpns-near-elkhorn?utm_source=github&utm_medium=rn-jobs-list) | Elkhorn, NE |  | Dec 31 |
-| [Pediatric RN/LPNs New Grads 1:1 Home Health / Grand Island, NE](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-grand-island-ne?utm_source=github&utm_medium=rn-jobs-list) | Grand Island, NE |  | Dec 31 |
-| [Pediatric RN/LPNs New Grads 1:1 Home Health / Western Nebraska](https://nursingjobs.now/jobs/pediatric-home-service/pediatric-rn-lpns-new-grads-1-1-home-health-western-nebraska?utm_source=github&utm_medium=rn-jobs-list) | Omaha, NE |  | Dec 31 |
+| [Day & Overnight Hospital-to-Home Pediatric Float Nurse / RNs Only](https://nursingjobs.now/jobs/pediatric-home-service/day-overnight-hospital-to-home-pediatric-float-nurse-rns-only?utm_source=github&utm_medium=rn-jobs-list) | Circle Pines, Maple Grove and 2 more, MN |  | Jan 1 |
+| [Day & Overnight Shifts / Pediatric Home Health RN/LPNs near Arnold, MO](https://nursingjobs.now/jobs/pediatric-home-service/day-overnight-shifts-pediatric-home-health-rn-lpns-near-arnold-mo?utm_source=github&utm_medium=rn-jobs-list) | Arnold, MO |  | Jan 1 |
+| [Day & Overnight Shifts / Pediatric Home Health RN/LPNs near Lees Summit, MO](https://nursingjobs.now/jobs/pediatric-home-service/day-overnight-shifts-pediatric-home-health-rn-lpns-near-lees-summit-mo?utm_source=github&utm_medium=rn-jobs-list) | Lee's Summit, MO |  | Jan 1 |
+| [Day Shifts / Pediatric Home Health RN/LPN near Richfield](https://nursingjobs.now/jobs/pediatric-home-service/day-shifts-pediatric-home-health-rn-lpn-near-richfield?utm_source=github&utm_medium=rn-jobs-list) | Minneapolis, MN | $25.00 - $31.00/hour | Jan 1 |
+| [Overnight Shifts / Pediatric Home Health RN/LPNs near La Vista](https://nursingjobs.now/jobs/pediatric-home-service/overnight-shifts-pediatric-home-health-rn-lpns-near-la-vista?utm_source=github&utm_medium=rn-jobs-list) | Omaha, NE |  | Jan 1 |

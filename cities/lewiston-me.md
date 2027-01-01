@@ -1,27 +1,33 @@
 ---
 title: "RN Jobs in Lewiston, ME (2027)"
-description: "12 open registered nurse jobs in Lewiston, Maine, with the pay each posting states. Updated every day."
+description: "18 open registered nurse jobs in Lewiston, Maine, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Lewiston, ME (2027)
 
-**12 open registered nurse jobs in Lewiston, ME, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 197 registered nurse jobs in the Lewiston, ME area](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-me?utm_source=github&utm_medium=rn-jobs-list).
+**18 open registered nurse jobs in Lewiston, ME, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 197 registered nurse jobs in the Lewiston, ME area](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-me?utm_source=github&utm_medium=rn-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Maine](../states/maine.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=registered-nurse%2Frole&state=ME&utm_source=github&utm_medium=rn-jobs-list) · [All registered nurse jobs](../README.md)
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
-| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,010-$2,624/wk | Dec 31 |
-| Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,047-$3,170/wk | Dec 31 |
-| Coast Medical Service | [RN: Emergency Room](https://nursingjobs.now/jobs/coast-medical-service/rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [ER - RN](https://nursingjobs.now/jobs/malone-healthcare/er-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Malone Healthcare | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN CVICU - Lewiston, ME](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-lewiston-me?utm_source=github&utm_medium=rn-jobs-list) | $2,164-$2,495/wk | Dec 31 |
-| Cross Country Healthcare | [Travel Registered Nurse - Medical Surgical Floor - Lewiston, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-lewiston-me?utm_source=github&utm_medium=rn-jobs-list) | $2,295-$2,422/wk | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Lewiston, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-lewiston-me?utm_source=github&utm_medium=rn-jobs-list) | $2,081-$2,191/wk | Dec 30 |
-| Pulse Healthcare Services | [RN, Case Manager](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
-| Pulse Healthcare Services | [RN, MedSurg](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-medsurg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
-| Trustaff | [Travel Med Surgical RN - Lewiston, ME](https://nursingjobs.now/jobs/trustaff/travel-med-surgical-rn-lewiston-me?utm_source=github&utm_medium=rn-jobs-list) | $2,186-$2,546/wk | Dec 30 |
+| AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Astrya Global | [Travel Nursing - Home Health](https://nursingjobs.now/jobs/astrya-global/travel-nursing-home-health?utm_source=github&utm_medium=rn-jobs-list) | $18-$44.50/hr | Jan 1 |
+| Astrya Global | [Travel Nursing - MED-SURG](https://nursingjobs.now/jobs/astrya-global/travel-nursing-med-surg?utm_source=github&utm_medium=rn-jobs-list) | $18-$55/hr | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | $1,851-$2,553/wk | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - Emergency Room](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - Long Term Care](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | $2,023-$2,383/wk | Jan 1 |
+| Malone Healthcare | [IMC/PCU/Stepdown - RN](https://nursingjobs.now/jobs/malone-healthcare/imc-pcu-stepdown-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Modern Healthcare Solutions | [Travel RN - LTC](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-ltc?utm_source=github&utm_medium=rn-jobs-list) | $2,023-$2,290/wk | Jan 1 |
+| Modern Healthcare Solutions | [Travel RN - Med Surg](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | $1,355-$3,335/wk | Jan 1 |
+| Openwork Health | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/openwork-health/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | $883-$2,617/wk | Jan 1 |
+| Openwork Health | [Travel RN - Case Manager](https://nursingjobs.now/jobs/openwork-health/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $1,803-$3,594/wk | Jan 1 |
+| Openwork Health | [Travel RN - ER](https://nursingjobs.now/jobs/openwork-health/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Med Surg](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | $1,373-$3,050/wk | Jan 1 |
+| Skyline Med Staff | [Travel RN - Med/Surg](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | $1,370-$2,527/wk | Jan 1 |
+| TGL MedStaff | [Travel RN - Med/Surg](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | $1,073-$2,793/wk | Jan 1 |
+| TGL MedStaff | [Travel RN - Mental Health/Psych](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-mental-health-psych?utm_source=github&utm_medium=rn-jobs-list) | $1,188-$2,460/wk | Jan 1 |
+| Talent4Health | [Travel RN - Med Surg RN](https://nursingjobs.now/jobs/talent4health/travel-rn-med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=rn-jobs-list) | $2,408-$5,132/wk | Jan 1 |
