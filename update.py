@@ -215,6 +215,29 @@ def main():
     def tagged(url, campaign):
         return link(url + ("&" if "?" in url else "?") + "utm_campaign=" + campaign)
 
+    def schedule_table():
+        """Use the date finder's own group counts and pay, never the sample of jobs below."""
+        if kind not in ("rn", "lpn", "travel-jobs"):
+            return []
+        rows = [r for r in doc.get("travel_schedules", []) if r["day"] >= doc["read"]]
+        if not rows:
+            return []
+        # The site orders each license by number of openings. Keep the table short
+        # and show the actual dates in calendar order, including smaller LPN groups.
+        choices = [item for license in ("rn", "lpn") for item in [r for r in rows if r["license"] == license][:6]]
+        table = ["## Compare travel contracts with the same weekly hours", "",
+                 "The busiest schedules in the start date search, including jobs outside this list. Open a date to choose a state or shift and save a contract.", "",
+                 "| First day | License | Hours a week | Open contracts | Median weekly package |",
+                 "|---|---|---:|---:|---:|"]
+        for r in sorted(choices, key=lambda x: (x["day"], x["license"], x["hours"])):
+            url = tagged(r["url"], "travel-hours") + "#results"
+            when = day(r["day"], year=True)
+            sources = "agency" if r["agencies"] == 1 else "agencies"
+            package = f"{r['weekly']} ({r['rates']} rates, {r['agencies']} {sources})" if r.get("weekly") else ""
+            label = r["license"].upper()
+            table.append(f"| [{when}]({url}) | {label} | {r['hours']} | {r['count']:,} | {package} |")
+        return [*table, "", "Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.", ""]
+
     def travel_dates(state=None):
         if kind not in ("rn", "lpn"):
             return []
@@ -388,7 +411,7 @@ def main():
         f"# {me['title']}", "", me["intro"], "",
         f"**{total:,} open {me['what']} in {across([s['code'] for s in ordered])}. Updated {read}.** This list holds {len(everyone):,} of them, {paid:,} with the pay in the posting: open your state for its jobs.", "",
         f"[NursingJobs.Now]({link('/')}) reads the {'agencies' + chr(39) if travel else 'employers' + chr(39)} own job sites every night, and this list follows once a day. A job leaves it when the {boss} takes it down.", "",
-        *by_date, f"> {note}", "", me["before"], "",
+        *schedule_table(), *by_date, f"> {note}", "", me["before"], "",
         "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by city](#by-city)"] if cities else []) + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
                                 + [f"[by {boss}](#by-{boss})", "[jobs](#jobs)"]), "",
         *travel_dates(), *remote_projects(), "## By state", "",
