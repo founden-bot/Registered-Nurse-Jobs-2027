@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in North Dakota (2027)"
-description: "835 open registered nurse jobs in North Dakota, at Prime Time Healthcare, Coast Medical Service, Health Advocates Network and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in North Dakota, at Converdia Health Staffing, Health Advocates Network, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in North Dakota (2027)
@@ -19,16 +19,14 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 19 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 6 contracts
 
-By city: [Bismarck](../cities/bismarck-nd.md) (16), [Dickinson](../cities/dickinson-nd.md) (8), [Devils Lake](../cities/devils-lake-nd.md) (7), [Fargo](../cities/fargo-nd.md) (5), [Minot](../cities/minot-nd.md) (5)
+By city: [Bismarck](../cities/bismarck-nd.md) (16), [Dickinson](../cities/dickinson-nd.md) (8), [Devils Lake](../cities/devils-lake-nd.md) (7), [Minot](../cities/minot-nd.md) (5)
 
 Every open job by city area, with pay and employers: [Bismarck, ND](https://nursingjobs.now/occupations/registered-nurse/in/bismarck-nd?utm_source=github&utm_medium=rn-jobs-list) (282), [Fargo, ND](https://nursingjobs.now/occupations/registered-nurse/in/fargo-nd?utm_source=github&utm_medium=rn-jobs-list) (264), [Grand Forks, ND](https://nursingjobs.now/occupations/registered-nurse/in/grand-forks-nd?utm_source=github&utm_medium=rn-jobs-list) (63).
 
-**835 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.00 and $41.68, with $41.00 in the middle. The 42 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/north-dakota?utm_source=github&utm_medium=rn-jobs-list).
+**835 open in North Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.00 and $41.68, with $41.00 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/north-dakota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sanford Health | [Registered Nurse - Urology Clinic](https://nursingjobs.now/jobs/sanford-health/registered-nurse-urology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $29.50 - $44.50/hour | Oct 29 |
-| Sanford Health | [RN - Mayville Acute Care](https://nursingjobs.now/jobs/sanford-health/rn-mayville-acute-care?utm_source=github&utm_medium=rn-jobs-list) | Mayville, ND | $34.00 - $48.00/hour | Oct 28 |
 | Prime Time Healthcare | [Travel RN ER - Dickinson, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-dickinson-nd?utm_source=github&utm_medium=rn-jobs-list) | Dickinson, ND | $2232.44-$2495.08/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Med Surg - Bismarck, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-bismarck-nd?utm_source=github&utm_medium=rn-jobs-list) | Bismarck, ND | $1,891-$2,215/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Med Surg - Minot, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-minot-nd?utm_source=github&utm_medium=rn-jobs-list) | Minot, ND | $2164.1-$2418.7/wk | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arizona (2027)"
-description: "2,895 open registered nurse jobs in Arizona, at LifePoint Health, Maxim Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "2,895 open registered nurse jobs in Arizona, at Maxim Healthcare Services, UnitedHealth Group, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arizona (2027)
@@ -19,43 +19,26 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 149 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 18 contracts
 
-By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (20), [Tucson](../cities/tucson-az.md) (13), [Sierra Vista](../cities/sierra-vista-az.md) (7), [Chandler](../cities/chandler-az.md) (5), [Glendale](../cities/glendale-az.md) (5)
+By city: [Tucson](../cities/tucson-az.md) (13), [Lake Havasu City](../cities/lake-havasu-city-az.md) (8), [Chandler](../cities/chandler-az.md) (5), [Glendale](../cities/glendale-az.md) (5)
 
 Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursingjobs.now/occupations/registered-nurse/in/phoenix-az?utm_source=github&utm_medium=rn-jobs-list) (1,524), [Tucson, AZ](https://nursingjobs.now/occupations/registered-nurse/in/tucson-az?utm_source=github&utm_medium=rn-jobs-list) (641), [Lake Havasu City, AZ](https://nursingjobs.now/occupations/registered-nurse/in/lake-havasu-city-az?utm_source=github&utm_medium=rn-jobs-list) (251), [Prescott Valley, AZ](https://nursingjobs.now/occupations/registered-nurse/in/prescott-valley-az?utm_source=github&utm_medium=rn-jobs-list) (223), [Flagstaff, AZ](https://nursingjobs.now/occupations/registered-nurse/in/flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) (215), [Sierra Vista, AZ](https://nursingjobs.now/occupations/registered-nurse/in/sierra-vista-az?utm_source=github&utm_medium=rn-jobs-list) (89), [Yuma, AZ](https://nursingjobs.now/occupations/registered-nurse/in/yuma-az?utm_source=github&utm_medium=rn-jobs-list) (73).
 
-**2,895 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.27 and $53.31, with $46.82 in the middle. The 68 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
+**2,895 open in Arizona. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.27 and $53.31, with $46.82 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Tucson, Safford and 2 more, AZ |  | Dec 31 |
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, Avondale and 2 more, AZ |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Lake Havasu City, AZ |  | Dec 30 |
-| LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, Sierra Vista and 1 more, AZ |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 29 |
 | UnitedHealth Group | [Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, Tucson and 1 more, AZ |  | Dec 29 |
-| LifePoint Health | [Case Manager - RN - Registered Nurse](https://nursingjobs.now/jobs/lifepoint-health/case-manager-rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 24 |
-| LifePoint Health | [Registered Nurse (RN) Outpatient Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-outpatient-wound-care?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 24 |
 | Maxim Healthcare Services | [Pediatric Nights RN](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nights-rn?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, AZ | $38 - $40 per hour | Dec 23 |
-| LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Sierra Vista, AZ |  | Dec 22 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Sahuarita, Laveen and 1 more, AZ | $27-$50/hr | Dec 21 |
 | Maxim Healthcare Services | [Full-time Days RN](https://nursingjobs.now/jobs/maxim-healthcare-services/full-time-days-rn?utm_source=github&utm_medium=rn-jobs-list) | Queen Creek, AZ | $40 - $42 per hour | Dec 18 |
 | Maxim Healthcare Services | [Overnight Pediatric RN](https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-pediatric-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler, AZ | $40 - $42 per hour | Dec 18 |
-| LifePoint Health | [Registered Nurse - RN - Emergency](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista and Lake Havasu City, AZ |  | Dec 17 |
 | Maxim Healthcare Services | [RN Skilled Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skilled-nursing?utm_source=github&utm_medium=rn-jobs-list) | Marana, Vail and 2 more, AZ | $36-$40/hr | Dec 17 |
 | UnitedHealth Group | [Weekend RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, AZ | $74,560 - $111,840/year | Dec 17 |
 | Maxim Healthcare Services | [East Valley Weekend RN](https://nursingjobs.now/jobs/maxim-healthcare-services/east-valley-weekend-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler, AZ | $38 - $40 per hour | Dec 15 |
-| LifePoint Health | [Registered Nurse (RN) - Surgery (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-or?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 3 |
 | UnitedHealth Group | [Hospice FT RN Case Manager- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-ft-rn-case-manager-flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, AZ | $79,600 - $119,400/year | Dec 1 |
 | UnitedHealth Group | [Hospice RN Case Manager After Hours Weekends- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-after-hours-weekends-flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, AZ | $74,560 - $111,840/year | Dec 1 |
-| LifePoint Health | [Registered Nurse - RN - Intermediate Medical Care - IMC](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-intermediate-medical-care-imc?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 23 |
-| LifePoint Health | [Registered Nurse - RN - Medical-Surgical-Telemetry](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 23 |
-| LifePoint Health | [Registered Nurse - RN - Perioperative - OR Educator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-perioperative-or-educator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Nov 10 |
-| LifePoint Health | [Registered Nurse - RN - Operating Room - Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-surgery?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 13 |
-| LifePoint Health | [Registered Nurse - RN - Acute Rehab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-acute-rehab?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 12 |
-| LifePoint Health | [Registered Nurse - RN - Oncology Nurse Navigator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-oncology-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Oct 12 |
-| LifePoint Health | [Registered Nurse - RN - L&D - WCS](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-l-d-wcs?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 12 |
-| LifePoint Health | [Registered Nurse - RN - CVICU Educator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cvicu-educator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Oct 7 |
-| LifePoint Health | [Registered Nurse - RN - Surgery - Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Aug 24 |
 | Prime Time Healthcare | [Travel RN CVICU - Glendale, AZ](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-glendale-az?utm_source=github&utm_medium=rn-jobs-list) | Glendale, AZ | $2050.2-$2291.4/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Tucson, AZ](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-tucson-az?utm_source=github&utm_medium=rn-jobs-list) | Tucson, AZ | $1,709-$2,291/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ICU - Glendale, AZ](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-glendale-az?utm_source=github&utm_medium=rn-jobs-list) | Glendale, AZ | $2050.2-$2291.4/wk | Dec 31 |

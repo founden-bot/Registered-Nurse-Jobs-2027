@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wisconsin (2027)"
-description: "3,032 open registered nurse jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,032 open registered nurse jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wisconsin (2027)
@@ -24,7 +24,7 @@ By city: [Appleton](../cities/appleton-wi.md) (19), [Milwaukee](../cities/milwau
 
 Every open job by city area, with pay and employers: [Milwaukee, WI](https://nursingjobs.now/occupations/registered-nurse/in/milwaukee-wi?utm_source=github&utm_medium=rn-jobs-list) (990), [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/registered-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=rn-jobs-list) (900), [Madison, WI](https://nursingjobs.now/occupations/registered-nurse/in/madison-wi?utm_source=github&utm_medium=rn-jobs-list) (481), [Wausau, WI](https://nursingjobs.now/occupations/registered-nurse/in/wausau-wi?utm_source=github&utm_medium=rn-jobs-list) (305), [Racine, WI](https://nursingjobs.now/occupations/registered-nurse/in/racine-wi?utm_source=github&utm_medium=rn-jobs-list) (148), [Janesville, WI](https://nursingjobs.now/occupations/registered-nurse/in/janesville-wi?utm_source=github&utm_medium=rn-jobs-list) (146), [Duluth, MN](https://nursingjobs.now/occupations/registered-nurse/in/duluth-mn?utm_source=github&utm_medium=rn-jobs-list) (128), [Oshkosh, WI](https://nursingjobs.now/occupations/registered-nurse/in/oshkosh-wi?utm_source=github&utm_medium=rn-jobs-list) (125), [Appleton, WI](https://nursingjobs.now/occupations/registered-nurse/in/appleton-wi?utm_source=github&utm_medium=rn-jobs-list) (118), [Green Bay, WI](https://nursingjobs.now/occupations/registered-nurse/in/green-bay-wi?utm_source=github&utm_medium=rn-jobs-list) (110), [Kenosha, WI](https://nursingjobs.now/occupations/registered-nurse/in/kenosha-wi?utm_source=github&utm_medium=rn-jobs-list) (86), [Fond du Lac, WI](https://nursingjobs.now/occupations/registered-nurse/in/fond-du-lac-wi?utm_source=github&utm_medium=rn-jobs-list) (77), [Sheboygan, WI](https://nursingjobs.now/occupations/registered-nurse/in/sheboygan-wi?utm_source=github&utm_medium=rn-jobs-list) (70), [Eau Claire, WI](https://nursingjobs.now/occupations/registered-nurse/in/eau-claire-wi?utm_source=github&utm_medium=rn-jobs-list) (59), [La Crosse, WI](https://nursingjobs.now/occupations/registered-nurse/in/la-crosse-wi?utm_source=github&utm_medium=rn-jobs-list) (51).
 
-**3,032 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.74 and $47.91, with $47.75 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/wisconsin?utm_source=github&utm_medium=rn-jobs-list).
+**3,032 open in Wisconsin. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.74 and $47.91, with $47.75 in the middle. The 76 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/wisconsin?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -60,7 +60,6 @@ Every open job by city area, with pay and employers: [Milwaukee, WI](https://nur
 | ThedaCare | [ED RN - Full Time Mid Shift](https://nursingjobs.now/jobs/thedacare/ed-rn-full-time-mid-shift?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Nov 29 |
 | ThedaCare | [Stepdown ICU/Neuro RN](https://nursingjobs.now/jobs/thedacare/stepdown-icu-neuro-rn?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 25 |
 | ThedaCare | [Trauma Neuro RN - Full Time](https://nursingjobs.now/jobs/thedacare/trauma-neuro-rn-full-time?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 25 |
-| Mayo Clinic | [Registered Nurse – Nursing Support Services Float Pool](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-nursing-support-services-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Eau Claire, WI | $36.78/hr | Nov 23 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 23 |
 | ThedaCare | [ED RN - Day Shift](https://nursingjobs.now/jobs/thedacare/ed-rn-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Nov 20 |
 | ThedaCare | [Registered Nurse (RN) - Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Nov 18 |

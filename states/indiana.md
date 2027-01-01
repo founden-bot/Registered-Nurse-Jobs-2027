@@ -27,7 +27,7 @@ Every open job by city area, with pay and employers: [Chicago, IL](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| IU Health | [Registered Nurse - Riley OR - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| IU Health | [Registered Nurse - Riley OR - FT Special Weekend Option](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-special-weekend-option?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | Maxim Healthcare Services | [RN Homecare - Pediatrics - Full Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-pediatrics-full-time?utm_source=github&utm_medium=rn-jobs-list) | Michigan City and Crown Point, IN | $37 - $38/hr | Dec 30 |
 | Maxim Healthcare Services | [RN - Part-Time - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-homecare?utm_source=github&utm_medium=rn-jobs-list) | Shelbyville, Westfield and 1 more, IN | $36-$52/hr | Dec 30 |
 | IU Health | [Registered Nurse-Orthopedics-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-orthopedics-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne, IN |  | Dec 29 |

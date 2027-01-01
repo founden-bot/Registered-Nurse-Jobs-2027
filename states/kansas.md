@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,728 open registered nurse jobs in Kansas, at The University of Kansas Health System, Malone Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,728 open registered nurse jobs in Kansas, at The University of Kansas Health System, Mercy, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)
@@ -19,7 +19,7 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=KS&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 31 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=KS&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
 
-By city: [Wichita](../cities/wichita-ks.md) (22), [Kansas City](../cities/kansas-city-ks.md) (11), [Overland Park](../cities/overland-park-ks.md) (6)
+By city: [Wichita](../cities/wichita-ks.md) (22), [Kansas City](../cities/kansas-city-ks.md) (6), [Overland Park](../cities/overland-park-ks.md) (6), [Pittsburg](../cities/pittsburg-ks.md) (5)
 
 Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,224), [Wichita, KS](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list) (449), [Topeka, KS](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list) (198), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (103), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (69), [Lawrence, KS](https://nursingjobs.now/occupations/registered-nurse/in/lawrence-ks?utm_source=github&utm_medium=rn-jobs-list) (64), [Manhattan, KS](https://nursingjobs.now/occupations/registered-nurse/in/manhattan-ks?utm_source=github&utm_medium=rn-jobs-list) (56).
 
@@ -28,19 +28,19 @@ Every open job by city area, with pay and employers: [Kansas City, MO](https://n
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Topeka and Fort Riley North, KS |  | Dec 31 |
-| The University of Kansas Health System | [Behavioral Health & Psychiatric Nurse (RN)- Emergency Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/behavioral-health-psychiatric-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 29 |
 | The University of Kansas Health System | [Clinical Nurse (RN) - Acute Inpatient Rehab](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-acute-inpatient-rehab?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
-| The University of Kansas Health System | [Clinical Nurse (RN) - Float Pool](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
-| The University of Kansas Health System | [Clinical Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | The University of Kansas Health System | [Clinical Nurse (RN) - Mother/Baby](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - OR Circulator](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - Pre Op/PACU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | The University of Kansas Health System | [RN - Renal Unit](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/rn-renal-unit?utm_source=github&utm_medium=rn-jobs-list) | Olathe, KS |  | Dec 20 |
-| The University of Kansas Health System | [Transplant Nurse Coordinator (RN) - Liver](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-coordinator-rn-liver?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
-| The University of Kansas Health System | [Transplant Nurse Supervisor (RN)-Surgery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-supervisor-rn-surgery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | The University of Kansas Health System | [Unit Coordinator (RN) - Medical Telemetry](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/unit-coordinator-rn-medical-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lenexa, KS |  | Dec 15 |
+| Mercy | [RN Emergency Dept. (Nights)](https://nursingjobs.now/jobs/mercy/rn-emergency-dept-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 14 |
 | UnitedHealth Group | [10k SOB Full-Time Registered Nurse Kansas City](https://nursingjobs.now/jobs/unitedhealth-group/10k-sob-full-time-registered-nurse-kansas-city?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS | $34.46 - $51.69 hourly | Dec 14 |
+| Mercy | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
+| Mercy | [RN Labor & Delivery](https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 17 |
+| Mercy | [RN Emergency Department Part-Time](https://nursingjobs.now/jobs/mercy/rn-emergency-department-part-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Sep 18 |
 | Prime Time Healthcare | [Travel RN CVICU - Overland Park, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-overland-park-ks?utm_source=github&utm_medium=rn-jobs-list) | Overland Park, KS | $1,754-$2,164/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Dodge City, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-dodge-city-ks?utm_source=github&utm_medium=rn-jobs-list) | Dodge City, KS | $2004.64-$2240.48/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Med Surg - Dodge City, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-dodge-city-ks?utm_source=github&utm_medium=rn-jobs-list) | Dodge City, KS | $2072.98-$2316.86/wk | Dec 31 |

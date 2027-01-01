@@ -13,7 +13,7 @@ description: "5 open registered nurse jobs in Edison Township, New Jersey, with 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [Pediatric Trach and Vent Registered Nurse (RN)](https://nursingjobs.now/jobs/bayada/pediatric-trach-and-vent-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | up to $39/hr | Oct 29 |
+| BAYADA Home Health Care | [RN - Pediatric PDN Visits](https://nursingjobs.now/jobs/bayada/rn-pediatric-pdn-visits?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 3 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
 | Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,047-$3,170/wk | Dec 31 |
 | Supplemental Health Care | [Travel NICU RN - Registered Nurse - Edison, NJ](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nicu-rn-registered-nurse-edison-nj?utm_source=github&utm_medium=rn-jobs-list) | $1849-$2036/wk | Dec 31 |

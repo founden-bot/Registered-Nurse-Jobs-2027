@@ -1,11 +1,11 @@
 ---
 title: "Clinic RN Jobs (2027)"
-description: "43 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "44 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Clinic RN Jobs (2027)
 
-**43 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
+**44 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,7 +15,9 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Primary Care RN or LPN - Mercy Clinic Sunset, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-sunset-float?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | IU Health | [Registered Nurse-Orthopedics-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-orthopedics-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne, IN |  | Dec 29 |
+| Mercy | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
 | IU Health | [Registered Nurse - Ambulatory - IM Continuity Clinic - FT Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-im-continuity-clinic-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 24 |
 | Providence | [RN - Providence Kodiak Specialty Clinic](https://nursingjobs.now/jobs/providence/rn-providence-kodiak-specialty-clinic?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 24 |
 | The University of Kansas Health System | [Ambulatory Clinic (RN) - Cardiology](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
@@ -27,13 +29,12 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | IU Health | [Registered Nurse-Allergy-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-allergy-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 14 |
 | IU Health | [Registered Nurse-Urology-Ambulatory Triage](https://nursingjobs.now/jobs/iu-health/registered-nurse-urology-ambulatory-triage?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 14 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - Family Practice](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) | Appleton and Menasha, WI |  | Dec 11 |
+| Mercy | [Primary Care Nurse RN/LPN (Hybrid) - Mercy Clinics of Fort Smith](https://nursingjobs.now/jobs/mercy/primary-care-nurse-rn-lpn-hybrid-mercy-clinics-of-fort-smith?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 9 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Shawano, Appleton and 2 more, WI |  | Dec 1 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Rheumatology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-rheumatology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 30 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Orthopedics and Sports Clinical Coordinator II](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-orthopedics-and-sports-clinical-coordinator-ii?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $41.98 - $64.81/hour | Nov 25 |
 | ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 23 |
-| LifePoint Health | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Clyde, NC |  | Nov 18 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Cardiology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 12 |
-| Sanford Health | [Registered Nurse - Urology Clinic](https://nursingjobs.now/jobs/sanford-health/registered-nurse-urology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $29.50 - $44.50/hour | Oct 29 |
 | Advantis Medical | [Outpatient Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/outpatient-clinic-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles, Glendale and 7 more, CA | $1,449-$2,777/wk | Dec 31 |
 | Adventist Health | [RN - Outpatient Surgery (Per Diem, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-outpatient-surgery-per-diem-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Bakersfield, CA | $49.6-$73.64/hr | Dec 31 |
 | Ascension | [Registered Nurse Clinic Dermatology](https://nursingjobs.now/jobs/ascension/registered-nurse-clinic-dermatology?utm_source=github&utm_medium=rn-jobs-list) | Austin, TX | $35.46-$50.05/hr | Dec 31 |

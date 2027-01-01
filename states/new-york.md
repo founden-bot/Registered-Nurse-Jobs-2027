@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New York (2027)"
-description: "4,530 open registered nurse jobs in New York, at Glens Falls Hospital, UnitedHealth Group, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "4,530 open registered nurse jobs in New York, at Glens Falls Hospital, UnitedHealth Group, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New York (2027)

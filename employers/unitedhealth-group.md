@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 
 # UnitedHealth Group: registered nurse jobs (2027)
 
-**141 open registered nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 31, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**140 open registered nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 31, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -147,7 +147,6 @@ description: "Open registered nurse jobs at UnitedHealth Group, with the pay eac
 | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | [RN Hospice Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Greenville, NC | $75,620 - $113,430/year | Dec 1 |
 | [RN Hospice Case Manager Float / Clermont](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager-float-clermont?utm_source=github&utm_medium=rn-jobs-list) | Minneola, FL | $82,000 - $86,000/year | Dec 1 |
-| [Registered Nurse, Home Health - Auburn Area Portland](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-auburn-area-portland?utm_source=github&utm_medium=rn-jobs-list) | Portland, ME | $36.27 - $54.41 hourly | Dec 1 |
 | [Registered Nurse, Home Health - Greater Casco, Yarmouth, Falmouth](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-greater-casco-yarmouth-falmouth?utm_source=github&utm_medium=rn-jobs-list) | Portland, ME | $36.27 - $54.41 hourly | Dec 1 |
 | [Afterhours Registered Nurse- Hospice 7on/7off schedule](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-registered-nurse-hospice-7on-7off-schedule?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA | $70,832 - $106,248/year | Nov 30 |
 | [Registered Nurse Home Health (Leesburg)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-leesburg?utm_source=github&utm_medium=rn-jobs-list) | Leesburg, FL | $34.46 - $51.69 hourly | Nov 30 |

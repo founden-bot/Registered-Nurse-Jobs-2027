@@ -1,11 +1,11 @@
 ---
 title: "School Nurse Jobs (2027)"
-description: "29 open jobs whose title says School nurse, with the place and the pay each posting states. Updated every day."
+description: "28 open jobs whose title says School nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # School Nurse Jobs (2027)
 
-**29 open jobs whose title names this work, in 16 states. Updated Dec 31, 2026.**
+**28 open jobs whose title names this work, in 16 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -42,5 +42,4 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | Maxim Healthcare Services | [School RN](https://nursingjobs.now/jobs/maxim-healthcare-services/school-rn?utm_source=github&utm_medium=rn-jobs-list) | Rockford, IL |  | Dec 5 |
 | Maxim Healthcare Services | [School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/school-nurse?utm_source=github&utm_medium=rn-jobs-list) | Aurora and Lombard, IL | $35 to $50 per hour | Dec 2 |
 | Maxim Healthcare Services | [RN - Homecare - School Case](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-school-case?utm_source=github&utm_medium=rn-jobs-list) | Knoxville, TN | $25 - $32 / per hour | Dec 1 |
-| BAYADA Home Health Care | [Registered Nurse (RN) - 1:1 Home Care and School Settings](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-1-1-home-care-and-school-settings?utm_source=github&utm_medium=rn-jobs-list) | Bridgewater Township, NJ | up to $39/hr | Nov 18 |
-| BAYADA Home Health Care | [RN (Registered Nurse) School Nurse Sub Opportunities – Burlington County](https://nursingjobs.now/jobs/bayada/rn-registered-nurse-school-nurse-sub-opportunities-burlington-county?utm_source=github&utm_medium=rn-jobs-list) | Moorestown Township, NJ | $35/hr | Nov 5 |
+| Care Options for Kids | [School Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/school-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Millstone and Paramus, NJ | $87,360-$93,600/yr | Nov 5 |

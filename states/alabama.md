@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,366 open registered nurse jobs in Alabama, at UnitedHealth Group, Malone Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,366 open registered nurse jobs in Alabama, at UnitedHealth Group, LifePoint Health, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)

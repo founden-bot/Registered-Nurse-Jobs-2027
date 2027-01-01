@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maine (2027)"
-description: "837 open registered nurse jobs in Maine, at Maxim Healthcare Services, UnitedHealth Group, Health Advocates Network and others, with the pay each posting states. Updated every day."
+description: "837 open registered nurse jobs in Maine, at Maxim Healthcare Services, Health Advocates Network, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maine (2027)
@@ -19,11 +19,11 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ME&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 33 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ME&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 
-By city: [Lewiston](../cities/lewiston-me.md) (12), [Portland](../cities/portland-me.md) (9), [Bangor](../cities/bangor-me.md) (6), [Bridgton](../cities/bridgton-me.md) (5), [Presque Isle](../cities/presque-isle-me.md) (5)
+By city: [Lewiston](../cities/lewiston-me.md) (12), [Portland](../cities/portland-me.md) (8), [Bangor](../cities/bangor-me.md) (6), [Bridgton](../cities/bridgton-me.md) (5), [Presque Isle](../cities/presque-isle-me.md) (5)
 
 Every open job by city area, with pay and employers: [Portland, ME](https://nursingjobs.now/occupations/registered-nurse/in/portland-me?utm_source=github&utm_medium=rn-jobs-list) (317), [Lewiston, ME](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-me?utm_source=github&utm_medium=rn-jobs-list) (197), [Bangor, ME](https://nursingjobs.now/occupations/registered-nurse/in/bangor-me?utm_source=github&utm_medium=rn-jobs-list) (143).
 
-**837 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.83 and $49.90, with $45.53 in the middle. The 50 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maine?utm_source=github&utm_medium=rn-jobs-list).
+**837 open in Maine. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.83 and $49.90, with $45.53 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maine?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -35,7 +35,6 @@ Every open job by city area, with pay and employers: [Portland, ME](https://nurs
 | Maxim Healthcare Services | [School Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/school-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Gray, ME | $40 - $45/hour | Dec 29 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Portland and Augusta, ME |  | Dec 28 |
 | UnitedHealth Group | [RN Hospice Nurse Case Manager - Millinocket](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-case-manager-millinocket?utm_source=github&utm_medium=rn-jobs-list) | Bangor, ME | $75,620 - $113,430/year | Dec 10 |
-| UnitedHealth Group | [Registered Nurse, Home Health - Auburn Area Portland](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-auburn-area-portland?utm_source=github&utm_medium=rn-jobs-list) | Portland, ME | $36.27 - $54.41 hourly | Dec 1 |
 | UnitedHealth Group | [Registered Nurse, Home Health - Greater Casco, Yarmouth, Falmouth](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health-greater-casco-yarmouth-falmouth?utm_source=github&utm_medium=rn-jobs-list) | Portland, ME | $36.27 - $54.41 hourly | Dec 1 |
 | Prime Time Healthcare | [Travel RN CVICU - Lewiston, ME](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-lewiston-me?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, ME | $2,164-$2,495/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Presque Isle, ME](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-presque-isle-me?utm_source=github&utm_medium=rn-jobs-list) | Presque Isle, ME | $2,232-$2,928/wk | Dec 31 |

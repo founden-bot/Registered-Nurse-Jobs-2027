@@ -1,11 +1,11 @@
 ---
 title: "Mother-Baby Nurse Jobs (2027)"
-description: "7 open jobs whose title says Mother-baby nurse, with the place and the pay each posting states. Updated every day."
+description: "9 open jobs whose title says Mother-baby nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Mother-Baby Nurse Jobs (2027)
 
-**7 open jobs whose title names this work, in 7 states. Updated Dec 31, 2026.**
+**9 open jobs whose title names this work, in 10 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,6 +16,8 @@ Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](htt
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [RN - Mother Baby](https://nursingjobs.now/jobs/providence/rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$82.60/hr | Dec 30 |
+| Providence | [RN Fellow Postpartum - Night Shift - PRMCE February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-postpartum-night-shift-prmce-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $47.73-$89.59/hr | Dec 30 |
+| Mercy | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | IU Health | [Registered Nurse- Mother Baby](https://nursingjobs.now/jobs/iu-health/registered-nurse-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 23 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Postpartum](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-postpartum?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 4 |
 | UVM Health | [Registered Nurse - Maternal Child Float](https://nursingjobs.now/jobs/uvm-health/registered-nurse-maternal-child-float?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 2 |

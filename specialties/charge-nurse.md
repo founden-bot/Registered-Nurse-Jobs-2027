@@ -1,11 +1,11 @@
 ---
 title: "Charge Nurse Jobs (2027)"
-description: "8 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
+description: "10 open jobs whose title says Charge nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Charge Nurse Jobs (2027)
 
-**8 open jobs whose title names this work, in 6 states. Updated Dec 31, 2026.**
+**10 open jobs whose title names this work, in 8 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,8 +15,10 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Charge Nurse RN - Medical Telemetry 5100 (Nights)](https://nursingjobs.now/jobs/mercy/charge-nurse-rn-medical-telemetry-5100-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 30 |
+| Providence | [Charge RN - IV Therapy](https://nursingjobs.now/jobs/providence/charge-rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $64.39-$88.5/hr | Dec 28 |
 | The University of Kansas Health System | [Weekend Program OR Charge Nurse (RN) - Premium Pay](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/weekend-program-or-charge-nurse-rn-premium-pay?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| LifePoint Health | [Charge (RN) Neuro Sciences](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-sciences?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 17 |
+| Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | LifePoint Health | [Charge (RN) Neuro Surgical](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-surgical?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 23 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Days](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Nights](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |

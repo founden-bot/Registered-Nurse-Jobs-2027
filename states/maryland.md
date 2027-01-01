@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,880 open registered nurse jobs in Maryland, at ChristianaCare, UnitedHealth Group, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,880 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)

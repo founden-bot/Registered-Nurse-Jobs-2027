@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 # Maxim Healthcare Services: registered nurse jobs (2027)
 
-**230 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**232 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Dec 31, 2026.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,8 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN - Night Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-night-shifts?utm_source=github&utm_medium=rn-jobs-list) | Livermore, CA | $40 - $45/hour | Dec 31 |
+| [RN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-novice-nurse?utm_source=github&utm_medium=rn-jobs-list) | Oxnard, CA | $30-$35/hr | Dec 31 |
 | [RN](https://nursingjobs.now/jobs/maxim-healthcare-services/rn?utm_source=github&utm_medium=rn-jobs-list) | Oxnard, CA | $35-$42/hr | Dec 30 |
 | [RN - Part-Time - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-homecare?utm_source=github&utm_medium=rn-jobs-list) | Shelbyville, Westfield and 1 more, IN | $36-$52/hr | Dec 30 |
 | [RN Homecare - Pediatrics - Full Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-pediatrics-full-time?utm_source=github&utm_medium=rn-jobs-list) | Michigan City and Crown Point, IN | $37 - $38/hr | Dec 30 |
@@ -161,5 +163,3 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [RN Homecare - FT Days / Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-ft-days-weekends?utm_source=github&utm_medium=rn-jobs-list) | Santa Rosa Beach, FL | $32-34/hr | Dec 14 |
 | [RN Homecare - Veteran](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-veteran?utm_source=github&utm_medium=rn-jobs-list) | Montgomery, AL | $40-$45/hr | Dec 14 |
 | [RN Pediatric - School Position](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-school-position?utm_source=github&utm_medium=rn-jobs-list) | Newburgh, IN | $35 - $38/hour | Dec 14 |
-| [Registered Nurse - Private Duty Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-private-duty-homecare?utm_source=github&utm_medium=rn-jobs-list) | East Sandwich, MA |  | Dec 14 |
-| [Registered Nurse Homecare (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-homecare-rn?utm_source=github&utm_medium=rn-jobs-list) | Arlington, MA | $50-$56/hr | Dec 12 |

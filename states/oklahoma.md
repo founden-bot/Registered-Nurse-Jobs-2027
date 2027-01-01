@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Oklahoma (2027)"
-description: "1,705 open registered nurse jobs in Oklahoma, at UnitedHealth Group, Prime Time Healthcare, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,705 open registered nurse jobs in Oklahoma, at Mercy, UnitedHealth Group, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma (2027)
@@ -15,23 +15,53 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Dec 31, 2026](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2026-12-16&to=2026-12-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 36 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 64 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
+- [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (19), [Tulsa](../cities/tulsa-ok.md) (15)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (37), [Tulsa](../cities/tulsa-ok.md) (15), [Ada](../cities/ada-ok.md) (7)
 
 Every open job by city area, with pay and employers: [Oklahoma City, OK](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) (635), [Tulsa, OK](https://nursingjobs.now/occupations/registered-nurse/in/tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) (633), [Fort Smith, AR](https://nursingjobs.now/occupations/registered-nurse/in/fort-smith-ar?utm_source=github&utm_medium=rn-jobs-list) (114), [Enid, OK](https://nursingjobs.now/occupations/registered-nurse/in/enid-ok?utm_source=github&utm_medium=rn-jobs-list) (80).
 
-**1,705 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.37 and $64.93, with $49.82 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
+**1,705 open in Oklahoma. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.37 and $64.93, with $49.82 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| Mercy | [Registered Nurse (RN) – Behavioral Health – Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 30 |
+| Mercy | [RN - ED / 1p-1a](https://nursingjobs.now/jobs/mercy/rn-ed-1p-1a?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| Mercy | [RN - ED / Days](https://nursingjobs.now/jobs/mercy/rn-ed-days?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 30 |
+| Mercy | [Registered Nurse (RN) – PreOp – Full Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-preop-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 29 |
+| Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| Mercy | [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK | $40/Hr | Dec 29 |
+| Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| Mercy | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | UnitedHealth Group | [Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Woodward, OK |  | Dec 29 |
+| Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
+| Mercy | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
+| Mercy | [RN - Registered Nurse - Inpatient/Outpatient Endoscopy](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-inpatient-outpatient-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Grove, OK |  | Dec 28 |
+| Mercy | [Registered Nurse - ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 23 |
+| Mercy | [RN - Cardiopulmonary/Renal, Full-Time - Nights- $20,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cardiopulmonary-renal-full-time-nights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 23 |
+| Mercy | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 23 |
+| Mercy | [RN – Family Birthplace (Labor & Delivery) – Nights / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-family-birthplace-labor-delivery-nights-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 23 |
+| Mercy | [RN – Med Surg – Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-med-surg-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 23 |
+| Mercy | [RN – Medical Surgical (Med Surg) – Nights / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-medical-surgical-med-surg-nights-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 23 |
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK | $75,620 - $113,430/year | Dec 23 |
+| Mercy | [Registered Nurse - Med Surg Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 21 |
+| Mercy | [RN (ER) - Full Time - Mercy Hospital Watonga](https://nursingjobs.now/jobs/mercy/rn-er-full-time-mercy-hospital-watonga?utm_source=github&utm_medium=rn-jobs-list) | Watonga, OK |  | Dec 21 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK | $71,640-$125,370/yr | Dec 21 |
+| Mercy | [RN - OB Emergency Department / Nights](https://nursingjobs.now/jobs/mercy/rn-ob-emergency-department-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 16 |
+| Mercy | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
+| Mercy | [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 9 |
+| Mercy | [RN Full Time - Days/ER - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-full-time-days-er-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 9 |
+| Mercy | [RN Full Time - Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-full-time-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 9 |
+| Mercy | [Ada Behavioral Health - Registered Nurse - Full Time/Days - UP TO $15,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/mercy/ada-behavioral-health-registered-nurse-full-time-days-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 4 |
+| Mercy | [Registered Nurse- Medical Surgical Unit- Full Time (New Grads Welcome to Apply) $10,000-15,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-full-time-new-grads-welcome-to-apply-10-000-15-000?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
+| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
+| Mercy | [Registered Nurse- Ortho/Neuro/Spine- Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-neuro-spine-full-time?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
+| Mercy | [Registered Nurse-Ortho/Spine- Full Time-Days](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-spine-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 4 |
 | Prime Time Healthcare | [Travel RN Case Manager - Oklahoma City, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-case-manager-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK | $1,936-$2,291/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Med Tele - Oklahoma City, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-tele-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK | $1,868-$2,419/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Psych - Enid, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-psych-enid-ok?utm_source=github&utm_medium=rn-jobs-list) | Enid, OK | $1822.4-$2036.8/wk | Dec 31 |

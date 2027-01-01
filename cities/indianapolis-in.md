@@ -13,7 +13,7 @@ description: "16 open registered nurse jobs in Indianapolis, Indiana, with the p
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| IU Health | [Registered Nurse - Riley OR - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| IU Health | [Registered Nurse - Riley OR - FT Special Weekend Option](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-special-weekend-option?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | IU Health | [RN - Case Manager](https://nursingjobs.now/jobs/iu-health/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | UnitedHealth Group | [Hospice RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |
 | IU Health | [Registered Nurse- Operating Room](https://nursingjobs.now/jobs/iu-health/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 21 |

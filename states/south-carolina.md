@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Carolina (2027)"
-description: "2,444 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "2,444 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Carolina (2027)

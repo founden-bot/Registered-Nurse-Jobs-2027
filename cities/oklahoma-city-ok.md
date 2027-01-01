@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Oklahoma City, OK (2027)"
-description: "19 open registered nurse jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "37 open registered nurse jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma City, OK (2027)
 
-**19 open registered nurse jobs in Oklahoma City, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 635 registered nurse jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list).
+**37 open registered nurse jobs in Oklahoma City, OK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 635 registered nurse jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,24 @@ description: "19 open registered nurse jobs in Oklahoma City, Oklahoma, with the
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Mercy | [RN - ED / 1p-1a](https://nursingjobs.now/jobs/mercy/rn-ed-1p-1a?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Mercy | [RN - ED / Days](https://nursingjobs.now/jobs/mercy/rn-ed-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Mercy | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
+| Mercy | [RN - Mother Baby / Nights](https://nursingjobs.now/jobs/mercy/rn-mother-baby-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| Mercy | [RN - Registered Nurse - Inpatient/Outpatient Endoscopy](https://nursingjobs.now/jobs/mercy/rn-registered-nurse-inpatient-outpatient-endoscopy?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
+| Mercy | [RN - Cardiopulmonary/Renal, Full-Time - Nights- $20,000 Sign On Bonus](https://nursingjobs.now/jobs/mercy/rn-cardiopulmonary-renal-full-time-nights-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 23 |
+| Mercy | [Registered Nurse - ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 23 |
+| Mercy | [RN - OB Emergency Department / Nights](https://nursingjobs.now/jobs/mercy/rn-ob-emergency-department-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
+| Mercy | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 11 |
+| Mercy | [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 9 |
+| Mercy | [Registered Nurse - OB Emergency Department / PRN](https://nursingjobs.now/jobs/mercy/registered-nurse-ob-emergency-department-prn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse- Medical Surgical Unit- Full Time (New Grads Welcome to Apply) $10,000-15,000 Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-full-time-new-grads-welcome-to-apply-10-000-15-000?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse- Ortho/Neuro/Spine- Full Time](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-neuro-spine-full-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
+| Mercy | [Registered Nurse-Ortho/Spine- Full Time-Days](https://nursingjobs.now/jobs/mercy/registered-nurse-ortho-spine-full-time-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 4 |
 | AMN Healthcare | [Registered Nurse – Progressive Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | $1,393-$3,854/wk | Dec 31 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,323-$3,499/wk | Dec 31 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,641-$3,447/wk | Dec 31 |

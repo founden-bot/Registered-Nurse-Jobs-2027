@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, Malone Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, TotalMed, Pediatric Home Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)
@@ -23,13 +23,12 @@ By city: [Minneapolis](../cities/minneapolis-mn.md) (9), [Brainerd](../cities/br
 
 Every open job by city area, with pay and employers: [Minneapolis-St. Paul, MN](https://nursingjobs.now/occupations/registered-nurse/in/minneapolis-st-paul-mn?utm_source=github&utm_medium=rn-jobs-list) (900), [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (317), [Fargo, ND](https://nursingjobs.now/occupations/registered-nurse/in/fargo-nd?utm_source=github&utm_medium=rn-jobs-list) (264), [Rochester, MN](https://nursingjobs.now/occupations/registered-nurse/in/rochester-mn?utm_source=github&utm_medium=rn-jobs-list) (130), [Duluth, MN](https://nursingjobs.now/occupations/registered-nurse/in/duluth-mn?utm_source=github&utm_medium=rn-jobs-list) (128), [St. Cloud, MN](https://nursingjobs.now/occupations/registered-nurse/in/st-cloud-mn?utm_source=github&utm_medium=rn-jobs-list) (94), [Grand Forks, ND](https://nursingjobs.now/occupations/registered-nurse/in/grand-forks-nd?utm_source=github&utm_medium=rn-jobs-list) (63), [La Crosse, WI](https://nursingjobs.now/occupations/registered-nurse/in/la-crosse-wi?utm_source=github&utm_medium=rn-jobs-list) (51), [Mankato, MN](https://nursingjobs.now/occupations/registered-nurse/in/mankato-mn?utm_source=github&utm_medium=rn-jobs-list) (18).
 
-**1,687 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.91 and $58.64, with $51.21 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
+**1,687 open in Minnesota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $43.91 and $58.64, with $51.21 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/minnesota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [In-Home Nurse (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Farmington, MN | $38-$50/hr | Dec 24 |
 | Avera Health | [Registered Nurse (RN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Marshall and Granite Falls, MN |  | Dec 15 |
-| Sanford Health | [RN - Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73-$63.85/hr | Dec 7 |
 | Sanford Health | [RN - Woodland - Full-time - Straight Weekends, Night shift](https://nursingjobs.now/jobs/sanford-health/rn-woodland-full-time-straight-weekends-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Dec 3 |
 | Sanford Health | [RN - Woodland - Part-time Nights, Every other weekend](https://nursingjobs.now/jobs/sanford-health/rn-woodland-part-time-nights-every-other-weekend?utm_source=github&utm_medium=rn-jobs-list) | Brainerd, MN | $39.00 - $48.00/hour | Nov 30 |
 | Avera Health | [Registered Nurse (RN) / Medical Surgical Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Marshall, MN | $39.43 - $62.99/hour | Nov 24 |

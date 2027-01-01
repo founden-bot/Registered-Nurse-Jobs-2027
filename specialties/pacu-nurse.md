@@ -1,11 +1,11 @@
 ---
 title: "PACU Nurse Jobs (2027)"
-description: "27 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
+description: "28 open jobs whose title says PACU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # PACU Nurse Jobs (2027)
 
-**27 open jobs whose title names this work, in 19 states. Updated Dec 31, 2026.**
+**28 open jobs whose title names this work, in 19 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,13 +15,14 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [Registered Nurse (RN) – PreOp – Full Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-preop-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 29 |
+| Providence | [RN - PACU Cardiac Part-time Days](https://nursingjobs.now/jobs/providence/rn-pacu-cardiac-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Santa Rosa, CA | $86.64-$119.05/hr | Dec 29 |
 | IU Health | [Registered Nurse - Pre Op PACU](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 28 |
+| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 28 |
 | UVM Health | [Registered Nurse - Perianesthesia - Pre-Op](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pre-op?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
-| LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Sierra Vista, AZ |  | Dec 22 |
 | The University of Kansas Health System | [Registered Nurse - Pre Op/PACU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Central Vermont Medical Center | [Registered Nurse - Pre-op/PACU](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 3 |
 | Providence | [RN - Post Anesthesia Care Unit](https://nursingjobs.now/jobs/providence/rn-post-anesthesia-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $44.16-$77.58/hr | Nov 30 |
-| LifePoint Health | [Registered Nurse (RN) - Clinic ASU/PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-asu-pacu?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 25 |
 | UVM Health | [Registered Nurse - Perianesthesia - PACU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pacu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $39.42 - $64.62/hour | Sep 16 |
 | Malone Healthcare | [PACU - RN](https://nursingjobs.now/jobs/malone-healthcare/pacu-rn?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN PACU - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-pacu-anchorage-ak?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $2186.88-$2444.16/wk | Dec 31 |

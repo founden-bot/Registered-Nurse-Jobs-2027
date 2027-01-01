@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Hampshire (2027)"
-description: "1,445 open registered nurse jobs in New Hampshire, at Malone Healthcare, Prime Time Healthcare, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,445 open registered nurse jobs in New Hampshire, at TotalMed, Malone Healthcare, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Hampshire (2027)

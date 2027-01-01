@@ -1,11 +1,11 @@
 ---
 title: "RN Case Manager Jobs (2027)"
-description: "46 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "49 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # RN Case Manager Jobs (2027)
 
-**46 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 31, 2026.**
+**49 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,16 +15,18 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Petaluma, Los Angeles and 1 more, CA | $57.28-$101/hr | Dec 30 |
 | IU Health | [RN - Case Manager](https://nursingjobs.now/jobs/iu-health/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, Carmel and 1 more, IN |  | Dec 29 |
+| Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Providence | [Care Manager RN - Internal Medicine](https://nursingjobs.now/jobs/providence/care-manager-rn-internal-medicine?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $57.28-$88.92/hr | Dec 28 |
 | Providence | [RN Fellow - Care Manager - Alaska February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-care-manager-alaska-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 28 |
-| Providence | [RN Fellow - Care Manager - SFH February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-care-manager-sfh-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $46.47-$72.14/hr | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Campbell, CA |  | Dec 28 |
 | UnitedHealth Group | [RN Case Manager- Danbury](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-danbury?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 28 |
-| LifePoint Health | [Case Manager - RN - Registered Nurse](https://nursingjobs.now/jobs/lifepoint-health/case-manager-rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 24 |
 | UnitedHealth Group | [Case manager RN](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Altamonte Springs, FL |  | Dec 24 |
 | UnitedHealth Group | [RN-Care Coordinator](https://nursingjobs.now/jobs/unitedhealth-group/rn-care-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Little Rock, AR | $38-$42/hour | Dec 23 |
 | Geisinger | [RN - Registered Nurse - Hospital Case Manager](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-hospital-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
 | ChristianaCare | [RN Case Manager - Weekender Day Shift](https://nursingjobs.now/jobs/christianacare/rn-case-manager-weekender-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $40 per hour | Dec 21 |
+| Providence | [Care Manager RN](https://nursingjobs.now/jobs/providence/care-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$84.50/hr | Dec 21 |
 | UnitedHealth Group | [Case Manager, RN - WellMed at Oak Cliff](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn-wellmed-at-oak-cliff?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX | $60,200 - $107,400/year | Dec 21 |
 | UnitedHealth Group | [Medical Behavioral RN Case Manager - Field](https://nursingjobs.now/jobs/unitedhealth-group/medical-behavioral-rn-case-manager-field?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $60,200 - $107,400/year | Dec 21 |
 | UnitedHealth Group | [Sr. Utilization Management Nurse RN - Field-Based](https://nursingjobs.now/jobs/unitedhealth-group/sr-utilization-management-nurse-rn-field-based?utm_source=github&utm_medium=rn-jobs-list) | Springfield and Boston, MA | $72,800 - $130,000/year | Dec 18 |
@@ -33,6 +35,7 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | UnitedHealth Group | [RN Case Manager - KENT/WASHINGTON COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-kent-washington-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WASHINGTON/SOUTH COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-washington-south-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
+| Providence | [RN Care Manager - Care Management Team](https://nursingjobs.now/jobs/providence/rn-care-manager-care-management-team?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $46.74-$72.56/hr | Nov 20 |
 | AMN Healthcare | [Registered Nurse – Case Management- Case Manager](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-case-management-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Juneau and Sitka, AK | $1,515-$3,870/wk | Dec 31 |
 | ARMStaffing | [Travel RN Case Management - New London, NH - $2459 Est. Wkly - New London, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-new-london-nh-2459-est-wkly-new-london-nh?utm_source=github&utm_medium=rn-jobs-list) | New London, NH | $2459/wk | Dec 31 |
 | Malone Healthcare | [Case Manager - RN](https://nursingjobs.now/jobs/malone-healthcare/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, Bethel and 1 more, AK |  | Dec 31 |

@@ -1,11 +1,11 @@
 ---
 title: "Psych Nurse Jobs (2027)"
-description: "29 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
+description: "31 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Psych Nurse Jobs (2027)
 
-**29 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
+**31 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,13 +15,14 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, Avondale and 2 more, AZ |  | Dec 30 |
+| Mercy | [Registered Nurse (RN) – Behavioral Health – Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 30 |
 | Providence | [RN - Psych Acute](https://nursingjobs.now/jobs/providence/rn-psych-acute?utm_source=github&utm_medium=rn-jobs-list) | Olympia, WA | $47.69-$94.06/hr | Dec 29 |
 | UnitedHealth Group | [RN Behavioral Health Psych Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-behavioral-health-psych-home-health?utm_source=github&utm_medium=rn-jobs-list) | Clinton, SC | $34.46 - $51.69 hourly | Dec 18 |
+| Providence | [RN Psych Adult](https://nursingjobs.now/jobs/providence/rn-psych-adult?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 17 |
 | UVM Health | [Registered Nurse - Inpatient Psychiatry](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-psychiatry?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 17 |
 | UnitedHealth Group | [Psych Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/psych-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Gulfport, MS | $32.65 - $48.97 hourly | Dec 11 |
 | UnitedHealth Group | [Psychiatric RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Gainesville, GA | $36.06 to $44.23 Hourly | Dec 7 |
-| LifePoint Health | [Registered Nurse (RN) - Behavioral Health (BH)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health-bh?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 20 |
+| Mercy | [Ada Behavioral Health - Registered Nurse - Full Time/Days - UP TO $15,000 SIGN ON BONUS!!](https://nursingjobs.now/jobs/mercy/ada-behavioral-health-registered-nurse-full-time-days-up-to-15-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 4 |
 | LifePoint Health | [Registered Nurse (RN) Clinic-Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Athens, TN |  | Oct 1 |
 | ARMStaffing | [Travel RN Behavioral Health - Allentown, PA - $2159 Est. Wkly - Allentown, PA](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-allentown-pa-2159-est-wkly-allentown-pa?utm_source=github&utm_medium=rn-jobs-list) | Allentown, PA | $2159.8/wk | Dec 31 |
 | ARMStaffing | [Travel RN Behavioral Health - Asheville, NC - $1693 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-asheville-nc-1693-est-wkly-asheville-nc?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC | $1693.8/wk | Dec 31 |
@@ -41,6 +42,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Cedar Rapids, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-cedar-rapids-ia?utm_source=github&utm_medium=rn-jobs-list) | Cedar Rapids, IA | $1978/wk | Dec 30 |
 | Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Westbrook, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-westbrook-me?utm_source=github&utm_medium=rn-jobs-list) | Westbrook, ME | $2,054-$2,061/wk | Dec 30 |
 | Health Advocates Network | [RN - Behavioral Health](https://nursingjobs.now/jobs/health-advocates-network/rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Camden, ME |  | Dec 30 |
+| LifePoint Health | [Registered Nurse (RN) Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Benton, White Hall and 1 more, AR |  | Dec 30 |
 | Supplemental Health Care | [Travel Psych Registered Nurse - RN - Berlin, VT](https://nursingjobs.now/jobs/supplemental-healthcare/travel-psych-registered-nurse-rn-berlin-vt?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $2154-$2366/wk | Dec 30 |
 | Talent4Health | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/talent4health/travel-rn-psychiatric?utm_source=github&utm_medium=rn-jobs-list) | Norwalk, CT | $1,661-$2,555/wk | Dec 30 |
 | Trustaff | [Travel Behavioral Health - Adolescent RN - Cedar Rapids, IA](https://nursingjobs.now/jobs/trustaff/travel-behavioral-health-adolescent-rn-cedar-rapids-ia?utm_source=github&utm_medium=rn-jobs-list) | Cedar Rapids, IA | $1,326/wk | Dec 30 |

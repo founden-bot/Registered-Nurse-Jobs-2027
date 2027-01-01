@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Hawaii (2027)"
-description: "504 open registered nurse jobs in Hawaii, at Malone Healthcare, Talent4Health, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "504 open registered nurse jobs in Hawaii, at Talent4Health, Voca Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Hawaii (2027)

@@ -1,11 +1,11 @@
 ---
 title: "NICU Nurse Jobs (2027)"
-description: "33 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
+description: "35 open jobs whose title says NICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # NICU Nurse Jobs (2027)
 
-**33 open jobs whose title names this work, in 28 states. Updated Dec 31, 2026.**
+**35 open jobs whose title names this work, in 30 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,13 +15,15 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Providence | [RN - NICU](https://nursingjobs.now/jobs/providence/rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Spokane and Richland, WA | $36.08-$84.68/hr | Dec 30 |
+| Providence | [RN - NICU](https://nursingjobs.now/jobs/providence/rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $36.08-$84.68/hr | Dec 30 |
 | Ochsner Health | [NICU RN - FT days](https://nursingjobs.now/jobs/ochsner-health/nicu-rn-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Slidell, LA |  | Dec 29 |
 | Geisinger | [RN - Registered Nurse Per Diem - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-per-diem-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 28 |
+| Providence | [RN - NICU FT Night](https://nursingjobs.now/jobs/providence/rn-nicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Apple Valley, CA | $56.34-$85.55/hr | Dec 22 |
 | Ochsner Health | [RN - NICU - Ochsner Baptist - FT - Nights](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 21 |
 | UVM Health | [Registered Nurse - NICU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 21 |
 | Geisinger | [RN - Registered Nurse - NEW NICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-new-nicu?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 16 |
 | Providence | [RN - Experienced Level III/IV NICU](https://nursingjobs.now/jobs/providence/rn-experienced-level-iii-iv-nicu?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 14 |
+| Mercy | [Registered Nurse Clinical Coordinator - NICU (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-clinical-coordinator-nicu-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 4 |
 | Hospital Sisters Health System | [Registered Nurse (RN) NICU](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nicu?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 2 |
 | Ochsner Health | [RN - NICU - Ochsner Baptist - FT](https://nursingjobs.now/jobs/ochsner-health/rn-nicu-ochsner-baptist-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Nov 17 |
 | Ochsner Health | [Registered Nurse (RN) - NICU - OMC Baton Rouge - Full Time, Nights (7P-7A)](https://nursingjobs.now/jobs/ochsner-health/registered-nurse-rn-nicu-omc-baton-rouge-full-time-nights-7p-7a?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA |  | Oct 28 |

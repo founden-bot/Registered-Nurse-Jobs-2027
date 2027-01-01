@@ -1,11 +1,11 @@
 ---
 title: "Cath Lab Nurse Jobs (2027)"
-description: "48 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "51 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Cath Lab Nurse Jobs (2027)
 
-**48 open jobs whose title names this work, in 31 states and Washington, DC. Updated Dec 31, 2026.**
+**51 open jobs whose title names this work, in 34 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,11 +17,14 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 |---|---|---|---|---|
 | ChristianaCare | [Registered Nurse (RN) / Vascular/Neuro Interventional Radiology Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-vascular-neuro-interventional-radiology-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 30 |
 | Geisinger | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Lewistown, PA |  | Dec 30 |
+| Mercy | [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Providence | [RN - Cath Lab Full Time Day](https://nursingjobs.now/jobs/providence/rn-cath-lab-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 24 |
 | UVM Health | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/uvm-health/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Interventional Radiology](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 10 |
 | IU Health | [Registered Nurse- Cardiac Cath Lab](https://nursingjobs.now/jobs/iu-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 10 |
+| Mercy | [RN - Interventional Radiology - PRN](https://nursingjobs.now/jobs/mercy/rn-interventional-radiology-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 10 |
 | ThedaCare | [RN - Cath Lab - Day Shift](https://nursingjobs.now/jobs/thedacare/rn-cath-lab-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Dec 4 |
-| Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
+| Mercy | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
 | Providence | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/providence/rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 19 |
 | Providence | [RN - Interventional Neurology](https://nursingjobs.now/jobs/providence/rn-interventional-neurology?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 19 |
 | ARMStaffing | [Travel RN Cardiac Cath Lab - Auburn, NY - $3244 Est. Wkly - Auburn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-auburn-ny-3244-est-wkly-auburn-ny?utm_source=github&utm_medium=rn-jobs-list) | Auburn, NY | $3244/wk | Dec 31 |

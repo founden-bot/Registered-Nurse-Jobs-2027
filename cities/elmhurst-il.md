@@ -14,7 +14,7 @@ description: "5 open registered nurse jobs in Elmhurst, Illinois, with the pay e
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Endeavor Health | [Registered Nurse-Emergency Department-Night](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-emergency-department-night?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Dec 14 |
-| Endeavor Health | [Registered Nurse - OR - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-or-days?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Nov 23 |
 | Endeavor Health | [RN - Critical Care (PCCU) - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-critical-care-pccu-nights?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Nov 11 |
 | Endeavor Health | [Registered Nurse - CV - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cv-days?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Nov 11 |
 | Endeavor Health | [RN - ICU Transition Program (PCCU) - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-transition-program-pccu-nights?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Nov 9 |
+| Endeavor Health | [Registered Nurse - Surgical/Oncology - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-surgical-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | $37.25 - $57.74/hour | Oct 19 |

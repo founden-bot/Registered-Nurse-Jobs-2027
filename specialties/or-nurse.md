@@ -1,11 +1,11 @@
 ---
 title: "OR Nurse Jobs (2027)"
-description: "90 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "89 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # OR Nurse Jobs (2027)
 
-**90 open jobs whose title names this work, in 46 states and Washington, DC. Updated Dec 31, 2026.**
+**89 open jobs whose title names this work, in 46 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,38 +16,37 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | ChristianaCare | [OR Registered Nurse (RN) –Newark Every Other Weekend Overnight](https://nursingjobs.now/jobs/christianacare/or-registered-nurse-rn-newark-every-other-weekend-overnight?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 30 |
-| IU Health | [Registered Nurse - Riley OR - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| IU Health | [Registered Nurse - Riley OR - FT Special Weekend Option](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-special-weekend-option?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| Mercy | [Registered Nurse - Operating Room - Days](https://nursingjobs.now/jobs/mercy/registered-nurse-operating-room-days?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 30 |
 | Providence | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$94.06/hr | Dec 30 |
 | Providence | [RN - Surgery Services CVOR](https://nursingjobs.now/jobs/providence/rn-surgery-services-cvor?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $51.55-$105.5/hr | Dec 30 |
+| Mercy | [RN - Cardiovascular OR Full Time Days $10,000 SOB](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-full-time-days-10-000-sob?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Providence | [RN - CVOR](https://nursingjobs.now/jobs/providence/rn-cvor?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 29 |
+| Providence | [RN - Operating Room - Full Time](https://nursingjobs.now/jobs/providence/rn-operating-room-full-time?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles and Apple Valley, CA | $52.47-$85.55/hr | Dec 28 |
 | IU Health | [Registered Nurse- Operating Room](https://nursingjobs.now/jobs/iu-health/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, Indianapolis and 2 more, IN |  | Dec 21 |
 | Springfield Clinic | [ASC Registered Nurse - OR (Sign-on Bonus available)](https://nursingjobs.now/jobs/springfield-clinic/asc-registered-nurse-or-sign-on-bonus-available?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $35.87-$53.82/hr | Dec 21 |
 | UnitedHealth Group | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $29 - $52 per hour | Dec 21 |
 | The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - OR Circulator](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
-| LifePoint Health | [Registered Nurse (RN), Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Wilson and Clyde, NC |  | Dec 19 |
 | Providence | [RN - Operating Room 0.9 Night](https://nursingjobs.now/jobs/providence/rn-operating-room-0-9-night?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 18 |
 | Hospital Sisters Health System | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | Springfield and Effingham, IL | $34-$55.50/hr | Dec 17 |
 | ThedaCare | [Registered Nurse (RN) - Inpatient Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-inpatient-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Dec 17 |
 | Geisinger | [RN - Registered Nurse - Operating Room](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lewistown, PA |  | Dec 16 |
 | ChristianaCare | [Registered Nurse (RN) Operating Room Float Pool](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-operating-room-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 11 |
 | ChristianaCare | [Registered Nurse (RN) Per Diem 60 Operating Room](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-per-diem-60-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $54.00 hourly | Dec 11 |
-| LifePoint Health | [Registered Nurse (RN) - Surgery (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-or?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 3 |
+| Mercy | [RN Circulator - Registered Nurse - Main Operating Room](https://nursingjobs.now/jobs/mercy/rn-circulator-registered-nurse-main-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 11 |
 | ThedaCare | [Registered Nurse (RN) - Trauma/Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-trauma-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Dec 1 |
 | ThedaCare | [Registered Nurse (RN) - Trauma/Surgical Services (Every Weekend Program)](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-trauma-surgical-services-every-weekend-program?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Dec 1 |
-| LifePoint Health | [Registered Nurse (RN) Operating Room (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-or?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
-| LifePoint Health | [Registered Nurse (RN) Operating Room Circulator (OR)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-circulator-or?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
-| Endeavor Health | [Registered Nurse - OR - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-or-days?utm_source=github&utm_medium=rn-jobs-list) | Naperville, Elmhurst and 2 more, IL | $37.25 - $57.74/hour | Nov 23 |
 | VCU Health | [Registered Nurse (RN) - Pediatric Operating Room - Rotating](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-pediatric-operating-room-rotating?utm_source=github&utm_medium=rn-jobs-list) | Richmond, VA |  | Nov 20 |
 | ThedaCare | [Registered Nurse (RN) - Surgical Services](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-surgical-services?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Nov 18 |
-| LifePoint Health | [Registered Nurse (RN) Operating Room (OR) Neurosurgery Coordinator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-or-neurosurgery-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 17 |
 | Endeavor Health | [Registered Nurse - OR - Days/Evenings](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-or-days-evenings?utm_source=github&utm_medium=rn-jobs-list) | Naperville and Chicago, IL | $37.25 - $57.74/hour | Nov 16 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Perioperative - Adults / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-perioperative-adults-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Perioperative - Pediatrics / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-perioperative-pediatrics-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
-| LifePoint Health | [Registered Nurse - RN - Operating Room - Surgery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-operating-room-surgery?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 13 |
+| Endeavor Health | [Registered Nurse CVOR - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cvor-days?utm_source=github&utm_medium=rn-jobs-list) | Naperville, IL | $37.25 - $57.74/hour | Nov 1 |
+| Providence | [RN - Operating Room - Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-operating-room-per-diem-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $42.64-$63.95/hr | Oct 28 |
 | Central Vermont Medical Center | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Oct 7 |
 | MUSC Health | [RN Periop-Procedural Team Coordinator I or II - Main Operating Room GYN and Robotics](https://nursingjobs.now/jobs/musc-health/rn-periop-procedural-team-coordinator-i-or-ii-main-operating-room-gyn-and-robotics?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Sep 2 |
 | UVM Health | [Registered Nurse - Operating Room](https://nursingjobs.now/jobs/uvm-health/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $39.42 - $64.62/hour | Aug 26 |
-| LifePoint Health | [Registered Nurse - RN - Surgery - Operating Room](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-surgery-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Aug 24 |
 | UVM Health | [Registered Nurse - Operating Room - Outpatient Surgery](https://nursingjobs.now/jobs/uvm-health/registered-nurse-operating-room-outpatient-surgery?utm_source=github&utm_medium=rn-jobs-list) | Colchester, VT | $39.42 - $64.62/hour | Aug 7 |
 | University Health System - San Antonio | [Registered Nurse First Assistant (RNFA)](https://nursingjobs.now/jobs/university-health-system-san-antonio/registered-nurse-first-assistant-rnfa?utm_source=github&utm_medium=rn-jobs-list) | San Antonio, TX | $48-$72/hr | Apr 28 |
 | ARMStaffing | [Travel RN CVOR - Lansing, MI - $2859 Est. Wkly - Lansing, MI](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvor-lansing-mi-2859-est-wkly-lansing-mi?utm_source=github&utm_medium=rn-jobs-list) | Lansing, MI | $2859/wk | Dec 31 |

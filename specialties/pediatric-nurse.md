@@ -1,11 +1,11 @@
 ---
 title: "Peds Nurse Jobs (2027)"
-description: "41 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "47 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Peds Nurse Jobs (2027)
 
-**41 open jobs whose title names this work, in 24 states. Updated Dec 31, 2026.**
+**47 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,11 +15,13 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| BAYADA Home Health Care | [RN - Pediatric Nurse](https://nursingjobs.now/jobs/bayada/rn-pediatric-nurse?utm_source=github&utm_medium=rn-jobs-list) | Sewell, NJ |  | Dec 30 |
+| BAYADA Home Health Care | [Registered Nurse, RN - Adult/Pediatrics](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-adult-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Vineland, NJ | $34-42/hour | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric?utm_source=github&utm_medium=rn-jobs-list) | Moscow, ID | $50 per hour | Dec 30 |
 | Maxim Healthcare Services | [Pediatric Registered Nurse (RN) - Bridgton - $39 -](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse-rn-bridgton-39?utm_source=github&utm_medium=rn-jobs-list) | Bridgton, ME |  | Dec 29 |
 | Maxim Healthcare Services | [Pediatric Registered Nurse (RN) - Kittery- $39 - $](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse-rn-kittery-39?utm_source=github&utm_medium=rn-jobs-list) | Kittery, ME |  | Dec 29 |
 | Maxim Healthcare Services | [Pediatric Registered Nurse (RN) - South Portland -](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse-rn-south-portland?utm_source=github&utm_medium=rn-jobs-list) | South Portland, ME |  | Dec 29 |
-| LifePoint Health | [Registered Nurse (RN) - Women's Services Mother/Baby/Peds](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-women-s-services-mother-baby-peds?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Dec 23 |
+| Mercy | [RN - Children's Neurology](https://nursingjobs.now/jobs/mercy/rn-children-s-neurology?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |
 | Maxim Healthcare Services | [Pediatric Nights RN](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nights-rn?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, AZ | $38 - $40 per hour | Dec 23 |
 | Maxim Healthcare Services | [RN - Pediatric Dayshift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-dayshift?utm_source=github&utm_medium=rn-jobs-list) | Findlay, OH | $30-$35/hour | Dec 23 |
 | Maxim Healthcare Services | [Little Patients, BIG Impact! Pediatric Evening Nurse / RN/LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/little-patients-big-impact-pediatric-evening-nurse-rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI |  | Dec 22 |
@@ -33,6 +35,8 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Maxim Healthcare Services | [RN Peds Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-peds-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Lawrenceburg, KY | $30 - $33 per hour | Dec 18 |
 | Maxim Healthcare Services | [RN - Pediatric - 1.1 Care](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-1-1-care?utm_source=github&utm_medium=rn-jobs-list) | Brazil, Tell City and 1 more, IN | $35-$45/hr | Dec 17 |
 | Maxim Healthcare Services | [RN - Pediatric Care](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-care?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN | $37 - $39 / per hour | Dec 15 |
+| BAYADA Home Health Care | [Registered Nurse (RN) - Pediatric Float Pool](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-pediatric-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Mount Laurel Township, NJ | $45-$50 per hour | Dec 10 |
+| BAYADA Home Health Care | [Weekend Program for Pediatrics- Registered Nurse (RN)](https://nursingjobs.now/jobs/bayada/weekend-program-for-pediatrics-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Marlton, NJ | $45.00 per hour | Dec 10 |
 | Maxim Healthcare Services | [Pediatric RN Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-weekends?utm_source=github&utm_medium=rn-jobs-list) | Sunnyvale, CA | $40 - $45 / per hour | Dec 10 |
 | Maxim Healthcare Services | [RN 1x1 Skilled Nursing - Pediatrics](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1x1-skilled-nursing-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Harrodsburg, KY | $29/hr | Dec 10 |
 | BAYADA Home Health Care | [RN - Pediatrics - Days and Overnights](https://nursingjobs.now/jobs/bayada/rn-pediatrics-days-and-overnights?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $41-$43/hour | Dec 8 |
@@ -40,14 +44,16 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Maxim Healthcare Services | [Pediatric RN Chicago](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-chicago?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $40/hour | Dec 7 |
 | Maxim Healthcare Services | [Pediatric Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Rockford, IL | $35 - $38 / HR | Dec 5 |
 | Maxim Healthcare Services | [RN Peds- 1,550 Weekly](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-peds-1-550-weekly?utm_source=github&utm_medium=rn-jobs-list) | Melbourne, FL | $30-$32/hr | Dec 4 |
+| BAYADA Home Health Care | [RN - Pediatric PDN Visits](https://nursingjobs.now/jobs/bayada/rn-pediatric-pdn-visits?utm_source=github&utm_medium=rn-jobs-list) | Edison Township and West Orange Township, NJ |  | Dec 3 |
 | Maxim Healthcare Services | [Pediatric RN - Private Duty Nursing - Colonial Beach](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-rn-private-duty-nursing-colonial-beach?utm_source=github&utm_medium=rn-jobs-list) | Colonial Beach, VA | $43 - $45 / per hour | Dec 3 |
 | Maxim Healthcare Services | [RN- Pediatric Nurse Night Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-nurse-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Salt Lake City, UT |  | Dec 3 |
 | RWJBarnabas Health | [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 1 |
 | BAYADA Home Health Care | [RN – Private Duty Pediatric Care](https://nursingjobs.now/jobs/bayada/rn-private-duty-pediatric-care?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $39-$43/hr | Nov 25 |
 | UVM Health | [Registered Nurse - Inpatient Pediatrics](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Nov 21 |
-| BAYADA Home Health Care | [Registered Nurse (RN) Pediatric Weekend Trach and Vent](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-pediatric-weekend-trach-and-vent?utm_source=github&utm_medium=rn-jobs-list) | Mount Laurel Township, NJ | $45.00 per hour | Nov 19 |
-| BAYADA Home Health Care | [Registered Nurse (RN) for Pediatric In Home Nursing Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-rn-for-pediatric-in-home-nursing-visits?utm_source=github&utm_medium=rn-jobs-list) | Toms River Township, NJ |  | Nov 17 |
-| BAYADA Home Health Care | [Pediatric Trach and Vent Registered Nurse (RN)](https://nursingjobs.now/jobs/bayada/pediatric-trach-and-vent-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Edison Township, NJ | up to $39/hr | Oct 29 |
+| BAYADA Home Health Care | [RN STAT Pediatric Nursing Team](https://nursingjobs.now/jobs/bayada/rn-stat-pediatric-nursing-team?utm_source=github&utm_medium=rn-jobs-list) | Mount Laurel Township, NJ | $45-$50 per hour | Nov 19 |
+| Care Options for Kids | [Pediatric Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Killeen, Grand Prairie and 23 more, TX |  | Nov 5 |
+| Care Options for Kids | [Pediatric Registered Nurse (RN) - $1000 Bonus (Nights)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn-1000-bonus-nights?utm_source=github&utm_medium=rn-jobs-list) | El Paso, TX | $30.00 - $37.00 / hour | Nov 5 |
+| Care Options for Kids | [RN / LPN - Pediatric Registered Nurse / Pediatric Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/rn-lpn-pediatric-registered-nurse-pediatric-licensed-practical-nurse?utm_source=github&utm_medium=rn-jobs-list) | Allendale, NJ | $85280.00 - $87360.00 / year | Nov 5 |
 | American Traveler | [Travel RN - Pediatrics - Oklahoma City, OK](https://nursingjobs.now/jobs/american-traveler/travel-rn-pediatrics-oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK | $2,415-$2,559/wk | Dec 31 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Seattle, WA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-seattle-wa?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $1,838-$2,148/wk | Dec 31 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Westminster, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-westminster-md?utm_source=github&utm_medium=rn-jobs-list) | Westminster, MD | $1979.49/wk | Dec 31 |

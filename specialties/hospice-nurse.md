@@ -1,11 +1,11 @@
 ---
 title: "Hospice Nurse Jobs (2027)"
-description: "71 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
+description: "64 open jobs whose title says Hospice nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Hospice Nurse Jobs (2027)
 
-**71 open jobs whose title names this work, in 34 states. Updated Dec 31, 2026.**
+**64 open jobs whose title names this work, in 34 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,16 +15,12 @@ Every open job by city area, with pay and employers: [Tampa-St. Petersburg, FL](
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Residential Home Health and Hospice | [Hospice After Hours RN, $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-after-hours-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Lisle, IL |  | Dec 30 |
 | UnitedHealth Group | [Hospice RN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn?utm_source=github&utm_medium=rn-jobs-list) | Baton Rouge, LA | $71,640-$113,430/yr | Dec 30 |
 | UnitedHealth Group | [RN Hospice Nurse PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NJ | $36.35-$63.15/hr | Dec 30 |
 | UnitedHealth Group | [Hospice RN Case Manager- Weekend On-Call- Sacramento, CA](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-weekend-on-call-sacramento-ca?utm_source=github&utm_medium=rn-jobs-list) | Sacramento, CA | $60.00 to $65.00 per hour | Dec 29 |
 | UnitedHealth Group | [RN Hospice Admission Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admission-nurse?utm_source=github&utm_medium=rn-jobs-list) | East Hartford, CT | $87,560 - $131,340/year | Dec 29 |
 | UnitedHealth Group | [RN Hospice Case Manager / East Polk County](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager-east-polk-county?utm_source=github&utm_medium=rn-jobs-list) | Davenport, FL | $83,000 - $87,000/year | Dec 29 |
-| Providence | [Hospice RN - Hospice](https://nursingjobs.now/jobs/providence/hospice-rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Spokane Valley, WA | $39.67-$61.58/hr | Dec 28 |
 | UnitedHealth Group | [Hospice Registered Nurse - RN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Jackson, Laurel and 2 more, MS | $71,640 - $107,460/year | Dec 28 |
-| Residential Home Health and Hospice | [Hospice Admissions RN $9,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-admissions-rn-9-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Northbrook and Lisle, IL |  | Dec 24 |
-| Residential Home Health and Hospice | [Hospice RN, $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Shiloh and Franklin Park, IL |  | Dec 24 |
 | UnitedHealth Group | [Hospice RN - Fayetteville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-fayetteville-nc-full-time?utm_source=github&utm_medium=rn-jobs-list) | Fayetteville, NC | $79,000 - $84,000/year | Dec 23 |
 | UnitedHealth Group | [RN Hospice PRN](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-prn?utm_source=github&utm_medium=rn-jobs-list) | Tulsa, OK | $75,620 - $113,430/year | Dec 23 |
 | UnitedHealth Group | [Hospice RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 22 |
@@ -34,7 +30,6 @@ Every open job by city area, with pay and employers: [Tampa-St. Petersburg, FL](
 | UnitedHealth Group | [RN Hospice Admissions Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admissions-nurse?utm_source=github&utm_medium=rn-jobs-list) | East Hartford, CT | $87,560 - $131,340/year | Dec 22 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscaloosa, AL | $71,640-$125,370/yr | Dec 21 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscumbia, AL |  | Dec 20 |
-| Residential Home Health and Hospice | [Hospice RN, Weekends $9,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-rn-weekends-9-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Lisle, IL |  | Dec 18 |
 | UnitedHealth Group | [Hospice RN Admissions](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-admissions?utm_source=github&utm_medium=rn-jobs-list) | Greenville, NC | $75,620 - $113,430/year | Dec 18 |
 | UnitedHealth Group | [Hospice RN Case Manager - Asheville, NC - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-asheville-nc-full-time?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC | $71,640 - $107,460/year | Dec 18 |
 | UnitedHealth Group | [Hospice Registered Nurse-PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Bolivia, NC | $21.70-$53.15/hr | Dec 18 |
@@ -60,7 +55,6 @@ Every open job by city area, with pay and employers: [Tampa-St. Petersburg, FL](
 | UnitedHealth Group | [RN Case Manager Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-newark-de?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $90,000 - $100,000/year | Dec 9 |
 | UnitedHealth Group | [RN- Mederi Caretenders Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-mederi-caretenders-hospice?utm_source=github&utm_medium=rn-jobs-list) | Merritt Island, FL | $75,624 - $93,191/year | Dec 9 |
 | UnitedHealth Group | [Hospice RN - Wytheville, VA - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-wytheville-va-full-time?utm_source=github&utm_medium=rn-jobs-list) | Wytheville, VA | $71,640 - $107,460/year | Dec 8 |
-| Residential Home Health and Hospice | [Hospice Registered Nurse, RN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-registered-nurse-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Shelby Township, Traverse City and 1 more, MI |  | Dec 7 |
 | UnitedHealth Group | [RN Hospice Registered Nurse Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-registered-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Bedford, NH | $83,580 - $125,370/year | Dec 7 |
 | UnitedHealth Group | [Registered Nurse - Hospice](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice?utm_source=github&utm_medium=rn-jobs-list) | Clarksville, TN |  | Dec 4 |
 | UnitedHealth Group | [Registered Nurse - Hospice - Weekends](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-hospice-weekends?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $83,580 - $125,370/year | Dec 4 |
@@ -72,7 +66,6 @@ Every open job by city area, with pay and employers: [Tampa-St. Petersburg, FL](
 | UnitedHealth Group | [RN Hospice Case Manager Float / Clermont](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager-float-clermont?utm_source=github&utm_medium=rn-jobs-list) | Minneola, FL | $82,000 - $86,000/year | Dec 1 |
 | UnitedHealth Group | [Afterhours Registered Nurse- Hospice 7on/7off schedule](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-registered-nurse-hospice-7on-7off-schedule?utm_source=github&utm_medium=rn-jobs-list) | Shreveport, LA | $70,832 - $106,248/year | Nov 30 |
 | UnitedHealth Group | [RN Hospice $5,000 Sign on Bonus](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-5-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Fort Worth, TX | $79,600 - $119,400/year | Nov 25 |
-| Residential Home Health and Hospice | [Hospice Registered Nurse, RN](https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Lisle, IL |  | Aug 5 |
 | Addus HomeCare | [Hospice RN Case Manager](https://nursingjobs.now/jobs/addus-homecare/hospice-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Deerfield, IL |  | Dec 31 |
 | Adventist Health | [RN, Care Manager, Hospice, Part Time](https://nursingjobs.now/jobs/adventist-health/rn-care-manager-hospice-part-time?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $43.98-$65.91/hr | Dec 31 |
 | Compassus | [Hospice Admissions Registered Nurse](https://nursingjobs.now/jobs/compassus/hospice-admissions-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Wichita, KS |  | Dec 31 |

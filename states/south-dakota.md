@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "835 open registered nurse jobs in South Dakota, at Malone Healthcare, Prime Time Healthcare, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in South Dakota, at TGL MedStaff, Voca Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
@@ -19,20 +19,17 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 20 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
 
-By city: [Rapid City](../cities/rapid-city-sd.md) (26), [Sioux Falls](../cities/sioux-falls-sd.md) (15)
+By city: [Rapid City](../cities/rapid-city-sd.md) (26), [Sioux Falls](../cities/sioux-falls-sd.md) (12)
 
 Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (317), [Rapid City, SD](https://nursingjobs.now/occupations/registered-nurse/in/rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) (293), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (112).
 
-**835 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.00 and $41.25, with $40.00 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
+**835 open in South Dakota. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $38.00 and $41.25, with $40.00 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-dakota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights?utm_source=github&utm_medium=rn-jobs-list) | Reliance, SD |  | Dec 30 |
 | Avera Health | [Registered Nurse Coordinator (RN) / Med Surg Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-coordinator-rn-med-surg-unit?utm_source=github&utm_medium=rn-jobs-list) | Gettysburg, SD | $35.00 - $52.50/hour | Dec 17 |
-| Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
-| Sanford Health | [RN - Medical Cardiopulmonary & Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Oct 30 |
 | Monument Health | [Inpatient RN - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/inpatient-rn-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $35.00 - $43.75/hour | Oct 1 |
-| Sanford Health | [RN - Registered Nurse - Orthopedics & Neurology - Rotating](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-orthopedics-neurology-rotating?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Aug 25 |
 | Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2095.76-$2342.32/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN NICU - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-nicu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2050.2-$2291.4/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN PICU - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-picu-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $2323.56-$2596.92/wk | Dec 31 |

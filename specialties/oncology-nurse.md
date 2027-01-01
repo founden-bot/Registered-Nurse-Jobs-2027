@@ -1,11 +1,11 @@
 ---
 title: "Oncology Nurse Jobs (2027)"
-description: "29 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+description: "33 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Oncology Nurse Jobs (2027)
 
-**29 open jobs whose title names this work, in 23 states and Washington, DC. Updated Dec 31, 2026.**
+**33 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,9 +17,12 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 |---|---|---|---|---|
 | ChristianaCare | [Registered Nurse (RN) - Oncology - Night Shift - Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-oncology-night-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 30 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Care Lane Cancer Treatment Center](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-care-lane-cancer-treatment-center?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $36.50 to $62.74 per hour | Dec 30 |
-| Providence | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Spokane and Seattle, WA | $42.72-$93.51/hr | Dec 30 |
+| Providence | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $42.72-$93.51/hr | Dec 30 |
+| Providence | [RN - Surgical Oncology](https://nursingjobs.now/jobs/providence/rn-surgical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 30 |
 | IU Health | [Registered Nurse - Radiation Oncology - Ambulatory - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 29 |
+| Mercy | [Registered Nurse- Oncology Neuro- Nights- Full-Time (New Grads Welcome To Apply)](https://nursingjobs.now/jobs/mercy/registered-nurse-oncology-neuro-nights-full-time-new-grads-welcome-to-apply?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 28 |
 | Dana-Farber Cancer Institute | [Registered Nurse (RN), Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Cambridge and Boston, MA | $44.14 - $109.51/hour | Dec 23 |
+| Providence | [RN - Oncology - FT Night](https://nursingjobs.now/jobs/providence/rn-oncology-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Mission Viejo, CA | $54.05-$87.29/hr | Dec 22 |
 | UVM Health | [Registered Nurse - Inpatient Hematology/Oncology](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-hematology-oncology?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |
 | Dana-Farber Cancer Institute | [Registered Nurse (RN) Inpatient Oncology Float Pool](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Boston and Cambridge, MA | $44.14 - $109.51/hour | Dec 16 |
 | Dana-Farber Cancer Institute | [Registered Nurse Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Boston, MA | $44.14 - $109.51/hour | Nov 20 |
@@ -27,6 +30,7 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Hospital Sisters Health System | [Neurology, Oncology, & Surgical Registered Nurse RN](https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-oncology-surgical-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Endeavor Health | [Clinical Nurse Coordinator-Oncology-Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $45.21 - $70.08/hour | Nov 9 |
 | RWJBarnabas Health | [Registered Nurse (RN) Cancer Ctr - Office Practice](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-cancer-ctr-office-practice?utm_source=github&utm_medium=rn-jobs-list) | Livingston Township, NJ | $47.85-$76.27/hr | Oct 30 |
+| Endeavor Health | [Registered Nurse - Surgical/Oncology - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-surgical-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst, IL | $37.25 - $57.74/hour | Oct 19 |
 | Cone Health | [RN Inpatient Oncology - FT nights $8k sign-on](https://nursingjobs.now/jobs/cone-health/rn-inpatient-oncology-ft-nights-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Sep 15 |
 | ARMStaffing | [Travel RN Oncology - Hurricane, WV - $2059 Est. Wkly - Hurricane, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-hurricane-wv-2059-est-wkly-hurricane-wv?utm_source=github&utm_medium=rn-jobs-list) | Hurricane, WV | $2059/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-atlanta-ga?utm_source=github&utm_medium=rn-jobs-list) | Atlanta, GA | $1,458-$2,319/wk | Dec 31 |

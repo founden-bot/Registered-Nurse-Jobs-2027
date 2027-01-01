@@ -1,11 +1,11 @@
 ---
 title: "L&D Nurse Jobs (2027)"
-description: "53 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
+description: "54 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # L&D Nurse Jobs (2027)
 
-**53 open jobs whose title names this work, in 45 states. Updated Dec 31, 2026.**
+**54 open jobs whose title names this work, in 45 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,14 +16,15 @@ Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](htt
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $38.09-$93.51/hr | Dec 31 |
-| LifePoint Health | [Registered Nurse (RN) Labor & Delivery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 30 |
-| The University of Kansas Health System | [Clinical Nurse (RN) - Labor & Delivery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/clinical-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| Mercy | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
+| Providence | [RN - Labor and Delivery- Full Time - Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, Burbank and 1 more, CA | $56.50-$90.33/hr | Dec 29 |
+| Mercy | [RN – Family Birthplace (Labor & Delivery) – Nights / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/rn-family-birthplace-labor-delivery-nights-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 23 |
 | Geisinger | [RN - Registered Nurse Part- Time - Childbirth Center](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-part-time-childbirth-center?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 18 |
 | UVM Health | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/uvm-health/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 3 |
 | Endeavor Health | [RN- Labor and Delivery - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-labor-and-delivery-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $37.25 - $57.74/hour | Nov 30 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Obstetrics/Snuggery](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-obstetrics-snuggery?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Nov 25 |
+| Mercy | [RN Labor & Delivery](https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 17 |
 | Springfield Clinic | [RN/LPN - OB 1st](https://nursingjobs.now/jobs/springfield-clinic/rn-lpn-ob-1st?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $30.76-$46.14/hr | Nov 13 |
-| LifePoint Health | [Registered Nurse - RN - L&D - WCS](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-l-d-wcs?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 12 |
 | Cone Health | [Women's and Children's L&D Float Registered Nurse - 8,000 Sign On Bonus](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse-8-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Aug 12 |
 | Cone Health | [Women's and Children's L&D Float Registered Nurse](https://nursingjobs.now/jobs/cone-health/women-s-and-children-s-l-d-float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | May 11 |
 | ARMStaffing | [Travel RN L&D - Denver, CO - $1966 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-denver-co-1966-est-wkly-denver-co?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $1966.8/wk | Dec 31 |

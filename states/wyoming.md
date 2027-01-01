@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wyoming (2027)"
-description: "294 open registered nurse jobs in Wyoming, at Health Advocates Network, Malone Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "294 open registered nurse jobs in Wyoming, at Health Advocates Network, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wyoming (2027)

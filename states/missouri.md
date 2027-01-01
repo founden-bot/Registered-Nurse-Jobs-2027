@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Missouri (2027)"
-description: "3,576 open registered nurse jobs in Missouri, at The University of Kansas Health System, Maxim Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "3,576 open registered nurse jobs in Missouri, at Mercy, The University of Kansas Health System, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missouri (2027)
@@ -19,16 +19,47 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MO&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 92 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MO&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 14 contracts
 
-By city: [Springfield](../cities/springfield-mo.md) (11), [St. Louis](../cities/st-louis-mo.md) (11), [Liberty](../cities/liberty-mo.md) (9), [Kansas City](../cities/kansas-city-mo.md) (6)
+By city: [St. Louis](../cities/st-louis-mo.md) (25), [Springfield](../cities/springfield-mo.md) (16), [Liberty](../cities/liberty-mo.md) (9), [Kansas City](../cities/kansas-city-mo.md) (6), [Festus](../cities/festus-mo.md) (5)
 
 Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list) (1,612), [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,224), [Springfield, MO](https://nursingjobs.now/occupations/registered-nurse/in/springfield-mo?utm_source=github&utm_medium=rn-jobs-list) (434), [Columbia, MO](https://nursingjobs.now/occupations/registered-nurse/in/columbia-mo?utm_source=github&utm_medium=rn-jobs-list) (355), [Cape Girardeau, MO](https://nursingjobs.now/occupations/registered-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=rn-jobs-list) (159), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (103), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (69), [Jefferson City, MO](https://nursingjobs.now/occupations/registered-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=rn-jobs-list) (68).
 
-**3,576 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 57 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**3,576 open in Missouri. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 87 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 31 |
+| Mercy | [Clinical Nurse Educator - Mercy South](https://nursingjobs.now/jobs/mercy/clinical-nurse-educator-mercy-south?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Device RN](https://nursingjobs.now/jobs/mercy/device-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
+| Mercy | [Primary Care RN or LPN - Mercy Clinic Sunset, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-sunset-float?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Registered Nurse - Operating Room - Days](https://nursingjobs.now/jobs/mercy/registered-nurse-operating-room-days?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 30 |
+| Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
+| Mercy | [RN (Acute Rehab) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-acute-rehab-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
+| Mercy | [RN - Center for Performance Medicine](https://nursingjobs.now/jobs/mercy/rn-center-for-performance-medicine?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [RN - Center for Performance Medicine Part-time](https://nursingjobs.now/jobs/mercy/rn-center-for-performance-medicine-part-time?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [RN- Clinical Supervisor 7D Med Tele, Full Time Nights](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-7d-med-tele-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
+| Mercy | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
+| Mercy | [RN/GN - Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
+| Mercy | [RN- Neuro Stepdown- PT Days](https://nursingjobs.now/jobs/mercy/rn-neuro-stepdown-pt-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [RN-Weekend 7D Medical Telemetry Full Time Nights](https://nursingjobs.now/jobs/mercy/rn-weekend-7d-medical-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
+| Mercy | [RN WEO- Med Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-weo-med-stepdown-ft-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
+| Mercy | [Registered Nurse - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/registered-nurse-emergency-dept-ft?utm_source=github&utm_medium=rn-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
+| Mercy | [Registered Nurse (Non-Exempt) (11011N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-11011n?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Mercy | [Registered Nurse, RN, PT, Day](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pt-day?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Mercy | [RN 7A part time](https://nursingjobs.now/jobs/mercy/rn-7a-part-time?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 29 |
+| Mercy | [RN - Cardiovascular OR Full Time Days $10,000 SOB](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-full-time-days-10-000-sob?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
+| Mercy | [RN or Graduate Nurse Resident - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/rn-or-graduate-nurse-resident-emergency-dept-ft?utm_source=github&utm_medium=rn-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
+| Mercy | [Registered Nurse - Full Time Nights Aurora ER](https://nursingjobs.now/jobs/mercy/registered-nurse-full-time-nights-aurora-er?utm_source=github&utm_medium=rn-jobs-list) | Aurora, MO |  | Dec 28 |
+| Mercy | [RN - Children's Neurology](https://nursingjobs.now/jobs/mercy/rn-children-s-neurology?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |
+| Mercy | [RN - Pre-OP/Post-OP - PRN - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-pre-op-post-op-prn-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 28 |
+| Mercy | [RN - Regional Float Pool - Full Time - Nights - Mercy St Louis and Surrounding Communities](https://nursingjobs.now/jobs/mercy/rn-regional-float-pool-full-time-nights-mercy-st-louis-and-surrounding-communities?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |
 | Maxim Healthcare Services | [RN - Homecare - Day Shift - $35 - $40 / Per Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-day-shift-35-40-per-hour?utm_source=github&utm_medium=rn-jobs-list) | Wentzville, MO | $35 - $40 / Per Hour | Dec 24 |
+| Mercy | [Nurse (Neuro) - Full time/Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/nurse-neuro-full-time-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 23 |
+| Mercy | [Registered Nurse - FT/Days - Med Surg - Mercy Perry](https://nursingjobs.now/jobs/mercy/registered-nurse-ft-days-med-surg-mercy-perry?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 23 |
+| Mercy | [RN - Co-Worker Health (PRN Days)](https://nursingjobs.now/jobs/mercy/rn-co-worker-health-prn-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 23 |
 | UnitedHealth Group | [RN Case Manager - Hospice (Independence, MO)](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-independence-mo?utm_source=github&utm_medium=rn-jobs-list) | Independence, MO | $84,620 - $95,000/year | Dec 22 |
 | UnitedHealth Group | [Part-Time Registered Nurse Poplar Bluff, MO](https://nursingjobs.now/jobs/unitedhealth-group/part-time-registered-nurse-poplar-bluff-mo?utm_source=github&utm_medium=rn-jobs-list) | Poplar Bluff, MO | $30.83 - $46.25 hourly | Dec 21 |
 | The University of Kansas Health System | [Ambulatory Clinic (RN) - Cardiology](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
@@ -69,7 +100,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) | Columbia, Lee's Summit and 9 more, MO |  | Dec 31 |
 | Supplemental Health Care | [Travel Registered Nurse - PACU - Springfield, MO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-registered-nurse-pacu-springfield-mo?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO | $1645-$1784/wk | Dec 31 |
 | Supplemental Health Care | [Travel Emergency Room Registered Nurse (ER RN) - Springfield, MO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-emergency-room-registered-nurse-er-rn-springfield-mo?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO | $1,669-$2,172/wk | Dec 31 |
-| Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 31 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Florissant, Independence and 3 more, MO | $1,367-$3,931/wk | Dec 31 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Lake St. Louis, MO | $1,592-$4,049/wk | Dec 31 |
 | Tact Medical Staffing | [Travel Registered Nurse – PACU - Kansas City, MO](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-pacu-kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, MO |  | Dec 31 |

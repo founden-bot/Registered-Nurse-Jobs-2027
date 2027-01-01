@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "581 open registered nurse jobs in Nevada, at Malone Healthcare, Prime Time Healthcare, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "581 open registered nurse jobs in Nevada, at TGL MedStaff, LifePoint Health, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)

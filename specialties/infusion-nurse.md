@@ -1,11 +1,11 @@
 ---
 title: "Infusion Nurse Jobs (2027)"
-description: "13 open jobs whose title says Infusion nurse, with the place and the pay each posting states. Updated every day."
+description: "14 open jobs whose title says Infusion nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Infusion Nurse Jobs (2027)
 
-**13 open jobs whose title names this work, in 13 states. Updated Dec 31, 2026.**
+**14 open jobs whose title names this work, in 12 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,13 +15,14 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [Senior Infusion RN - Infusion](https://nursingjobs.now/jobs/providence/senior-infusion-rn-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 24 |
 | UVM Health | [Registered Nurse - Ambulatory Infusion Center](https://nursingjobs.now/jobs/uvm-health/registered-nurse-ambulatory-infusion-center?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | UnitedHealth Group | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Fishkill and Mount Kisco, NY | $29.00 - $52.00 per hour | Dec 21 |
 | Geisinger | [RN - Registered Nurse - Infusion](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 18 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Paoli, IN |  | Dec 15 |
 | UVM Health | [Registered Nurse - Vascular Access](https://nursingjobs.now/jobs/uvm-health/registered-nurse-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 15 |
 | Providence | [RN - IV Therapy](https://nursingjobs.now/jobs/providence/rn-iv-therapy?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.9-$84.5/hr | Dec 14 |
-| LifePoint Health | [Registered Nurse (RN) PICC Vascular Access](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-picc-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 25 |
+| Providence | [RN Coordinator - Infusion](https://nursingjobs.now/jobs/providence/rn-coordinator-infusion?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $47.31-$73.44/hr | Dec 1 |
 | Central Vermont Medical Center | [Registered Nurse - Oncology Infusion](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-oncology-infusion?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Oct 6 |
 | Erlanger Health | [RN Infusion Services - Full-Time](https://nursingjobs.now/jobs/erlanger-health/rn-infusion-services-full-time?utm_source=github&utm_medium=rn-jobs-list) | Chattanooga, TN |  | Dec 31 |
 | LUX Infusion | [Ambulatory Infusion Clinic Nurse](https://nursingjobs.now/jobs/lux-infusion/ambulatory-infusion-clinic-nurse?utm_source=github&utm_medium=rn-jobs-list) | Anchorage and Soldotna, AK | $30-$60/hr | Dec 30 |

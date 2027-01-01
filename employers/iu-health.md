@@ -13,7 +13,7 @@ description: "Open registered nurse jobs at IU Health, with the pay each posting
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Registered Nurse - Riley OR - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
+| [Registered Nurse - Riley OR - FT Special Weekend Option](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-special-weekend-option?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | [RN - Case Manager](https://nursingjobs.now/jobs/iu-health/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, Carmel and 1 more, IN |  | Dec 29 |
 | [Registered Nurse - Radiation Oncology - Ambulatory - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 29 |
 | [Registered Nurse- ICU](https://nursingjobs.now/jobs/iu-health/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 29 |

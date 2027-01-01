@@ -1,11 +1,11 @@
 ---
 title: "Nurse Supervisor Jobs (2027)"
-description: "24 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
+description: "27 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
 ---
 
 # Nurse Supervisor Jobs (2027)
 
-**24 open jobs whose title names this work, in 17 states. Updated Dec 31, 2026.**
+**27 open jobs whose title names this work, in 19 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,8 +15,11 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN- Clinical Supervisor 7D Med Tele, Full Time Nights](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-7d-med-tele-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
 | Providence | [Assistant Nurse Manager](https://nursingjobs.now/jobs/providence/assistant-nurse-manager?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $53.7-$84.78/hr | Dec 29 |
-| The University of Kansas Health System | [Transplant Nurse Supervisor (RN)-Surgery](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/transplant-nurse-supervisor-rn-surgery?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 20 |
+| Mercy | [RN Clinical Supervisor - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/rn-clinical-supervisor-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 23 |
+| Providence | [Assistant Nurse Manager - Surgical Co-Caring FT Day](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-surgical-co-caring-ft-day?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $68.94-$108.84/hr | Dec 23 |
+| Providence | [House Supervisor RN - Part Time Night](https://nursingjobs.now/jobs/providence/house-supervisor-rn-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $62.9-$99.31/hr | Dec 23 |
 | Providence | [Supervisor Long Term Care RN - Seward](https://nursingjobs.now/jobs/providence/supervisor-long-term-care-rn-seward?utm_source=github&utm_medium=rn-jobs-list) | Seward, AK | $49.31-$76.56/hr | Dec 18 |
 | ThedaCare | [RN Clinical Supervisor](https://nursingjobs.now/jobs/thedacare/rn-clinical-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Appleton, Berlin and 1 more, WI |  | Dec 18 |
 | Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |

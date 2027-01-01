@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Missoula, MT (2027)"
-description: "8 open registered nurse jobs in Missoula, Montana, with the pay each posting states. Updated every day."
+description: "10 open registered nurse jobs in Missoula, Montana, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missoula, MT (2027)
 
-**8 open registered nurse jobs in Missoula, MT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 98 registered nurse jobs in the Missoula, MT area](https://nursingjobs.now/occupations/registered-nurse/in/missoula-mt?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Missoula, MT, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 98 registered nurse jobs in the Missoula, MT area](https://nursingjobs.now/occupations/registered-nurse/in/missoula-mt?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -13,6 +13,8 @@ description: "8 open registered nurse jobs in Missoula, Montana, with the pay ea
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | $36.08-$80.78/hr | Dec 24 |
+| Providence | [Acute Care RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | $40.94-$73.28/hr | Dec 14 |
 | AMN Healthcare | [Registered Nurse – Home Health](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | $1,678-$3,406/wk | Dec 31 |
 | Coast Medical Service | [RN: Home Health](https://nursingjobs.now/jobs/coast-medical-service/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Supplemental Health Care | [Travel Labor and Delivery Registered Nurse (RN) - Missoula, MT](https://nursingjobs.now/jobs/supplemental-healthcare/travel-labor-and-delivery-registered-nurse-rn-missoula-mt?utm_source=github&utm_medium=rn-jobs-list) | $1944-$2141/wk | Dec 31 |

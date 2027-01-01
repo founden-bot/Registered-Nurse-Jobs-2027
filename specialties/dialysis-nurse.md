@@ -1,11 +1,11 @@
 ---
 title: "Dialysis Nurse Jobs (2027)"
-description: "14 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
+description: "15 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Dialysis Nurse Jobs (2027)
 
-**14 open jobs whose title names this work, in 12 states and Washington, DC. Updated Dec 31, 2026.**
+**15 open jobs whose title names this work, in 12 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,6 +15,7 @@ Every open job by city area, with pay and employers: [Rochester, NY](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Mercy | [RN - Dialysis](https://nursingjobs.now/jobs/mercy/rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 30 |
 | UVM Health | [Registered Nurse- Inpatient Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Oct 26 |
 | DaVita | [Registered Nurse HHD - Home Hemodialysis](https://nursingjobs.now/jobs/davita/registered-nurse-hhd-home-hemodialysis?utm_source=github&utm_medium=rn-jobs-list) | San Francisco, CA | $53-$74/hr | Jul 9 |
 | UVM Health | [Registered Nurse- Berlin Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-berlin-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Barre, VT | $39.42 - $64.62/hour | Jan 8, 2026 |

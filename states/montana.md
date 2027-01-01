@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "816 open registered nurse jobs in Montana, at Prime Time Healthcare, Supplemental Health Care, LifePoint Health and others, with the pay each posting states. Updated every day."
+description: "816 open registered nurse jobs in Montana, at Providence, Prime Time Healthcare, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)
@@ -20,14 +20,19 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MT&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 - [Apr 1 to Apr 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MT&from=2027-04-01&to=2027-04-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3 contracts
 
-By city: [Billings](../cities/billings-mt.md) (8), [Missoula](../cities/missoula-mt.md) (8), [Bozeman](../cities/bozeman-mt.md) (7)
+By city: [Missoula](../cities/missoula-mt.md) (10), [Billings](../cities/billings-mt.md) (8), [Bozeman](../cities/bozeman-mt.md) (7)
 
 Every open job by city area, with pay and employers: [Billings, MT](https://nursingjobs.now/occupations/registered-nurse/in/billings-mt?utm_source=github&utm_medium=rn-jobs-list) (189), [Bozeman, MT](https://nursingjobs.now/occupations/registered-nurse/in/bozeman-mt?utm_source=github&utm_medium=rn-jobs-list) (146), [Missoula, MT](https://nursingjobs.now/occupations/registered-nurse/in/missoula-mt?utm_source=github&utm_medium=rn-jobs-list) (98), [Helena, MT](https://nursingjobs.now/occupations/registered-nurse/in/helena-mt?utm_source=github&utm_medium=rn-jobs-list) (71), [Great Falls, MT](https://nursingjobs.now/occupations/registered-nurse/in/great-falls-mt?utm_source=github&utm_medium=rn-jobs-list) (58).
 
-**816 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $41.45 and $52.84, with $46.26 in the middle. The 40 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/montana?utm_source=github&utm_medium=rn-jobs-list).
+**816 open in Montana. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $41.45 and $52.84, with $46.26 in the middle. The 43 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/montana?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Polson, MT | $38.09-$93.51/hr | Dec 31 |
+| Providence | [RN – Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Polson, MT | $36.08-$94.06/hr | Dec 30 |
+| Providence | [RN - Surgery General](https://nursingjobs.now/jobs/providence/rn-surgery-general?utm_source=github&utm_medium=rn-jobs-list) | Polson, MT | $38.09-$59.13/hr | Dec 30 |
+| Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Missoula and Polson, MT | $36.08-$80.78/hr | Dec 24 |
+| Providence | [Acute Care RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/acute-care-rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT | $40.94-$73.28/hr | Dec 14 |
 | Prime Time Healthcare | [Travel RN ER - Dillon, MT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-dillon-mt?utm_source=github&utm_medium=rn-jobs-list) | Dillon, MT | $2,050-$2,546/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Plentywood, MT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-plentywood-mt?utm_source=github&utm_medium=rn-jobs-list) | Plentywood, MT | $1809-$2010/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ICU - Miles City, MT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-miles-city-mt?utm_source=github&utm_medium=rn-jobs-list) | Miles City, MT | $2,050-$2,673/wk | Dec 31 |
@@ -46,7 +51,6 @@ Every open job by city area, with pay and employers: [Billings, MT](https://nurs
 | Coast Medical Service | [RN: Home Health](https://nursingjobs.now/jobs/coast-medical-service/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT |  | Dec 31 |
 | Pulse Healthcare Services | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | Bozeman, Sidney and 2 more, MT |  | Dec 31 |
 | AMN Healthcare | [Registered Nurse – Progressive Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | Helena, MT | $1,393-$3,854/wk | Dec 31 |
-| Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Polson, MT | $38.09-$93.51/hr | Dec 31 |
 | AMN Healthcare | [Registered Nurse – Case Management- Case Manager](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-case-management-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Bozeman, MT | $1,515-$3,870/wk | Dec 31 |
 | AMN Healthcare | [Registered Nurse – Home Health](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT | $1,678-$3,406/wk | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Red Lodge, MT | $1,365-$3,587/wk | Dec 31 |
@@ -63,7 +67,6 @@ Every open job by city area, with pay and employers: [Billings, MT](https://nurs
 | Pulse Healthcare Services | [RN, ER](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-er?utm_source=github&utm_medium=rn-jobs-list) | Plains, MT |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Rehabilitation](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-rehabilitation?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT |  | Dec 30 |
 | Lincare | [Respiratory Therapist / Nurse](https://nursingjobs.now/jobs/lincare/respiratory-therapist-nurse?utm_source=github&utm_medium=rn-jobs-list) | Helena, Kalispell and 1 more, MT |  | Dec 30 |
-| Providence | [RN – Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Polson, MT | $36.08-$94.06/hr | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) - Post Surgical Weekender](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-post-surgical-weekender?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT |  | Dec 30 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): PICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-picu?utm_source=github&utm_medium=rn-jobs-list) | Missoula, MT | $1,759-$3,426/wk | Dec 30 |
