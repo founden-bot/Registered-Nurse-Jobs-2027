@@ -13,7 +13,6 @@ description: "41 open registered nurse jobs in Washington, District of Columbia,
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | $27-$50/hr | Dec 21 |
 | AMN Healthcare | [Registered Nurse – Case Management- Case Manager](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-case-management-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $1,515-$3,870/wk | Dec 31 |
 | AMN Healthcare | [Registered Nurse – Progressive Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | $1,393-$3,854/wk | Dec 31 |
@@ -35,6 +34,7 @@ description: "41 open registered nurse jobs in Washington, District of Columbia,
 | Children's National Hospital | [Registered Nurse II - Hematology Oncology Care Unit](https://nursingjobs.now/jobs/childrens-national-hospital/registered-nurse-ii-hematology-oncology-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $39.20 - $60.18/hour | Dec 30 |
 | Coast Medical Service | [RN: EP Lab](https://nursingjobs.now/jobs/coast-medical-service/rn-ep-lab?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | ComForCare | [Registered Nurse](https://nursingjobs.now/jobs/comforcare/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Registered Nurse - Emergency Room](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | $2,284-$3,986/wk | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Registered Nurse - Operating Room](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | $2,287-$3,598/wk | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Registered Nurse - PICU](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-picu?utm_source=github&utm_medium=rn-jobs-list) | $2,306-$3,918/wk | Dec 30 |

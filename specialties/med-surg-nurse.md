@@ -1,11 +1,11 @@
 ---
 title: "Med-Surg Nurse Jobs (2027)"
-description: "173 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
+description: "176 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Med-Surg Nurse Jobs (2027)
 
-**173 open jobs whose title names this work, in 49 states. Updated Dec 31, 2026.**
+**176 open jobs whose title names this work, in 49 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -52,7 +52,10 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Endeavor Health | [Registered Nurse - Cardiovascular Medical Surgical Care Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-nights?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
 | Endeavor Health | [Registered Nurse - Cardiovascular Medical Surgical Unit Care- Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-unit-care-days?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
 | MUSC Health | [Registered Nurse / Orthopedic MedSurg / Nights / Part-time](https://nursingjobs.now/jobs/musc-health/registered-nurse-orthopedic-medsurg-nights-part-time?utm_source=github&utm_medium=rn-jobs-list) | Lancaster, SC |  | Nov 6 |
+| Providence | [RN - Medical Surgical - Kodiak](https://nursingjobs.now/jobs/providence/rn-medical-surgical-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Oct 22 |
+| Providence | [RN - MedSurg and Rehab Part Time - St Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-part-time-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 10 |
 | MUSC Health | [Resource Registered Nurse / MedSurg Unit](https://nursingjobs.now/jobs/musc-health/resource-registered-nurse-medsurg-unit?utm_source=github&utm_medium=rn-jobs-list) | Lancaster, SC |  | Oct 9 |
+| Providence | [RN - MedSurg and Rehab - St. Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 9 |
 | Cone Health | [RN Med Surg Days Alamance Regional 8K Sign On](https://nursingjobs.now/jobs/cone-health/rn-med-surg-days-alamance-regional-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Aug 21 |
 | MUSC Health | [Registered Nurse (RN) - Med/Surg FT](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-med-surg-ft?utm_source=github&utm_medium=rn-jobs-list) | Mullins, SC |  | Aug 13 |
 | MUSC Health | [Registered Nurse (RN) Med/Surg - FT MUSC Marion](https://nursingjobs.now/jobs/musc-health/registered-nurse-rn-med-surg-ft-musc-marion?utm_source=github&utm_medium=rn-jobs-list) | Mullins, SC |  | Jul 29 |
@@ -162,6 +165,3 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Boston, MA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-boston-ma?utm_source=github&utm_medium=rn-jobs-list) | Boston, MA | $1,950-$2,300/wk | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Bridgton, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-bridgton-me?utm_source=github&utm_medium=rn-jobs-list) | Bridgton, ME | $2100.09/wk | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Des Moines, IA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-des-moines-ia?utm_source=github&utm_medium=rn-jobs-list) | Des Moines, IA | $1,826-$2,351/wk | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Enterprise, AL](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-enterprise-al?utm_source=github&utm_medium=rn-jobs-list) | Enterprise, AL | $1488.15/wk | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Fargo, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-fargo-nd?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $2,091-$2,382/wk | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Glasgow, KY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-glasgow-ky?utm_source=github&utm_medium=rn-jobs-list) | Glasgow, KY | $1831.22/wk | Dec 30 |

@@ -1,11 +1,11 @@
 ---
 title: "OR Nurse Jobs (2027)"
-description: "89 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
+description: "88 open jobs whose title says OR nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # OR Nurse Jobs (2027)
 
-**89 open jobs whose title names this work, in 46 states and Washington, DC. Updated Dec 31, 2026.**
+**88 open jobs whose title names this work, in 46 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -24,7 +24,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Providence | [RN - CVOR](https://nursingjobs.now/jobs/providence/rn-cvor?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $57.3-$82.6/hr | Dec 29 |
 | Providence | [RN - Operating Room - Full Time](https://nursingjobs.now/jobs/providence/rn-operating-room-full-time?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles and Apple Valley, CA | $52.47-$85.55/hr | Dec 28 |
 | IU Health | [Registered Nurse- Operating Room](https://nursingjobs.now/jobs/iu-health/registered-nurse-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, Indianapolis and 2 more, IN |  | Dec 21 |
-| Springfield Clinic | [ASC Registered Nurse - OR (Sign-on Bonus available)](https://nursingjobs.now/jobs/springfield-clinic/asc-registered-nurse-or-sign-on-bonus-available?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $35.87-$53.82/hr | Dec 21 |
 | UnitedHealth Group | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $29 - $52 per hour | Dec 21 |
 | The University of Kansas Health System | [PRN Registered Nurse (RN) - Surgical OR](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/prn-registered-nurse-rn-surgical-or?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
 | The University of Kansas Health System | [Registered Nurse - OR Circulator](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-or-circulator?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |

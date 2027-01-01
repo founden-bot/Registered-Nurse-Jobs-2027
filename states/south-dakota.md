@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "835 open registered nurse jobs in South Dakota, at TGL MedStaff, Voca Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in South Dakota, at Coast Medical Service, Modern Healthcare Solutions, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)

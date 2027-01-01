@@ -1,11 +1,11 @@
 ---
 title: "ER Nurse Jobs (2027)"
-description: "197 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "196 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ER Nurse Jobs (2027)
 
-**197 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 31, 2026.**
+**196 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -65,7 +65,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Methodist Health System (Dallas) | [Registered Nurse - Emergency Department - Mids 3-3 $15K Sign-on Bonus](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-emergency-department-mids-3-3-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Nov 16 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Emergency Department / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-emergency-department-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 14 |
 | ThedaCare | [Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/thedacare/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Waupaca, WI |  | Nov 13 |
-| Tenet Healthcare | [Registered Nurse (RN) - ER](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-rn-er?utm_source=github&utm_medium=rn-jobs-list) | Delray Beach, West Palm Beach and 2 more, FL |  | Nov 12 |
 | UVM Health | [Registered Nurse- Emergency Department](https://nursingjobs.now/jobs/uvm-health/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Oct 19 |
 | UW Health | [Inpatient RN Emergency Medicine, SANE](https://nursingjobs.now/jobs/uw-health/inpatient-rn-emergency-medicine-sane?utm_source=github&utm_medium=rn-jobs-list) | Rockford, IL | $46-$48/hr | Sep 23 |
 | Mercy | [RN Emergency Department Part-Time](https://nursingjobs.now/jobs/mercy/rn-emergency-department-part-time?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Sep 18 |
@@ -165,3 +164,4 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Ventura MedStaff | [Travel Registered Nurse - ER - Commerce Township, MI](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-commerce-township-mi?utm_source=github&utm_medium=rn-jobs-list) | Commerce Township, MI | $1870/wk | Dec 31 |
 | Ventura MedStaff | [Travel Registered Nurse - ER - Manchester, NH](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-manchester-nh?utm_source=github&utm_medium=rn-jobs-list) | Manchester, NH | $2,064-$2,910/wk | Dec 31 |
 | Ventura MedStaff | [Travel Registered Nurse - ER - Meeker, CO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-meeker-co?utm_source=github&utm_medium=rn-jobs-list) | Meeker, CO | $2327/wk | Dec 31 |
+| Ventura MedStaff | [Travel Registered Nurse - ER - Milwaukee, WI](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-milwaukee-wi?utm_source=github&utm_medium=rn-jobs-list) | Milwaukee, WI | $2216/wk | Dec 31 |

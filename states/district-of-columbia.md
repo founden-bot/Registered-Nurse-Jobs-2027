@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in District of Columbia (2027)"
-description: "457 open registered nurse jobs in District of Columbia, at Health Carousel Travel Nursing, Talent4Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "457 open registered nurse jobs in District of Columbia, at Health Carousel Travel Nursing, Coast Medical Service, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in District of Columbia (2027)
@@ -27,7 +27,6 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC |  | Dec 30 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $27-$50/hr | Dec 21 |
 | Prime Time Healthcare | [Travel RN ICU - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-washington-dc?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $1,796-$2,419/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Step Down/PCU/IMC - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-step-down-pcu-imc-washington-dc?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $1,753-$2,291/wk | Dec 31 |
@@ -60,6 +59,7 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | Children's National Hospital | [Registered Nurse II - Hematology Oncology Care Unit](https://nursingjobs.now/jobs/childrens-national-hospital/registered-nurse-ii-hematology-oncology-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $39.20 - $60.18/hour | Dec 30 |
 | Children's National Hospital | [Registered Nurse (RN) - Pediatric Intensive Care Unit (PICU)](https://nursingjobs.now/jobs/childrens-national-hospital/registered-nurse-rn-pediatric-intensive-care-unit-picu?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $39.20 - $60.18/day | Dec 30 |
 | ComForCare | [Registered Nurse](https://nursingjobs.now/jobs/comforcare/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC |  | Dec 30 |
+| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC |  | Dec 30 |
 | Kaiser Permanente | [Clinical Nurse - Float](https://nursingjobs.now/jobs/kaiser-permanente/clinical-nurse-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $55.61-$72.86/hr | Dec 30 |
 | Kaiser Permanente | [Lead Peritoneal Dialysis Nurse, Capitol Hill MOB](https://nursingjobs.now/jobs/kaiser-permanente/lead-peritoneal-dialysis-nurse-capitol-hill-mob?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $54.28-$69.54/hr | Dec 30 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Washington, DC | $1,692-$4,252/wk | Dec 30 |

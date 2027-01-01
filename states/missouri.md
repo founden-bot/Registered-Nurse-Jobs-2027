@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Missouri (2027)"
-description: "3,576 open registered nurse jobs in Missouri, at Mercy, The University of Kansas Health System, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "3,576 open registered nurse jobs in Missouri, at Mercy, The University of Kansas Health System, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missouri (2027)

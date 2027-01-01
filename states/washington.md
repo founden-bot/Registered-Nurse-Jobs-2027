@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Washington (2027)"
-description: "2,855 open registered nurse jobs in Washington, at Providence, Maxim Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
+description: "2,855 open registered nurse jobs in Washington, at Providence, Maxim Healthcare Services, Life Care Centers of America and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Washington (2027)
@@ -20,7 +20,7 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 15 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WA&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 
-By city: [Spokane](../cities/spokane-wa.md) (21), [Seattle](../cities/seattle-wa.md) (17), [Everett](../cities/everett-wa.md) (8), [Tacoma](../cities/tacoma-wa.md) (8), [Kennewick](../cities/kennewick-wa.md) (7), [Colville](../cities/colville-wa.md) (5), [Olympia](../cities/olympia-wa.md) (5)
+By city: [Spokane](../cities/spokane-wa.md) (24), [Seattle](../cities/seattle-wa.md) (12), [Everett](../cities/everett-wa.md) (9), [Tacoma](../cities/tacoma-wa.md) (8), [Kennewick](../cities/kennewick-wa.md) (7), [Olympia](../cities/olympia-wa.md) (6), [Colville](../cities/colville-wa.md) (5)
 
 Every open job by city area, with pay and employers: [Seattle, WA](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list) (1,584), [Portland, OR](https://nursingjobs.now/occupations/registered-nurse/in/portland-or?utm_source=github&utm_medium=rn-jobs-list) (706), [Spokane, WA](https://nursingjobs.now/occupations/registered-nurse/in/spokane-wa?utm_source=github&utm_medium=rn-jobs-list) (496), [Kennewick, WA](https://nursingjobs.now/occupations/registered-nurse/in/kennewick-wa?utm_source=github&utm_medium=rn-jobs-list) (168), [Olympia, WA](https://nursingjobs.now/occupations/registered-nurse/in/olympia-wa?utm_source=github&utm_medium=rn-jobs-list) (164), [Bremerton, WA](https://nursingjobs.now/occupations/registered-nurse/in/bremerton-wa?utm_source=github&utm_medium=rn-jobs-list) (152), [Yakima, WA](https://nursingjobs.now/occupations/registered-nurse/in/yakima-wa?utm_source=github&utm_medium=rn-jobs-list) (133), [Wenatchee, WA](https://nursingjobs.now/occupations/registered-nurse/in/wenatchee-wa?utm_source=github&utm_medium=rn-jobs-list) (112), [Lewiston, ID](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-id?utm_source=github&utm_medium=rn-jobs-list) (76), [Bellingham, WA](https://nursingjobs.now/occupations/registered-nurse/in/bellingham-wa?utm_source=github&utm_medium=rn-jobs-list) (42), [Walla Walla, WA](https://nursingjobs.now/occupations/registered-nurse/in/walla-walla-wa?utm_source=github&utm_medium=rn-jobs-list) (21).
 
@@ -44,27 +44,27 @@ Every open job by city area, with pay and employers: [Seattle, WA](https://nursi
 | Providence | [RN - Cardiac Medical](https://nursingjobs.now/jobs/providence/rn-cardiac-medical?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 30 |
 | Providence | [RN - Float Pool](https://nursingjobs.now/jobs/providence/rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Olympia, WA | $47.69-$94.06/hr | Dec 30 |
 | Providence | [RN – Emergency Services](https://nursingjobs.now/jobs/providence/rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Spokane and Olympia, WA | $36.08-$94.06/hr | Dec 30 |
-| Providence | [RN - Short Stay Unit](https://nursingjobs.now/jobs/providence/rn-short-stay-unit?utm_source=github&utm_medium=rn-jobs-list) | Edmonds, WA | $50.82-$90.77/hr | Dec 30 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Edmonds, Seattle and 1 more, WA | $42.89-$93.51/hr | Dec 30 |
-| Providence | [RN - Orthopedic Surgery](https://nursingjobs.now/jobs/providence/rn-orthopedic-surgery?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 30 |
 | Providence | [RN - Medical Surgical 8S](https://nursingjobs.now/jobs/providence/rn-medical-surgical-8s?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $51.55-$105.5/hr | Dec 30 |
 | Providence | [RN - Surgery Services CVOR](https://nursingjobs.now/jobs/providence/rn-surgery-services-cvor?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $51.55-$105.5/hr | Dec 30 |
 | Life Care Centers of America | [RN Registered Nurse $7,500 Sign On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-7-500-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Richland, WA |  | Dec 30 |
 | Providence | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Issaquah, Olympia and 2 more, WA | $45.04-$94.06/hr | Dec 30 |
 | Providence | [Acute Care RN - General Surgery](https://nursingjobs.now/jobs/providence/acute-care-rn-general-surgery?utm_source=github&utm_medium=rn-jobs-list) | Spokane and Colville, WA | $41.99-$79.03/hr | Dec 30 |
 | Ro Health | [RN -Registered Nurse - Corrections](https://nursingjobs.now/jobs/ro-health/rn-registered-nurse-corrections?utm_source=github&utm_medium=rn-jobs-list) | Tacoma, Spokane and 9 more, WA | $45-$75/hr | Dec 30 |
-| Providence | [RN - Intensive Care Unit](https://nursingjobs.now/jobs/providence/rn-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Day/Night Nurses](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-day-night-nurses?utm_source=github&utm_medium=rn-jobs-list) | Spokane Valley, WA | $45 - $55 per hour | Dec 30 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Mountlake Terrace, Spokane and 1 more, WA |  | Dec 30 |
 | Providence | [Acute Care RN - Renal Medical](https://nursingjobs.now/jobs/providence/acute-care-rn-renal-medical?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 29 |
-| Providence | [RN - General Medical](https://nursingjobs.now/jobs/providence/rn-general-medical?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 29 |
-| Providence | [RN - Neuro Epilepsy](https://nursingjobs.now/jobs/providence/rn-neuro-epilepsy?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 29 |
 | Life Care Centers of America | [RN Registered Nurse $10,000 Sign-On Bonus](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse-10-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Richland, WA |  | Dec 29 |
-| Providence | [RN - Gyn Surgical](https://nursingjobs.now/jobs/providence/rn-gyn-surgical?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 29 |
 | Providence | [Assistant Nurse Manager](https://nursingjobs.now/jobs/providence/assistant-nurse-manager?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $53.7-$84.78/hr | Dec 29 |
 | Providence | [RN - Psych Acute](https://nursingjobs.now/jobs/providence/rn-psych-acute?utm_source=github&utm_medium=rn-jobs-list) | Olympia, WA | $47.69-$94.06/hr | Dec 29 |
 | Providence | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 29 |
 | Providence | [RN - Float Women and Children](https://nursingjobs.now/jobs/providence/rn-float-women-and-children?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 29 |
+| Providence | [Acute Care Fellow RN - ICU](https://nursingjobs.now/jobs/providence/acute-care-fellow-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Walla Walla, WA | $41.79-$76.73/hr | Dec 28 |
+| Providence | [Clinic RN - GI Liver and Pancreas Clinic](https://nursingjobs.now/jobs/providence/clinic-rn-gi-liver-and-pancreas-clinic?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $37.41-$58.08/hr | Dec 28 |
+| Providence | [Assistant Nurse Manager - Pediatric ICU](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-pediatric-icu?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $53.7-$84.78/hr | Dec 25 |
+| Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Chewelah and Spokane, WA | $36.08-$80.78/hr | Dec 24 |
+| Providence | [RN - Forensic Nurse Examiner](https://nursingjobs.now/jobs/providence/rn-forensic-nurse-examiner?utm_source=github&utm_medium=rn-jobs-list) | Olympia, WA | $47.31-$73.44/hr | Dec 24 |
+| Providence | [RN - Float](https://nursingjobs.now/jobs/providence/rn-float?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $51.55-$105.5/hr | Dec 24 |
 | Maxim Healthcare Services | [RN Home Healthcare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Tacoma, WA | $42 - $50 / hour | Dec 22 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Yelm, WA | $27-$50/hr | Dec 21 |
 | UnitedHealth Group | [Medical Behavioral RN Case Manager - Field](https://nursingjobs.now/jobs/unitedhealth-group/medical-behavioral-rn-case-manager-field?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $60,200 - $107,400/year | Dec 21 |

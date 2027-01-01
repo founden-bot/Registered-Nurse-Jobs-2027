@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, TotalMed, Pediatric Home Service and others, with the pay each posting states. Updated every day."
+description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)

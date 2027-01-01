@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Kansas (2027)"
-description: "1,728 open registered nurse jobs in Kansas, at The University of Kansas Health System, Mercy, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,728 open registered nurse jobs in Kansas, at The University of Kansas Health System, Mercy, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Kansas (2027)

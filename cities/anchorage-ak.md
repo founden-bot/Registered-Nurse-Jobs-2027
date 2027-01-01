@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Anchorage, AK (2027)"
-description: "43 open registered nurse jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
+description: "45 open registered nurse jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Anchorage, AK (2027)
 
-**43 open registered nurse jobs in Anchorage, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 282 registered nurse jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/registered-nurse/in/anchorage-ak?utm_source=github&utm_medium=rn-jobs-list).
+**45 open registered nurse jobs in Anchorage, AK, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 282 registered nurse jobs in the Anchorage, AK area](https://nursingjobs.now/occupations/registered-nurse/in/anchorage-ak?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -17,8 +17,6 @@ description: "43 open registered nurse jobs in Anchorage, Alaska, with the pay e
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | $42.89-$93.51/hr | Dec 30 |
 | Providence | [RN - Mother Baby](https://nursingjobs.now/jobs/providence/rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$82.60/hr | Dec 30 |
 | Providence | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | $45.04-$94.06/hr | Dec 30 |
-| Providence | [RN Fellow - Care Manager - Alaska February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-care-manager-alaska-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$80.71/hr | Dec 28 |
-| Providence | [Clinic RN - Pediatrics](https://nursingjobs.now/jobs/providence/clinic-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | $42.04-$65.27/hr | Dec 21 |
 | Providence | [RN - Providence Crisis Stabilization Center](https://nursingjobs.now/jobs/providence/rn-providence-crisis-stabilization-center?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$80.71/hr | Dec 19 |
 | Providence | [RN - Operating Room 0.9 Night](https://nursingjobs.now/jobs/providence/rn-operating-room-0-9-night?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$80.71/hr | Dec 18 |
 | Providence | [RN - Progressive Care Unit](https://nursingjobs.now/jobs/providence/rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $41.74-$93.51/hr | Dec 18 |
@@ -36,6 +34,10 @@ description: "43 open registered nurse jobs in Anchorage, Alaska, with the pay e
 | Providence | [RN - Nursing Resource Pool](https://nursingjobs.now/jobs/providence/rn-nursing-resource-pool?utm_source=github&utm_medium=rn-jobs-list) | $44.16-$77.58/hr | Nov 18 |
 | Providence | [RN - Renal Care Unit](https://nursingjobs.now/jobs/providence/rn-renal-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$80.71/hr | Nov 16 |
 | Providence | [RN - Providence Youth Behavior Health Center](https://nursingjobs.now/jobs/providence/rn-providence-youth-behavior-health-center?utm_source=github&utm_medium=rn-jobs-list) | $45.94-$80.71/hr | Nov 2 |
+| Providence | [RN - High Acuity Part Time - St Elias](https://nursingjobs.now/jobs/providence/rn-high-acuity-part-time-st-elias?utm_source=github&utm_medium=rn-jobs-list) | $47.31-$73.44/hr | Oct 10 |
+| Providence | [RN - MedSurg and Rehab Part Time - St Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-part-time-st-elias?utm_source=github&utm_medium=rn-jobs-list) | $47.31-$73.44/hr | Oct 10 |
+| Providence | [RN - MedSurg and Rehab - St. Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-st-elias?utm_source=github&utm_medium=rn-jobs-list) | $47.31-$73.44/hr | Oct 9 |
+| Providence | [RN – High Acuity - St Elias](https://nursingjobs.now/jobs/providence/rn-high-acuity-st-elias?utm_source=github&utm_medium=rn-jobs-list) | $47.31-$73.44/hr | Oct 9 |
 | Advantis Medical | [Labor and Delivery Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/labor-and-delivery-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,285-$3,367/wk | Dec 31 |
 | Coast Medical Service | [RN: Home Health](https://nursingjobs.now/jobs/coast-medical-service/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | $1,759-$3,825/wk | Dec 31 |

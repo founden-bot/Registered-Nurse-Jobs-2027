@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Virginia (2027)"
-description: "3,852 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, TotalMed and others, with the pay each posting states. Updated every day."
+description: "3,852 open registered nurse jobs in Virginia, at Maxim Healthcare Services, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Virginia (2027)
@@ -23,7 +23,7 @@ By city: [Richmond](../cities/richmond-va.md) (14), [Chesapeake](../cities/chesa
 
 Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,655), [Virginia Beach, VA](https://nursingjobs.now/occupations/registered-nurse/in/virginia-beach-va?utm_source=github&utm_medium=rn-jobs-list) (986), [Richmond, VA](https://nursingjobs.now/occupations/registered-nurse/in/richmond-va?utm_source=github&utm_medium=rn-jobs-list) (846), [Roanoke, VA](https://nursingjobs.now/occupations/registered-nurse/in/roanoke-va?utm_source=github&utm_medium=rn-jobs-list) (405), [Lynchburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/lynchburg-va?utm_source=github&utm_medium=rn-jobs-list) (231), [Charlottesville, VA](https://nursingjobs.now/occupations/registered-nurse/in/charlottesville-va?utm_source=github&utm_medium=rn-jobs-list) (170), [Winchester, VA](https://nursingjobs.now/occupations/registered-nurse/in/winchester-va?utm_source=github&utm_medium=rn-jobs-list) (167), [Kingsport, TN](https://nursingjobs.now/occupations/registered-nurse/in/kingsport-tn?utm_source=github&utm_medium=rn-jobs-list) (110), [Blacksburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/blacksburg-va?utm_source=github&utm_medium=rn-jobs-list) (109), [Harrisonburg, VA](https://nursingjobs.now/occupations/registered-nurse/in/harrisonburg-va?utm_source=github&utm_medium=rn-jobs-list) (47), [Staunton, VA](https://nursingjobs.now/occupations/registered-nurse/in/staunton-va?utm_source=github&utm_medium=rn-jobs-list) (40).
 
-**3,852 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.09 and $51.47, with $46.14 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/virginia?utm_source=github&utm_medium=rn-jobs-list).
+**3,852 open in Virginia. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.09 and $51.47, with $46.14 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/virginia?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -56,7 +56,6 @@ Every open job by city area, with pay and employers: [Washington, DC](https://nu
 | Maxim Healthcare Services | [RN Private Duty Nursing Day Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Prospect and South Hill, VA | $40 - $45/hour | Dec 3 |
 | Maxim Healthcare Services | [RN Private Duty TPN Evening Shift](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-tpn-evening-shift?utm_source=github&utm_medium=rn-jobs-list) | Glen Allen, VA | $40 - $42.5/hour | Dec 3 |
 | UnitedHealth Group | [RN Hospice Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Williamsburg, VA | $75,620 - $113,430/year | Dec 1 |
-| Mary Washington Healthcare | [Registered Nurse (RN)-Cardiac Care-Full Time Nights](https://nursingjobs.now/jobs/mary-washington-healthcare/registered-nurse-rn-cardiac-care-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Stafford and Fredericksburg, VA | $36.26-$52.80/hr | Nov 30 |
 | VCU Health | [Registered Nurse (RN) - Pediatric Operating Room - Rotating](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-pediatric-operating-room-rotating?utm_source=github&utm_medium=rn-jobs-list) | Richmond, VA |  | Nov 20 |
 | VCU Health | [Registered Nurse (RN) - Acute Care - Nights](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-acute-care-nights?utm_source=github&utm_medium=rn-jobs-list) | South Hill, VA | $34.00 - $49.50/hour | Nov 6 |
 | Valor Healthcare | [Certified Occupational Health Registered Nurse](https://nursingjobs.now/jobs/valor-healthcare/certified-occupational-health-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Blackstone, VA |  | Jun 16 |

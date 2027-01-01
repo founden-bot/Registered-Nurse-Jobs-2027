@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Michigan (2027)"
-description: "2,699 open registered nurse jobs in Michigan, at Maxim Healthcare Services, Ventura MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
+description: "2,699 open registered nurse jobs in Michigan, at Maxim Healthcare Services, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Michigan (2027)

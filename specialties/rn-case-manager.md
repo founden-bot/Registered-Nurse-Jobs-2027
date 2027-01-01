@@ -1,11 +1,11 @@
 ---
 title: "RN Case Manager Jobs (2027)"
-description: "49 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "48 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # RN Case Manager Jobs (2027)
 
-**49 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 31, 2026.**
+**48 open jobs whose title names this work, in 38 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -19,7 +19,6 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | IU Health | [RN - Case Manager](https://nursingjobs.now/jobs/iu-health/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, Carmel and 1 more, IN |  | Dec 29 |
 | Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | Providence | [Care Manager RN - Internal Medicine](https://nursingjobs.now/jobs/providence/care-manager-rn-internal-medicine?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $57.28-$88.92/hr | Dec 28 |
-| Providence | [RN Fellow - Care Manager - Alaska February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-care-manager-alaska-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Campbell, CA |  | Dec 28 |
 | UnitedHealth Group | [RN Case Manager- Danbury](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-danbury?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 28 |
 | UnitedHealth Group | [Case manager RN](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Altamonte Springs, FL |  | Dec 24 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,283 open registered nurse jobs in Mississippi, at UnitedHealth Group, TGL MedStaff, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,283 open registered nurse jobs in Mississippi, at UnitedHealth Group, Advantis Medical, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)

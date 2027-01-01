@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,408 open registered nurse jobs in Colorado, at UnitedHealth Group, Ventura MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
+description: "2,408 open registered nurse jobs in Colorado, at UnitedHealth Group, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)

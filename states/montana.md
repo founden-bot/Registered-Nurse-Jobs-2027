@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "816 open registered nurse jobs in Montana, at Providence, Prime Time Healthcare, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "816 open registered nurse jobs in Montana, at Providence, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)

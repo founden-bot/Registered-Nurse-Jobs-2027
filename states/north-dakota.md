@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in North Dakota (2027)"
-description: "835 open registered nurse jobs in North Dakota, at Converdia Health Staffing, Health Advocates Network, TotalMed and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in North Dakota, at Coast Medical Service, Voca Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in North Dakota (2027)

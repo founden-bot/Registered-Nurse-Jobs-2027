@@ -1,11 +1,11 @@
 ---
 title: "Oncology Nurse Jobs (2027)"
-description: "33 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+description: "32 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Oncology Nurse Jobs (2027)
 
-**33 open jobs whose title names this work, in 24 states and Washington, DC. Updated Dec 31, 2026.**
+**32 open jobs whose title names this work, in 23 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -29,7 +29,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Providence | [RN - 5N Medical Oncology](https://nursingjobs.now/jobs/providence/rn-5n-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$79.13/hr | Nov 19 |
 | Hospital Sisters Health System | [Neurology, Oncology, & Surgical Registered Nurse RN](https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-oncology-surgical-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Endeavor Health | [Clinical Nurse Coordinator-Oncology-Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $45.21 - $70.08/hour | Nov 9 |
-| RWJBarnabas Health | [Registered Nurse (RN) Cancer Ctr - Office Practice](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-cancer-ctr-office-practice?utm_source=github&utm_medium=rn-jobs-list) | Livingston Township, NJ | $47.85-$76.27/hr | Oct 30 |
 | Endeavor Health | [Registered Nurse - Surgical/Oncology - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-surgical-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst, IL | $37.25 - $57.74/hour | Oct 19 |
 | Cone Health | [RN Inpatient Oncology - FT nights $8k sign-on](https://nursingjobs.now/jobs/cone-health/rn-inpatient-oncology-ft-nights-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Sep 15 |
 | ARMStaffing | [Travel RN Oncology - Hurricane, WV - $2059 Est. Wkly - Hurricane, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-hurricane-wv-2059-est-wkly-hurricane-wv?utm_source=github&utm_medium=rn-jobs-list) | Hurricane, WV | $2059/wk | Dec 31 |

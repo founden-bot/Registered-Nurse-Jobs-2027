@@ -1,11 +1,11 @@
 ---
 title: "ICU Nurse Jobs (2027)"
-description: "179 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "178 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ICU Nurse Jobs (2027)
 
-**179 open jobs whose title names this work, in 49 states and Washington, DC. Updated Dec 31, 2026.**
+**178 open jobs whose title names this work, in 49 states and Washington, DC. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -16,7 +16,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Geisinger | [RN - Registered Nurse - Medical ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-medical-icu?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 30 |
-| Providence | [RN - Intensive Care Unit](https://nursingjobs.now/jobs/providence/rn-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $50.8-$93.51/hr | Dec 30 |
 | Providence | [RN Fellow - Surgical ICU - PRMCE February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-surgical-icu-prmce-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Everett, WA | $47.73-$89.59/hr | Dec 30 |
 | Endeavor Health | [RN - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Highland Park, Chicago and 2 more, IL | $37.25 - $57.74/hour | Dec 29 |
 | Geisinger | [RN - Registered Nurse - ICU](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Scranton and Wilkes-Barre, PA |  | Dec 29 |
@@ -25,6 +24,7 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 29 |
 | Ochsner Health | [RN- SICU- OMC Jeff Hwy](https://nursingjobs.now/jobs/ochsner-health/rn-sicu-omc-jeff-hwy?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Dec 29 |
 | Ochsner Health | [RN Critical Care- OLGMC ICU- Full Time](https://nursingjobs.now/jobs/ochsner-health/rn-critical-care-olgmc-icu-full-time?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, LA |  | Dec 28 |
+| Providence | [Acute Care Fellow RN - ICU](https://nursingjobs.now/jobs/providence/acute-care-fellow-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Walla Walla, WA | $41.79-$76.73/hr | Dec 28 |
 | Providence | [RN - ICU - Full time - Night](https://nursingjobs.now/jobs/providence/rn-icu-full-time-night?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 23 |
 | Providence | [RN - SICU - FT Night](https://nursingjobs.now/jobs/providence/rn-sicu-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $54.05-$83.9/hr | Dec 22 |
 | Providence | [RN - ICU - Part time - Night](https://nursingjobs.now/jobs/providence/rn-icu-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Fullerton, CA | $54.05-$83.9/hr | Dec 21 |
@@ -61,7 +61,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / ICU - Adults / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-icu-adults-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / ICU - Pediatrics / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-icu-pediatrics-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Intensive Care Unit (ICU)](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-intensive-care-unit-icu?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Nov 10 |
-| Tenet Healthcare | [Registered Nurse (RN) - ICU](https://nursingjobs.now/jobs/tenet-healthcare/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Boca Raton, Palm Beach Gardens and 1 more, FL |  | Nov 10 |
 | Endeavor Health | [RN - ICU Transition Program (PCCU) - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-transition-program-pccu-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst, IL | $37.25 - $57.74/hour | Nov 9 |
 | Ochsner Health | [RN - Neuro ICU - OMC, Jeff Hwy - FT](https://nursingjobs.now/jobs/ochsner-health/rn-neuro-icu-omc-jeff-hwy-ft?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Oct 22 |
 | Ochsner Health | [RN Medical ICU -Jeff Hwy - Full Time Shift of Greatest Need](https://nursingjobs.now/jobs/ochsner-health/rn-medical-icu-jeff-hwy-full-time-shift-of-greatest-need?utm_source=github&utm_medium=rn-jobs-list) | New Orleans, LA |  | Oct 21 |
@@ -165,3 +164,4 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Coast Medical Service | [RN: Surgical Intensive Care Unit (SICU)](https://nursingjobs.now/jobs/coast-medical-service/rn-surgical-intensive-care-unit-sicu?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE |  | Dec 30 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Lander, WY |  | Dec 30 |
 | Converdia Health Staffing | [Travel RN - CCU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-ccu?utm_source=github&utm_medium=rn-jobs-list) | Cody, WY | $1,599-$2,423/wk | Dec 30 |
+| Converdia Health Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Mountain Home, AR | $1,833-$2,801/wk | Dec 30 |

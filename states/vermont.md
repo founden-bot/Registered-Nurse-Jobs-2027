@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Vermont (2027)"
-description: "619 open registered nurse jobs in Vermont, at UVM Health, Central Vermont Medical Center, TotalMed and others, with the pay each posting states. Updated every day."
+description: "619 open registered nurse jobs in Vermont, at UVM Health, Central Vermont Medical Center, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Vermont (2027)

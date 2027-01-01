@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Utah (2027)"
-description: "438 open registered nurse jobs in Utah, at Health Advocates Network, LifePoint Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "438 open registered nurse jobs in Utah, at THP Healthcare Staffing, Advantis Medical, Malone Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Utah (2027)

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Seattle, WA (2027)"
-description: "17 open registered nurse jobs in Seattle, Washington, with the pay each posting states. Updated every day."
+description: "12 open registered nurse jobs in Seattle, Washington, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Seattle, WA (2027)
 
-**17 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 1,584 registered nurse jobs in the Seattle, WA area](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list).
+**12 open registered nurse jobs in Seattle, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 1,584 registered nurse jobs in the Seattle, WA area](https://nursingjobs.now/occupations/registered-nurse/in/seattle-wa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -15,12 +15,7 @@ description: "17 open registered nurse jobs in Seattle, Washington, with the pay
 |---|---|---|---|
 | Providence | [RN - Medical Surgical](https://nursingjobs.now/jobs/providence/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | $36.08-$105.50/hr | Dec 31 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | $42.89-$93.51/hr | Dec 30 |
-| Providence | [RN - Intensive Care Unit](https://nursingjobs.now/jobs/providence/rn-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 30 |
 | Providence | [RN - Medical Oncology](https://nursingjobs.now/jobs/providence/rn-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | $42.72-$93.51/hr | Dec 30 |
-| Providence | [RN - Orthopedic Surgery](https://nursingjobs.now/jobs/providence/rn-orthopedic-surgery?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 30 |
-| Providence | [RN - General Medical](https://nursingjobs.now/jobs/providence/rn-general-medical?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 29 |
-| Providence | [RN - Gyn Surgical](https://nursingjobs.now/jobs/providence/rn-gyn-surgical?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 29 |
-| Providence | [RN - Neuro Epilepsy](https://nursingjobs.now/jobs/providence/rn-neuro-epilepsy?utm_source=github&utm_medium=rn-jobs-list) | $50.8-$93.51/hr | Dec 29 |
 | UnitedHealth Group | [RN ASC OR First Hill Surgery Center](https://nursingjobs.now/jobs/unitedhealth-group/rn-asc-or-first-hill-surgery-center?utm_source=github&utm_medium=rn-jobs-list) | $29 - $52 per hour | Dec 21 |
 | AMN Healthcare | [Registered Nurse – Case Management- Case Manager](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-case-management-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $1,515-$3,870/wk | Dec 31 |
 | Compassus | [Hospice Registered Nurse Case Manager](https://nursingjobs.now/jobs/compassus/hospice-registered-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |

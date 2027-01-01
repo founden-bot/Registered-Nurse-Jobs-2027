@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maryland (2027)"
-description: "1,880 open registered nurse jobs in Maryland, at UnitedHealth Group, ChristianaCare, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "1,880 open registered nurse jobs in Maryland, at ChristianaCare, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maryland (2027)
@@ -23,7 +23,7 @@ By city: [Baltimore](../cities/baltimore-md.md) (23), [Elkton](../cities/elkton-
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,762), [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,655), [Baltimore, MD](https://nursingjobs.now/occupations/registered-nurse/in/baltimore-md?utm_source=github&utm_medium=rn-jobs-list) (1,091), [Hagerstown, MD](https://nursingjobs.now/occupations/registered-nurse/in/hagerstown-md?utm_source=github&utm_medium=rn-jobs-list) (162), [Lexington Park, MD](https://nursingjobs.now/occupations/registered-nurse/in/lexington-park-md?utm_source=github&utm_medium=rn-jobs-list) (150), [Salisbury, MD](https://nursingjobs.now/occupations/registered-nurse/in/salisbury-md?utm_source=github&utm_medium=rn-jobs-list) (16).
 
-**1,880 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.82 and $49.10, with $46.00 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
+**1,880 open in Maryland. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $40.82 and $49.10, with $46.00 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/maryland?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | ChristianaCare | [Registered Nurse (RN) Cecil Campus Float Pool part-time Night shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cecil-campus-float-pool-part-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 3 |
 | ChristianaCare | [Registered Nurse (RN) - Night Shift - Surgical Specialty Unit - Part-Time - 24 hours per week - Union Hospital - Maryland](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-night-shift-surgical-specialty-unit-part-time-24-hours-per-week-union?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Nov 30 |
 | BAYADA Home Health Care | [Registered Nurse On-Call - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-on-call-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Baltimore and Towson, MD |  | Nov 2 |
+| Autumn Lake Healthcare at Braddock Heights | [RN Supervisor](https://nursingjobs.now/jobs/autumn-lake-healthcare-at-braddock-heights/rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Frederick, MD |  | Sep 25 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Westminster, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-westminster-md?utm_source=github&utm_medium=rn-jobs-list) | Westminster, MD | $1979.49/wk | Dec 31 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Randallstown, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-randallstown-md?utm_source=github&utm_medium=rn-jobs-list) | Randallstown, MD | $2,049-$2,162/wk | Dec 31 |
 | OneStaff Medical | [Travel Registered Nurse RN Long Term Acute Care LTAC - Baltimore, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-long-term-acute-care-ltac-baltimore-md?utm_source=github&utm_medium=rn-jobs-list) | Baltimore, MD | $1838.15/wk | Dec 31 |

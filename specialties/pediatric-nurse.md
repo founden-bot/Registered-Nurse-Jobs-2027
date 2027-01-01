@@ -1,11 +1,11 @@
 ---
 title: "Peds Nurse Jobs (2027)"
-description: "47 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
+description: "48 open jobs whose title says Peds nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Peds Nurse Jobs (2027)
 
-**47 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
+**48 open jobs whose title names this work, in 25 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -29,7 +29,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | IU Health | [Registered Nurse - Pediatric and Women Services](https://nursingjobs.now/jobs/iu-health/registered-nurse-pediatric-and-women-services?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 21 |
 | Maxim Healthcare Services | [RN - Pediatric Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Corbin, KY | $29-$42/hr | Dec 21 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric & Adult Home](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list) | Escondido, CA | $ 38 / per hour | Dec 21 |
-| Providence | [Clinic RN - Pediatrics](https://nursingjobs.now/jobs/providence/clinic-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $42.04-$65.27/hr | Dec 21 |
 | IU Health | [Registered Nurse-Pediatric-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-pediatric-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 18 |
 | Maxim Healthcare Services | [Overnight Pediatric RN](https://nursingjobs.now/jobs/maxim-healthcare-services/overnight-pediatric-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler, AZ | $40 - $42 per hour | Dec 18 |
 | Maxim Healthcare Services | [RN Peds Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-peds-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Lawrenceburg, KY | $30 - $33 per hour | Dec 18 |
@@ -51,6 +50,8 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | BAYADA Home Health Care | [RN – Private Duty Pediatric Care](https://nursingjobs.now/jobs/bayada/rn-private-duty-pediatric-care?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE | $39-$43/hr | Nov 25 |
 | UVM Health | [Registered Nurse - Inpatient Pediatrics](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Nov 21 |
 | BAYADA Home Health Care | [RN STAT Pediatric Nursing Team](https://nursingjobs.now/jobs/bayada/rn-stat-pediatric-nursing-team?utm_source=github&utm_medium=rn-jobs-list) | Mount Laurel Township, NJ | $45-$50 per hour | Nov 19 |
+| Care Options for Kids | [New Graduate Pediatric Nurse RN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-pediatric-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Pittsburgh, PA | $62400.00 - $76960.00 / year | Nov 5 |
+| Care Options for Kids | [New Graduate Pediatric Nurse RN/LPN](https://nursingjobs.now/jobs/care-options-for-kids/new-graduate-pediatric-nurse-rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | Meadville, PA | $58240.00 - $62400.00 / year | Nov 5 |
 | Care Options for Kids | [Pediatric Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Killeen, Grand Prairie and 23 more, TX |  | Nov 5 |
 | Care Options for Kids | [Pediatric Registered Nurse (RN) - $1000 Bonus (Nights)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn-1000-bonus-nights?utm_source=github&utm_medium=rn-jobs-list) | El Paso, TX | $30.00 - $37.00 / hour | Nov 5 |
 | Care Options for Kids | [RN / LPN - Pediatric Registered Nurse / Pediatric Licensed Practical Nurse](https://nursingjobs.now/jobs/care-options-for-kids/rn-lpn-pediatric-registered-nurse-pediatric-licensed-practical-nurse?utm_source=github&utm_medium=rn-jobs-list) | Allendale, NJ | $85280.00 - $87360.00 / year | Nov 5 |

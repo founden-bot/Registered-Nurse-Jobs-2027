@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Ohio (2027)"
-description: "4,950 open registered nurse jobs in Ohio, at Maxim Healthcare Services, TotalMed, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "4,950 open registered nurse jobs in Ohio, at Maxim Healthcare Services, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Ohio (2027)

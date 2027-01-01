@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,865 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "3,865 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)
@@ -23,19 +23,17 @@ By city: [Boston](../cities/boston-ma.md) (15), [Worcester](../cities/worcester-
 
 Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/registered-nurse/in/boston-ma?utm_source=github&utm_medium=rn-jobs-list) (2,790), [Worcester, MA](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list) (573), [Providence, RI](https://nursingjobs.now/occupations/registered-nurse/in/providence-ri?utm_source=github&utm_medium=rn-jobs-list) (518), [Springfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/springfield-ma?utm_source=github&utm_medium=rn-jobs-list) (357), [Pittsfield, MA](https://nursingjobs.now/occupations/registered-nurse/in/pittsfield-ma?utm_source=github&utm_medium=rn-jobs-list) (202), [Barnstable Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/barnstable-town-ma?utm_source=github&utm_medium=rn-jobs-list) (109), [Amherst Town, MA](https://nursingjobs.now/occupations/registered-nurse/in/amherst-town-ma?utm_source=github&utm_medium=rn-jobs-list) (84).
 
-**3,865 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.16 and $63.52, with $57.50 in the middle. The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
+**3,865 open in Massachusetts. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $52.16 and $63.52, with $57.50 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/massachusetts?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Chicopee, Hampden and 2 more, MA |  | Dec 31 |
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Winchester, Medford and 12 more, MA |  | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Franklin, MA |  | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse - Pediatric Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-pediatric-homecare?utm_source=github&utm_medium=rn-jobs-list) | Hanover, MA | $50 - $54 / per hour | Dec 30 |
 | Maxim Healthcare Services | [RN/LPN - Private Duty Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-private-duty-homecare?utm_source=github&utm_medium=rn-jobs-list) | Brockton and Plympton, MA | $39 - $42 / per hour | Dec 30 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Wakefield and Plymouth, MA |  | Dec 30 |
 | Maxim Healthcare Services | [RN Homecare - Indian Orchard](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-indian-orchard?utm_source=github&utm_medium=rn-jobs-list) | Ludlow, MA | $50-53/hr | Dec 29 |
 | Maxim Healthcare Services | [RN - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Plymouth, MA | $30-$54/hr | Dec 29 |
-| DaVita | [Registered Nurse RN](https://nursingjobs.now/jobs/davita/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Fitchburg, MA |  | Dec 28 |
 | UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Millbury and Worcester, MA | $30.83-$59.85/hr | Dec 28 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wakefield, MA |  | Dec 28 |
 | Dana-Farber Cancer Institute | [Registered Nurse (RN), Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Cambridge and Boston, MA | $44.14 - $109.51/hour | Dec 23 |

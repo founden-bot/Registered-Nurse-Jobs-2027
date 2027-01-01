@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Mexico (2027)"
-description: "1,173 open registered nurse jobs in New Mexico, at TotalMed, Malone Healthcare, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "1,173 open registered nurse jobs in New Mexico, at Coast Medical Service, Cross Country Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Mexico (2027)

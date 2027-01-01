@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wisconsin (2027)"
-description: "3,032 open registered nurse jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, TotalMed and others, with the pay each posting states. Updated every day."
+description: "3,032 open registered nurse jobs in Wisconsin, at ThedaCare, Maxim Healthcare Services, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wisconsin (2027)

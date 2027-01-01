@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Spokane, WA (2027)"
-description: "21 open registered nurse jobs in Spokane, Washington, with the pay each posting states. Updated every day."
+description: "24 open registered nurse jobs in Spokane, Washington, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Spokane, WA (2027)
 
-**21 open registered nurse jobs in Spokane, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 496 registered nurse jobs in the Spokane, WA area](https://nursingjobs.now/occupations/registered-nurse/in/spokane-wa?utm_source=github&utm_medium=rn-jobs-list).
+**24 open registered nurse jobs in Spokane, WA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 496 registered nurse jobs in the Spokane, WA area](https://nursingjobs.now/occupations/registered-nurse/in/spokane-wa?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -27,6 +27,9 @@ description: "21 open registered nurse jobs in Spokane, Washington, with the pay
 | Providence | [Assistant Nurse Manager](https://nursingjobs.now/jobs/providence/assistant-nurse-manager?utm_source=github&utm_medium=rn-jobs-list) | $53.7-$84.78/hr | Dec 29 |
 | Providence | [RN - Cardiac Telemetry](https://nursingjobs.now/jobs/providence/rn-cardiac-telemetry?utm_source=github&utm_medium=rn-jobs-list) | $44.51-$85.7/hr | Dec 29 |
 | Providence | [RN - Float Women and Children](https://nursingjobs.now/jobs/providence/rn-float-women-and-children?utm_source=github&utm_medium=rn-jobs-list) | $44.51-$85.7/hr | Dec 29 |
+| Providence | [Clinic RN - GI Liver and Pancreas Clinic](https://nursingjobs.now/jobs/providence/clinic-rn-gi-liver-and-pancreas-clinic?utm_source=github&utm_medium=rn-jobs-list) | $37.41-$58.08/hr | Dec 28 |
+| Providence | [Assistant Nurse Manager - Pediatric ICU](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-pediatric-icu?utm_source=github&utm_medium=rn-jobs-list) | $53.7-$84.78/hr | Dec 25 |
+| Providence | [Acute Care RN - Emergency Services](https://nursingjobs.now/jobs/providence/acute-care-rn-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | $36.08-$80.78/hr | Dec 24 |
 | ARMStaffing | [Travel RN ER - Spokane, WA - $2268 Est. Wkly - Spokane, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-spokane-wa-2268-est-wkly-spokane-wa?utm_source=github&utm_medium=rn-jobs-list) | $2268.8/wk | Dec 31 |
 | ARMStaffing | [Travel RN Endoscopy - Spokane, WA - $2516 Est. Wkly - Spokane, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-endoscopy-spokane-wa-2516-est-wkly-spokane-wa?utm_source=github&utm_medium=rn-jobs-list) | $2516/wk | Dec 31 |
 | Coast Medical Service | [RN: Home Health](https://nursingjobs.now/jobs/coast-medical-service/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "711 open registered nurse jobs in Alaska, at Providence, Converdia Health Staffing, Health Advocates Network and others, with the pay each posting states. Updated every day."
+description: "711 open registered nurse jobs in Alaska, at Providence, Coast Medical Service, Voca Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)
@@ -19,7 +19,7 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 24 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 7 contracts
 
-By city: [Anchorage](../cities/anchorage-ak.md) (43), [Kodiak](../cities/kodiak-ak.md) (9)
+By city: [Anchorage](../cities/anchorage-ak.md) (45), [Kodiak](../cities/kodiak-ak.md) (9)
 
 Every open job by city area, with pay and employers: [Anchorage, AK](https://nursingjobs.now/occupations/registered-nurse/in/anchorage-ak?utm_source=github&utm_medium=rn-jobs-list) (282).
 
@@ -31,14 +31,10 @@ Every open job by city area, with pay and employers: [Anchorage, AK](https://nur
 | Providence | [RN - Mother Baby](https://nursingjobs.now/jobs/providence/rn-mother-baby?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$82.60/hr | Dec 30 |
 | Providence | [RN - Emergency Department](https://nursingjobs.now/jobs/providence/rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $42.89-$93.51/hr | Dec 30 |
 | Providence | [RN - Operating Room](https://nursingjobs.now/jobs/providence/rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$94.06/hr | Dec 30 |
-| Providence | [RN Fellow - Care Manager - Alaska February 2027 Cohort](https://nursingjobs.now/jobs/providence/rn-fellow-care-manager-alaska-february-2027-cohort?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 28 |
 | Providence | [RN - Providence Kodiak Specialty Clinic](https://nursingjobs.now/jobs/providence/rn-providence-kodiak-specialty-clinic?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 24 |
-| Providence | [Minimum Data Set RN - LTC - Kodiak](https://nursingjobs.now/jobs/providence/minimum-data-set-rn-ltc-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Dec 22 |
-| Providence | [Clinic RN - Pediatrics](https://nursingjobs.now/jobs/providence/clinic-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $42.04-$65.27/hr | Dec 21 |
 | Providence | [RN - Providence Crisis Stabilization Center](https://nursingjobs.now/jobs/providence/rn-providence-crisis-stabilization-center?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 19 |
 | Providence | [RN - Progressive Care Unit](https://nursingjobs.now/jobs/providence/rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $41.74-$93.51/hr | Dec 18 |
 | Providence | [RN - Operating Room 0.9 Night](https://nursingjobs.now/jobs/providence/rn-operating-room-0-9-night?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 18 |
-| Providence | [Supervisor Long Term Care RN - Seward](https://nursingjobs.now/jobs/providence/supervisor-long-term-care-rn-seward?utm_source=github&utm_medium=rn-jobs-list) | Seward, AK | $49.31-$76.56/hr | Dec 18 |
 | Providence | [RN - Cardiac Surgery Unit](https://nursingjobs.now/jobs/providence/rn-cardiac-surgery-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 17 |
 | Providence | [Advanced Specialty Staff RN - Forensic Nurse](https://nursingjobs.now/jobs/providence/advanced-specialty-staff-rn-forensic-nurse?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 17 |
 | Providence | [RN – 3W Orthopedic](https://nursingjobs.now/jobs/providence/rn-3w-orthopedic?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Dec 17 |
@@ -52,11 +48,15 @@ Every open job by city area, with pay and employers: [Anchorage, AK](https://nur
 | Providence | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/providence/rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 19 |
 | Providence | [RN - Interventional Neurology](https://nursingjobs.now/jobs/providence/rn-interventional-neurology?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 19 |
 | Providence | [RN - 5N Medical Oncology](https://nursingjobs.now/jobs/providence/rn-5n-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$79.13/hr | Nov 19 |
-| Providence | [RN - Long Term Care Per Diem - Seward](https://nursingjobs.now/jobs/providence/rn-long-term-care-per-diem-seward?utm_source=github&utm_medium=rn-jobs-list) | Seward, AK | $43.82-$68.03/hr | Nov 18 |
 | Providence | [RN - Nursing Resource Pool](https://nursingjobs.now/jobs/providence/rn-nursing-resource-pool?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $44.16-$77.58/hr | Nov 18 |
 | Providence | [RN - Renal Care Unit](https://nursingjobs.now/jobs/providence/rn-renal-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 16 |
 | Providence | [RN - Providence Youth Behavior Health Center](https://nursingjobs.now/jobs/providence/rn-providence-youth-behavior-health-center?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 2 |
 | Providence | [RN - Operating Room - Per Diem - Kodiak](https://nursingjobs.now/jobs/providence/rn-operating-room-per-diem-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $42.64-$63.95/hr | Oct 28 |
+| Providence | [RN - Medical Surgical - Kodiak](https://nursingjobs.now/jobs/providence/rn-medical-surgical-kodiak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak, AK | $47.36-$71.04/hr | Oct 22 |
+| Providence | [RN - MedSurg and Rehab Part Time - St Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-part-time-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 10 |
+| Providence | [RN - High Acuity Part Time - St Elias](https://nursingjobs.now/jobs/providence/rn-high-acuity-part-time-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 10 |
+| Providence | [RN – High Acuity - St Elias](https://nursingjobs.now/jobs/providence/rn-high-acuity-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 9 |
+| Providence | [RN - MedSurg and Rehab - St. Elias](https://nursingjobs.now/jobs/providence/rn-medsurg-and-rehab-st-elias?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $47.31-$73.44/hr | Oct 9 |
 | Prime Time Healthcare | [Travel RN PACU - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-pacu-anchorage-ak?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $2186.88-$2444.16/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN Clinic - Soldotna, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-clinic-soldotna-ak?utm_source=github&utm_medium=rn-jobs-list) | Soldotna, AK | $2391.9-$2673.3/wk | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Kodiak Island, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-kodiak-island-ak?utm_source=github&utm_medium=rn-jobs-list) | Kodiak Island, AK | $2296.22-$2566.37/wk | Dec 31 |

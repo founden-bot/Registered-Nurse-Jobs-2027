@@ -132,7 +132,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/mountain-home-ar
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/mullins-sc.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/muncie-in.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/murfreesboro-tn.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/nampa-id.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/naperville-il.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/nashua-nh.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/nashville-tn.html
@@ -230,7 +229,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/cone-health.h
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/converdia-health-staffing.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/convergence-medical-staffing.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/cross-country-healthcare.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/davita.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/endeavor-health.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/fastaff.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/fresenius-medical-care.html

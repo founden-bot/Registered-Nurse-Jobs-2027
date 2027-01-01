@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arkansas (2027)"
-description: "1,005 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Health Advocates Network and others, with the pay each posting states. Updated every day."
+description: "1,005 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arkansas (2027)

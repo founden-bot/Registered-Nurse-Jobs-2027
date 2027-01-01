@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "591 open registered nurse jobs in Idaho, at Talent4Health, TotalMed, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "591 open registered nurse jobs in Idaho, at Coast Medical Service, Modern Healthcare Solutions, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)
@@ -18,16 +18,15 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ID&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 21 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ID&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 10 contracts
 
-By city: [Lewiston](../cities/lewiston-id.md) (12), [Pocatello](../cities/pocatello-id.md) (9), [Boise](../cities/boise-id.md) (8), [Nampa](../cities/nampa-id.md) (5)
+By city: [Lewiston](../cities/lewiston-id.md) (12), [Pocatello](../cities/pocatello-id.md) (9), [Boise](../cities/boise-id.md) (8)
 
 Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/registered-nurse/in/boise-id?utm_source=github&utm_medium=rn-jobs-list) (312), [Lewiston, ID](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-id?utm_source=github&utm_medium=rn-jobs-list) (76), [Pocatello, ID](https://nursingjobs.now/occupations/registered-nurse/in/pocatello-id?utm_source=github&utm_medium=rn-jobs-list) (69), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/registered-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=rn-jobs-list) (39), [Idaho Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/idaho-falls-id?utm_source=github&utm_medium=rn-jobs-list) (39), [Twin Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/twin-falls-id?utm_source=github&utm_medium=rn-jobs-list) (33), [Logan, UT](https://nursingjobs.now/occupations/registered-nurse/in/logan-ut?utm_source=github&utm_medium=rn-jobs-list) (14).
 
-**591 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.50 and $55.00, with $48.48 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
+**591 open in Idaho. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $42.50 and $55.00, with $48.48 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, Lewiston and 3 more, ID |  | Dec 30 |
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Fruitland, Nampa and 1 more, ID |  | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Adult Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-adult-patient?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, ID | $45 - $50 per hour | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric?utm_source=github&utm_medium=rn-jobs-list) | Moscow, ID | $50 per hour | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Private Duty Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-private-duty-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lewiston, ID | $32-$55/hr | Dec 30 |

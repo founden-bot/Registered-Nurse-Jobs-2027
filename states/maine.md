@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Maine (2027)"
-description: "837 open registered nurse jobs in Maine, at Maxim Healthcare Services, Health Advocates Network, TotalMed and others, with the pay each posting states. Updated every day."
+description: "837 open registered nurse jobs in Maine, at Maxim Healthcare Services, Coast Medical Service, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Maine (2027)

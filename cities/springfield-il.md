@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Springfield, IL (2027)"
-description: "21 open registered nurse jobs in Springfield, Illinois, with the pay each posting states. Updated every day."
+description: "19 open registered nurse jobs in Springfield, Illinois, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Springfield, IL (2027)
 
-**21 open registered nurse jobs in Springfield, IL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 229 registered nurse jobs in the Springfield, IL area](https://nursingjobs.now/occupations/registered-nurse/in/springfield-il?utm_source=github&utm_medium=rn-jobs-list).
+**19 open registered nurse jobs in Springfield, IL, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all 229 registered nurse jobs in the Springfield, IL area](https://nursingjobs.now/occupations/registered-nurse/in/springfield-il?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -14,7 +14,6 @@ description: "21 open registered nurse jobs in Springfield, Illinois, with the p
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Hospital Sisters Health System | [Registered Nurse (RN)](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | $30.50-$51/hr | Dec 23 |
-| Springfield Clinic | [ASC Registered Nurse - OR (Sign-on Bonus available)](https://nursingjobs.now/jobs/springfield-clinic/asc-registered-nurse-or-sign-on-bonus-available?utm_source=github&utm_medium=rn-jobs-list) | $35.87-$53.82/hr | Dec 21 |
 | Hospital Sisters Health System | [Registered Nurse (RN) OR](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-or?utm_source=github&utm_medium=rn-jobs-list) | $34-$55.50/hr | Dec 17 |
 | Maxim Healthcare Services | [RN Homecare- Springfield](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-springfield?utm_source=github&utm_medium=rn-jobs-list) | $ 31-33 / hour | Dec 16 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Interventional Radiology](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | $34.00 - $51.00/hour | Dec 10 |
@@ -29,7 +28,6 @@ description: "21 open registered nurse jobs in Springfield, Illinois, with the p
 | Hospital Sisters Health System | [Orthopedics Registered Nurse (RN)](https://nursingjobs.now/jobs/hospital-sisters-health-system/orthopedics-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | $34.00 - $51.00/hour | Nov 16 |
 | Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | $34.00 - $51.00/hour | Nov 16 |
 | Hospital Sisters Health System | [Registered Nurse (RN) CVICU](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | $34.00 - $51.00/hour | Nov 16 |
-| Springfield Clinic | [RN/LPN - OB 1st](https://nursingjobs.now/jobs/springfield-clinic/rn-lpn-ob-1st?utm_source=github&utm_medium=rn-jobs-list) | $30.76-$46.14/hr | Nov 13 |
 | Prime Time Healthcare | [Travel RN CVOR - Springfield, IL](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvor-springfield-il?utm_source=github&utm_medium=rn-jobs-list) | $2460.24-$2749.68/wk | Dec 31 |
 | Pulse Healthcare Services | [RN, L&D](https://nursingjobs.now/jobs/pulse-healthcare-services/rn-l-d?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | $1,592-$4,049/wk | Dec 31 |

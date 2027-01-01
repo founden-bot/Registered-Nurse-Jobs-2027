@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New York (2027)"
-description: "4,530 open registered nurse jobs in New York, at Glens Falls Hospital, UnitedHealth Group, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "4,530 open registered nurse jobs in New York, at Glens Falls Hospital, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New York (2027)
@@ -24,7 +24,7 @@ By city: [Rochester](../cities/rochester-ny.md) (12), [Utica](../cities/utica-ny
 
 Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list) (3,485), [Rochester, NY](https://nursingjobs.now/occupations/registered-nurse/in/rochester-ny?utm_source=github&utm_medium=rn-jobs-list) (1,005), [Albany, NY](https://nursingjobs.now/occupations/registered-nurse/in/albany-ny?utm_source=github&utm_medium=rn-jobs-list) (642), [Syracuse, NY](https://nursingjobs.now/occupations/registered-nurse/in/syracuse-ny?utm_source=github&utm_medium=rn-jobs-list) (306), [Utica, NY](https://nursingjobs.now/occupations/registered-nurse/in/utica-ny?utm_source=github&utm_medium=rn-jobs-list) (200), [Binghamton, NY](https://nursingjobs.now/occupations/registered-nurse/in/binghamton-ny?utm_source=github&utm_medium=rn-jobs-list) (175), [Buffalo, NY](https://nursingjobs.now/occupations/registered-nurse/in/buffalo-ny?utm_source=github&utm_medium=rn-jobs-list) (126), [Kiryas Joel, NY](https://nursingjobs.now/occupations/registered-nurse/in/kiryas-joel-ny?utm_source=github&utm_medium=rn-jobs-list) (106), [Watertown, NY](https://nursingjobs.now/occupations/registered-nurse/in/watertown-ny?utm_source=github&utm_medium=rn-jobs-list) (78), [Glens Falls, NY](https://nursingjobs.now/occupations/registered-nurse/in/glens-falls-ny?utm_source=github&utm_medium=rn-jobs-list) (77), [Kingston, NY](https://nursingjobs.now/occupations/registered-nurse/in/kingston-ny?utm_source=github&utm_medium=rn-jobs-list) (28).
 
-**4,530 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.00 and $55.00, with $47.06 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
+**4,530 open in New York. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $45.00 and $55.00, with $47.06 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,7 +36,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Glens Falls Hospital | [Registered Nurse (RN) - Emergency Department](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Dec 23 |
 | Glens Falls Hospital | [Registered Nurse (RN) - Crisis Services Unit](https://nursingjobs.now/jobs/glens-falls-hospital/registered-nurse-rn-crisis-services-unit?utm_source=github&utm_medium=rn-jobs-list) | Glens Falls, NY | $38.00 - $62.74 per hour | Dec 22 |
 | UnitedHealth Group | [Registered Nurse - Infusion](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Fishkill and Mount Kisco, NY | $29.00 - $52.00 per hour | Dec 21 |
-| Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |
 | UnitedHealth Group | [Home Health RN, Middle Westchester County](https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn-middle-westchester-county?utm_source=github&utm_medium=rn-jobs-list) | Hawthorne, NY | $41.71 - $62.57 hourly | Dec 17 |
 | Ro Health | [RN School Nurse Oneida County (17295)](https://nursingjobs.now/jobs/ro-health/rn-school-nurse-oneida-county-17295?utm_source=github&utm_medium=rn-jobs-list) | Utica, NY | $40/hr - $48/hr | Dec 8 |
 | Ro Health | [School Nurse RN (Syracuse Area)](https://nursingjobs.now/jobs/ro-health/school-nurse-rn-syracuse-area?utm_source=github&utm_medium=rn-jobs-list) | Syracuse, NY | $40/hr | Dec 8 |

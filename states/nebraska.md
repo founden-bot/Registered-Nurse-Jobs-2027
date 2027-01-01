@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nebraska (2027)"
-description: "1,040 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, TotalMed, Pediatric Home Service and others, with the pay each posting states. Updated every day."
+description: "1,040 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, Coast Medical Service, Children's Nebraska and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nebraska (2027)

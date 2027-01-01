@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Carolina (2027)"
-description: "2,444 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "2,444 open registered nurse jobs in South Carolina, at MUSC Health, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Carolina (2027)
@@ -24,11 +24,10 @@ By city: [Florence](../cities/florence-sc.md) (17), [Charleston](../cities/charl
 
 Every open job by city area, with pay and employers: [Charlotte, NC](https://nursingjobs.now/occupations/registered-nurse/in/charlotte-nc?utm_source=github&utm_medium=rn-jobs-list) (1,225), [Charleston, SC](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list) (569), [Augusta, GA](https://nursingjobs.now/occupations/registered-nurse/in/augusta-ga?utm_source=github&utm_medium=rn-jobs-list) (522), [Columbia, SC](https://nursingjobs.now/occupations/registered-nurse/in/columbia-sc?utm_source=github&utm_medium=rn-jobs-list) (404), [Florence, SC](https://nursingjobs.now/occupations/registered-nurse/in/florence-sc?utm_source=github&utm_medium=rn-jobs-list) (351), [Greenville, SC](https://nursingjobs.now/occupations/registered-nurse/in/greenville-sc?utm_source=github&utm_medium=rn-jobs-list) (324), [Hilton Head Island, SC](https://nursingjobs.now/occupations/registered-nurse/in/hilton-head-island-sc?utm_source=github&utm_medium=rn-jobs-list) (132), [Spartanburg, SC](https://nursingjobs.now/occupations/registered-nurse/in/spartanburg-sc?utm_source=github&utm_medium=rn-jobs-list) (129), [Myrtle Beach, SC](https://nursingjobs.now/occupations/registered-nurse/in/myrtle-beach-sc?utm_source=github&utm_medium=rn-jobs-list) (112), [Sumter, SC](https://nursingjobs.now/occupations/registered-nurse/in/sumter-sc?utm_source=github&utm_medium=rn-jobs-list) (83).
 
-**2,444 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.50 and $50.00, with $43.54 in the middle. The 63 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
+**2,444 open in South Carolina. Updated Dec 31, 2026.** Half of the hourly pay in these postings is between $37.50 and $50.00, with $43.54 in the middle. The 62 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/south-carolina?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Orangeburg, Pendleton and 7 more, SC |  | Dec 30 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Greenville, SC |  | Dec 28 |
 | UnitedHealth Group | [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Greenville, Lexington and 5 more, SC | $32.65-$57.13/hr | Dec 20 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Beaufort and West Columbia, SC |  | Dec 20 |
