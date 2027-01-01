@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Delaware (2027)"
-description: "424 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "424 open registered nurse jobs in Delaware, at ChristianaCare, BAYADA Home Health Care, Atlas MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Delaware (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DE&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DE&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [2 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=DE&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results)
 
 By city: [Newark](../cities/newark-de.md) (40), [Wilmington](../cities/wilmington-de.md) (14), [Lewes](../cities/lewes-de.md) (11), [Dover](../cities/dover-de.md) (7)
 

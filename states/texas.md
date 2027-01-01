@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TX&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 111 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TX&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 199 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TX&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 104 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TX&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 185 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TX&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 16 contracts
+
+One schedule from these dates
+
+- [64 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TX&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,015/week across 64 distinct rates
 
 By city: [Dallas](../cities/dallas-tx.md) (21), [Richardson](../cities/richardson-tx.md) (8), [San Antonio](../cities/san-antonio-tx.md) (8), [Houston](../cities/houston-tx.md) (7), [Austin](../cities/austin-tx.md) (6)
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Minnesota (2027)"
-description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,687 open registered nurse jobs in Minnesota, at Sanford Health, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Minnesota (2027)
@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 31 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 29 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 42 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MN&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
+
+One schedule from these dates
+
+- [23 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=MN&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,470/week across 23 distinct rates
 
 By city: [Minneapolis](../cities/minneapolis-mn.md) (9), [Brainerd](../cities/brainerd-mn.md) (8), [St. Paul](../cities/st-paul-mn.md) (6), [St. Louis Park](../cities/st-louis-park-mn.md) (5)
 

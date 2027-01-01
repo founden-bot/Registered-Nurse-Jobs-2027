@@ -15,10 +15,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 86 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 142 contracts
-- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 9 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 84 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 140 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IL&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [43 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=IL&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,406/week across 43 distinct rates
 
 By city: [Springfield](../cities/springfield-il.md) (19), [Chicago](../cities/chicago-il.md) (14), [Rockford](../cities/rockford-il.md) (12), [Arlington Heights](../cities/arlington-heights-il.md) (11), [Naperville](../cities/naperville-il.md) (10), [Evanston](../cities/evanston-il.md) (8), [Elmhurst](../cities/elmhurst-il.md) (5), [Peoria](../cities/peoria-il.md) (5)
 

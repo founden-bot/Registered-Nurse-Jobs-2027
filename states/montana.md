@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Montana (2027)"
-description: "816 open registered nurse jobs in Montana, at Providence, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "816 open registered nurse jobs in Montana, at Providence, AMN Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Montana (2027)
@@ -19,6 +19,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MT&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 14 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MT&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 - [Apr 1 to Apr 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MT&from=2027-04-01&to=2027-04-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3 contracts
+
+One schedule from these dates
+
+- [5 RN contracts starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=40&state=MT&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,485/week across 5 distinct rates
 
 By city: [Missoula](../cities/missoula-mt.md) (10), [Billings](../cities/billings-mt.md) (8), [Bozeman](../cities/bozeman-mt.md) (7)
 

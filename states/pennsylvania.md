@@ -16,8 +16,12 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=PA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 41 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=PA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 38 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=PA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 35 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=PA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 14 contracts
+
+One schedule from these dates
+
+- [17 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=PA&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,183/week across 17 distinct rates
 
 By city: [Wilkes-Barre](../cities/wilkes-barre-pa.md) (14), [Philadelphia](../cities/philadelphia-pa.md) (11), [Danville](../cities/danville-pa.md) (7), [Scranton](../cities/scranton-pa.md) (7), [Uniontown](../cities/uniontown-pa.md) (6)
 

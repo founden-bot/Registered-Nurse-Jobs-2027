@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 89 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 84 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 64 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=IN&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [33 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=IN&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,095/week across 33 distinct rates
 
 By city: [Indianapolis](../cities/indianapolis-in.md) (16), [Bloomington](../cities/bloomington-in.md) (14), [Lafayette](../cities/lafayette-in.md) (11), [Evansville](../cities/evansville-in.md) (8), [Fort Wayne](../cities/fort-wayne-in.md) (8), [Anderson](../cities/anderson-in.md) (6), [Fishers](../cities/fishers-in.md) (5), [Muncie](../cities/muncie-in.md) (5)
 

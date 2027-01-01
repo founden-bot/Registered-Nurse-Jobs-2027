@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alaska (2027)"
-description: "711 open registered nurse jobs in Alaska, at Providence, Coast Medical Service, Voca Healthcare and others, with the pay each posting states. Updated every day."
+description: "711 open registered nurse jobs in Alaska, at Providence, Advantis Medical, Coast Medical Service and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alaska (2027)
@@ -16,8 +16,12 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 24 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 23 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AK&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 7 contracts
+
+One schedule from these dates
+
+- [6 RN contracts starting Jan 25, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=40&state=AK&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,490/week across 6 distinct rates
 
 By city: [Anchorage](../cities/anchorage-ak.md) (45), [Kodiak](../cities/kodiak-ak.md) (9)
 

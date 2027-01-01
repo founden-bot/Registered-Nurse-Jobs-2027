@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nevada (2027)"
-description: "581 open registered nurse jobs in Nevada, at Concentric Healthcare Solutions, Advantis Medical, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "581 open registered nurse jobs in Nevada, at Advantis Medical, Concentric Healthcare Solutions, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nevada (2027)
@@ -16,7 +16,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NV&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NV&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 15 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NV&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 14 contracts
+
+One schedule from these dates
+
+- [9 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=NV&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,497/week across 9 distinct rates
 
 By city: [Reno](../cities/reno-nv.md) (17), [Elko](../cities/elko-nv.md) (15), [Las Vegas](../cities/las-vegas-nv.md) (10)
 

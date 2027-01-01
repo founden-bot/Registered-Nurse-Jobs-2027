@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Wyoming (2027)"
-description: "294 open registered nurse jobs in Wyoming, at Advantis Medical, Malone Healthcare, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "294 open registered nurse jobs in Wyoming, at Advantis Medical, Converdia Health Staffing, Health Advocates Network and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Wyoming (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WY&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 16 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WY&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
+
+One schedule from these dates
+
+- [9 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=WY&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,089/week across 9 distinct rates
 
 By city: [Lander](../cities/lander-wy.md) (18), [Cody](../cities/cody-wy.md) (8), [Cheyenne](../cities/cheyenne-wy.md) (5)
 

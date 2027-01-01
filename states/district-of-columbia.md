@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in District of Columbia (2027)"
-description: "457 open registered nurse jobs in District of Columbia, at Health Carousel Travel Nursing, Coast Medical Service, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "457 open registered nurse jobs in District of Columbia, at Atlas MedStaff, Coast Medical Service, Health Carousel Travel Nursing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in District of Columbia (2027)
@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DC&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 9 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DC&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DC&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=DC&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [4 RN contracts starting Jan 11, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&state=DC&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,490/week across 4 distinct rates
 
 By city: [Washington](../cities/washington-dc.md) (41)
 

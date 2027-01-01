@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,366 open registered nurse jobs in Alabama, at UnitedHealth Group, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,366 open registered nurse jobs in Alabama, at UnitedHealth Group, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)
@@ -16,7 +16,11 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AL&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 4 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 12 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
+
+One schedule from these dates
+
+- [5 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=AL&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,836/week across 5 distinct rates
 
 By city: [Montgomery](../cities/montgomery-al.md) (10), [Birmingham](../cities/birmingham-al.md) (7), [Florence](../cities/florence-al.md) (7), [Gadsden](../cities/gadsden-al.md) (7), [Enterprise](../cities/enterprise-al.md) (5)
 

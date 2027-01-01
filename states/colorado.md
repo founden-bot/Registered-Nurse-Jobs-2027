@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Colorado (2027)"
-description: "2,408 open registered nurse jobs in Colorado, at UnitedHealth Group, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "2,408 open registered nurse jobs in Colorado, at UnitedHealth Group, AMN Healthcare, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Colorado (2027)
@@ -15,10 +15,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 70 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 60 contracts
-- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 66 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 56 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 7 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CO&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [24 RN contracts starting Jan 10, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-10&hours=36&state=CO&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,177/week across 24 distinct rates
 
 By city: [Denver](../cities/denver-co.md) (14), [Colorado Springs](../cities/colorado-springs-co.md) (6), [Glenwood Springs](../cities/glenwood-springs-co.md) (5), [Wheat Ridge](../cities/wheat-ridge-co.md) (5)
 

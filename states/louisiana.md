@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=LA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 9 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=LA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=LA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 19 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=LA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 9 contracts
+
+One schedule from these dates
+
+- [7 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=LA&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,864/week across 7 distinct rates
 
 By city: [Alexandria](../cities/alexandria-la.md) (14), [New Orleans](../cities/new-orleans-la.md) (14), [Baton Rouge](../cities/baton-rouge-la.md) (7), [Kenner](../cities/kenner-la.md) (6), [Lafayette](../cities/lafayette-la.md) (6), [Slidell](../cities/slidell-la.md) (6), [Opelousas](../cities/opelousas-la.md) (5), [Shreveport](../cities/shreveport-la.md) (5)
 

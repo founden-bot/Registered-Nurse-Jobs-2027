@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Florida (2027)"
-description: "7,399 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "7,399 open registered nurse jobs in Florida, at Maxim Healthcare Services, UnitedHealth Group, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Florida (2027)
@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=FL&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 61 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=FL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 129 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=FL&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 58 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=FL&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 118 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=FL&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 13 contracts
+
+One schedule from these dates
+
+- [24 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=FL&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,997/week across 24 distinct rates
 
 By city: [Brandon](../cities/brandon-fl.md) (5), [Panama City](../cities/panama-city-fl.md) (5), [Pensacola](../cities/pensacola-fl.md) (5)
 

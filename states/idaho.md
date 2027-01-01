@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Idaho (2027)"
-description: "591 open registered nurse jobs in Idaho, at Coast Medical Service, Modern Healthcare Solutions, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "591 open registered nurse jobs in Idaho, at Advantis Medical, Coast Medical Service, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Idaho (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ID&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 21 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ID&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 10 contracts
+
+One schedule from these dates
+
+- [11 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=ID&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,217/week across 11 distinct rates
 
 By city: [Lewiston](../cities/lewiston-id.md) (12), [Pocatello](../cities/pocatello-id.md) (9), [Boise](../cities/boise-id.md) (8)
 

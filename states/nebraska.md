@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Nebraska (2027)"
-description: "1,040 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, Coast Medical Service, Children's Nebraska and others, with the pay each posting states. Updated every day."
+description: "1,040 open registered nurse jobs in Nebraska, at Maxim Healthcare Services, AMN Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Nebraska (2027)
@@ -19,6 +19,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NE&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 18 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NE&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NE&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [17 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=NE&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,226/week across 17 distinct rates
 
 By city: [Omaha](../cities/omaha-ne.md) (26), [Lincoln](../cities/lincoln-ne.md) (6)
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Massachusetts (2027)"
-description: "3,865 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, Coast Medical Service and others, with the pay each posting states. Updated every day."
+description: "3,865 open registered nurse jobs in Massachusetts, at Maxim Healthcare Services, UnitedHealth Group, AMN Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Massachusetts (2027)
@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 96 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 133 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MA&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 93 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MA&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 126 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MA&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 22 contracts
+
+One schedule from these dates
+
+- [39 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=MA&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,524/week across 39 distinct rates
 
 By city: [Boston](../cities/boston-ma.md) (15), [Worcester](../cities/worcester-ma.md) (13), [Pittsfield](../cities/pittsfield-ma.md) (8), [Springfield](../cities/springfield-ma.md) (7), [Holyoke](../cities/holyoke-ma.md) (5)
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Mexico (2027)"
-description: "1,173 open registered nurse jobs in New Mexico, at Coast Medical Service, Cross Country Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,173 open registered nurse jobs in New Mexico, at Advantis Medical, Coast Medical Service, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Mexico (2027)
@@ -15,10 +15,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 29 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 37 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 27 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 36 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 10 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NM&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [13 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=NM&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,056/week across 13 distinct rates
 
 By city: [Albuquerque](../cities/albuquerque-nm.md) (11), [Las Cruces](../cities/las-cruces-nm.md) (9), [Farmington](../cities/farmington-nm.md) (7), [Santa Fe](../cities/santa-fe-nm.md) (7), [Alamogordo](../cities/alamogordo-nm.md) (5)
 

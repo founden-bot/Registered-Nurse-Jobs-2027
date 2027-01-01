@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New Hampshire (2027)"
-description: "1,445 open registered nurse jobs in New Hampshire, at Coast Medical Service, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,445 open registered nurse jobs in New Hampshire, at AMN Healthcare, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New Hampshire (2027)
@@ -15,10 +15,14 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 42 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 68 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 41 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 67 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 6 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2 contracts
+
+One schedule from these dates
+
+- [29 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=NH&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,372/week across 29 distinct rates
 
 By city: [Manchester](../cities/manchester-nh.md) (7), [Peterborough](../cities/peterborough-nh.md) (7), [New London](../cities/new-london-nh.md) (6), [Keene](../cities/keene-nh.md) (5), [Lebanon](../cities/lebanon-nh.md) (5), [Nashua](../cities/nashua-nh.md) (5), [Portsmouth](../cities/portsmouth-nh.md) (5)
 

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Mississippi (2027)"
-description: "1,283 open registered nurse jobs in Mississippi, at UnitedHealth Group, Advantis Medical, Pulse Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "1,283 open registered nurse jobs in Mississippi, at UnitedHealth Group, Advantis Medical, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Mississippi (2027)
@@ -17,6 +17,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MS&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 4 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=MS&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 15 contracts
+
+One schedule from these dates
+
+- [7 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=MS&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,803/week across 7 distinct rates
 
 By city: [Vicksburg](../cities/vicksburg-ms.md) (10), [Jackson](../cities/jackson-ms.md) (8), [Flowood](../cities/flowood-ms.md) (7), [Gulfport](../cities/gulfport-ms.md) (5), [Natchez](../cities/natchez-ms.md) (5)
 

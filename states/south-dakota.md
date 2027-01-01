@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in South Dakota (2027)"
-description: "835 open registered nurse jobs in South Dakota, at Coast Medical Service, Modern Healthcare Solutions, Malone Healthcare and others, with the pay each posting states. Updated every day."
+description: "835 open registered nurse jobs in South Dakota, at AMN Healthcare, Coast Medical Service, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in South Dakota (2027)
@@ -18,6 +18,10 @@ Choose a first day of work. Confirm the onboarding deadline with the agency.
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 20 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=SD&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 5 contracts
+
+One schedule from these dates
+
+- [6 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=SD&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,482/week across 6 distinct rates
 
 By city: [Rapid City](../cities/rapid-city-sd.md) (26), [Sioux Falls](../cities/sioux-falls-sd.md) (12)
 

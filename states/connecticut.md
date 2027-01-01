@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Connecticut (2027)"
-description: "1,387 open registered nurse jobs in Connecticut, at UnitedHealth Group, Coast Medical Service, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,387 open registered nurse jobs in Connecticut, at UnitedHealth Group, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Connecticut (2027)
@@ -15,9 +15,13 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CT&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 21 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CT&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 19 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CT&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 21 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=CT&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
+
+One schedule from these dates
+
+- [6 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=CT&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,340/week across 6 distinct rates
 
 By city: [New Haven](../cities/new-haven-ct.md) (16), [Hartford](../cities/hartford-ct.md) (6), [Bridgeport](../cities/bridgeport-ct.md) (5), [Farmington](../cities/farmington-ct.md) (5), [Waterbury](../cities/waterbury-ct.md) (5)
 

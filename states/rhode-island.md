@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Rhode Island (2027)"
-description: "348 open registered nurse jobs in Rhode Island, at UnitedHealth Group, Modern Healthcare Solutions, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "348 open registered nurse jobs in Rhode Island, at UnitedHealth Group, Advantis Medical, Anders Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rhode Island (2027)
@@ -15,8 +15,12 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=RI&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 4 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=RI&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=RI&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
+
+One schedule from these dates
+
+- [1 RN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=RI&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results)
 
 By city: [Providence](../cities/providence-ri.md) (25), [Warwick](../cities/warwick-ri.md) (13), [North Providence](../cities/north-providence-ri.md) (9)
 
