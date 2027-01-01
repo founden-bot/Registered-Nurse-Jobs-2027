@@ -12,12 +12,12 @@ The busiest schedules in the start date search, including jobs outside this list
 
 | First day | License | Hours a week | Open contracts | Median weekly package |
 |---|---|---:|---:|---:|
-| [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 578 | $2,222 (578 rates, 3 agencies) |
-| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 757 | $2,181 (757 rates, 4 agencies) |
-| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 235 | $2,443 (235 rates, 4 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 890 | $2,165 (890 rates, 5 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 233 | $2,531 (233 rates, 5 agencies) |
-| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 547 | $2,156 (538 rates, 4 agencies) |
+| [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 538 | $2,220 (538 rates, 3 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 721 | $2,184 (721 rates, 4 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 227 | $2,443 (227 rates, 4 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 815 | $2,177 (815 rates, 5 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 226 | $2,532 (226 rates, 5 agencies) |
+| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 530 | $2,151 (521 rates, 4 agencies) |
 
 Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.
 
@@ -31,9 +31,9 @@ Jump to: [by state](#by-state), [by city](#by-city), [by specialty](#by-specialt
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2,216 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3,066 contracts
-- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 454 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2,101 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 2,947 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 442 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
 
 ## Remote clinical AI projects
