@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Houston, TX (2027)"
-description: "26 open registered nurse jobs in Houston, Texas, with the pay each posting states. Updated every day."
+description: "27 open registered nurse jobs in Houston, Texas, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Houston, TX (2027)
 
-**26 open registered nurse jobs in Houston, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,500 registered nurse jobs in the Houston, TX area](https://nursingjobs.now/occupations/registered-nurse/in/houston-tx?utm_source=github&utm_medium=rn-jobs-list).
+**27 open registered nurse jobs in Houston, TX, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,500 registered nurse jobs in the Houston, TX area](https://nursingjobs.now/occupations/registered-nurse/in/houston-tx?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "26 open registered nurse jobs in Houston, Texas, with the pay each
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Maxim Healthcare Services | [RN - Skilled Nursing - Houston, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skilled-nursing-houston-tx?utm_source=github&utm_medium=rn-jobs-list) | $35 - $42 / hr | Jan 1 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | $71,640-$125,370/yr | Dec 31 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | Maxim Healthcare Services | [RN Homecare Northwest HTX](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-northwest-htx?utm_source=github&utm_medium=rn-jobs-list) | $36 - 42 / per hour | Dec 28 |

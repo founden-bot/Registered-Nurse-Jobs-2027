@@ -16,7 +16,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WY&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 16 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WY&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 10 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WY&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
 
 One schedule from these dates
 

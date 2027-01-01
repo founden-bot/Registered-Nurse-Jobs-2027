@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Flagstaff, AZ (2027)"
-description: "6 open registered nurse jobs in Flagstaff, Arizona, with the pay each posting states. Updated every day."
+description: "5 open registered nurse jobs in Flagstaff, Arizona, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Flagstaff, AZ (2027)
 
-**6 open registered nurse jobs in Flagstaff, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 220 registered nurse jobs in the Flagstaff, AZ area](https://nursingjobs.now/occupations/registered-nurse/in/flagstaff-az?utm_source=github&utm_medium=rn-jobs-list).
+**5 open registered nurse jobs in Flagstaff, AZ, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 220 registered nurse jobs in the Flagstaff, AZ area](https://nursingjobs.now/occupations/registered-nurse/in/flagstaff-az?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "6 open registered nurse jobs in Flagstaff, Arizona, with the pay e
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [Weekend RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/weekend-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | $74,560 - $111,840/year | Dec 17 |
 | UnitedHealth Group | [Hospice FT RN Case Manager- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-ft-rn-case-manager-flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) | $79,600 - $119,400/year | Dec 1 |
 | UnitedHealth Group | [Hospice RN Case Manager After Hours Weekends- Flagstaff, AZ](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager-after-hours-weekends-flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) | $74,560 - $111,840/year | Dec 1 |

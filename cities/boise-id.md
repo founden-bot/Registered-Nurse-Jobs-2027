@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Boise, ID (2027)"
-description: "15 open registered nurse jobs in Boise, Idaho, with the pay each posting states. Updated every day."
+description: "16 open registered nurse jobs in Boise, Idaho, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Boise, ID (2027)
 
-**15 open registered nurse jobs in Boise, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
+**16 open registered nurse jobs in Boise, ID, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,6 +14,7 @@ description: "15 open registered nurse jobs in Boise, Idaho, with the pay each p
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Anders Group | [Travel ICU Nurse](https://nursingjobs.now/jobs/anders-group/travel-icu-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | $1,699-$3,088/wk | Jan 1 |
 | Gifted Healthcare | [Travel Local Operating Room Registered Nurse (RN) job in Boise, ID - Boise, ID](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-operating-room-registered-nurse-rn-job-in-boise-id-boise-id?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

@@ -13,9 +13,9 @@ description: "24 open registered nurse jobs in Richmond, Virginia, with the pay 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | Maxim Healthcare Services | [RN Private Duty Night Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-night-shifts?utm_source=github&utm_medium=rn-jobs-list) | $40 - $45/hour | Dec 3 |
-| VCU Health | [Registered Nurse (RN) - Pediatric Operating Room - Rotating](https://nursingjobs.now/jobs/vcu-health/registered-nurse-rn-pediatric-operating-room-rotating?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 20 |
 | Addus HomeCare | [Registered Nurse, RN](https://nursingjobs.now/jobs/addus-homecare/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Anders Group | [Travel ICU Nurse](https://nursingjobs.now/jobs/anders-group/travel-icu-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Coast Medical Service | [RN: Medical-Surgical](https://nursingjobs.now/jobs/coast-medical-service/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

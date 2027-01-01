@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Los Angeles, CA (2027)"
-description: "11 open registered nurse jobs in Los Angeles, California, with the pay each posting states. Updated every day."
+description: "12 open registered nurse jobs in Los Angeles, California, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Los Angeles, CA (2027)
 
-**11 open registered nurse jobs in Los Angeles, CA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 2,514 registered nurse jobs in the Los Angeles, CA area](https://nursingjobs.now/occupations/registered-nurse/in/los-angeles-ca?utm_source=github&utm_medium=rn-jobs-list).
+**12 open registered nurse jobs in Los Angeles, CA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 2,514 registered nurse jobs in the Los Angeles, CA area](https://nursingjobs.now/occupations/registered-nurse/in/los-angeles-ca?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,6 +16,7 @@ description: "11 open registered nurse jobs in Los Angeles, California, with the
 | Providence | [RN - Operating Room - Full Time](https://nursingjobs.now/jobs/providence/rn-operating-room-full-time?utm_source=github&utm_medium=rn-jobs-list) | $52.47-$85.55/hr | Dec 31 |
 | Providence | [Care Manager RN - Per Diem - Day](https://nursingjobs.now/jobs/providence/care-manager-rn-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | $57.28-$101/hr | Dec 30 |
 | Providence | [RN - Emergency Full Time Nights](https://nursingjobs.now/jobs/providence/rn-emergency-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | $46.32-$87.29/hr | Dec 21 |
+| Adventist Health | [RN - Lead Care Manager (Full-Time, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-lead-care-manager-full-time-day-shift?utm_source=github&utm_medium=rn-jobs-list) | $62.83-$86.18/hr | Dec 3 |
 | Health Advocates Network | [RN - Behavioral Health](https://nursingjobs.now/jobs/health-advocates-network/rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [RN - Case Manager](https://nursingjobs.now/jobs/health-advocates-network/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Modern Healthcare Solutions | [RN - ER](https://nursingjobs.now/jobs/modern-healthcare-solutions/rn-er?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

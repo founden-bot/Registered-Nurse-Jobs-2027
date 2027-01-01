@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Concentric Healthcare Solutions, wit
 
 # Concentric Healthcare Solutions: registered nurse jobs (2027)
 
-**27 open registered nurse jobs at Concentric Healthcare Solutions, from its own job site. Updated Jan 1, 2027.** [Concentric Healthcare Solutions on NursingJobs.Now](https://nursingjobs.now/employers/concentric-healthcare-solutions?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**26 open registered nurse jobs at Concentric Healthcare Solutions, from its own job site. Updated Jan 1, 2027.** [Concentric Healthcare Solutions on NursingJobs.Now](https://nursingjobs.now/employers/concentric-healthcare-solutions?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "Open registered nurse jobs at Concentric Healthcare Solutions, wit
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
-| [Backfill - Travel - RN - D2 - PCU - Clinical Decision Unit (648) 6:45am - 7:15pm](https://nursingjobs.now/jobs/concentric-healthcare-solutions/backfill-travel-rn-d2-pcu-clinical-decision-unit-648-6-45am-7-15pm?utm_source=github&utm_medium=rn-jobs-list) | Asheville, NC |  | Jan 1 |
 | [Backfill - Travel - RN - L&D - Cost Center (660) - 7:00pm - 7:00am](https://nursingjobs.now/jobs/concentric-healthcare-solutions/backfill-travel-rn-l-d-cost-center-660-7-00pm-7-00am?utm_source=github&utm_medium=rn-jobs-list) | Hendersonville, TN |  | Jan 1 |
 | [Backfill -Travel - RN - Labor & Delivery - CC 708 - 7:00pm - 7:00am](https://nursingjobs.now/jobs/concentric-healthcare-solutions/backfill-travel-rn-labor-delivery-cc-708-7-00pm-7-00am?utm_source=github&utm_medium=rn-jobs-list) | Chattanooga, TN |  | Jan 1 |
 | [CHS Travel:Registered Nurse (RN) / Care Management- days (8a-4:30p)- $80](https://nursingjobs.now/jobs/concentric-healthcare-solutions/chs-travel-registered-nurse-rn-care-management-days-8a-4-30p-80?utm_source=github&utm_medium=rn-jobs-list) | Naples, FL |  | Jan 1 |

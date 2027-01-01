@@ -16,7 +16,6 @@ description: "Open registered nurse jobs at IU Health, with the pay each posting
 | [Registered Nurse- Endoscopy](https://nursingjobs.now/jobs/iu-health/registered-nurse-endoscopy?utm_source=github&utm_medium=rn-jobs-list) | Carmel and Bloomington, IN |  | Dec 31 |
 | [Registered Nurse-Primary Care-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-primary-care-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Monticello, Muncie and 3 more, IN |  | Dec 31 |
 | [Registered Nurse-Psychiatry-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-psychiatry-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 31 |
-| [Registered Nurse - Riley OR - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | [Registered Nurse - Riley OR - FT Special Weekend Option](https://nursingjobs.now/jobs/iu-health/registered-nurse-riley-or-ft-special-weekend-option?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 30 |
 | [RN - Case Manager](https://nursingjobs.now/jobs/iu-health/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, Carmel and 1 more, IN |  | Dec 29 |
 | [Registered Nurse - Radiation Oncology - Ambulatory - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-radiation-oncology-ambulatory-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 29 |
@@ -37,9 +36,10 @@ description: "Open registered nurse jobs at IU Health, with the pay each posting
 | [Assistant Nurse Manager - Maternity Services](https://nursingjobs.now/jobs/iu-health/assistant-nurse-manager-maternity-services?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 17 |
 | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Paoli, IN |  | Dec 15 |
 | [Registered Nurse - Pre Admission Testing Clinic](https://nursingjobs.now/jobs/iu-health/registered-nurse-pre-admission-testing-clinic?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 15 |
-| [Registered Nurse - Resource - Methodist/University - ICU/PCU - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-methodist-university-icu-pcu-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 15 |
 | [Registered Nurse - Resource - West Region ED Pool - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-west-region-ed-pool-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 15 |
 | [RN - Educator](https://nursingjobs.now/jobs/iu-health/rn-educator?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 14 |
 | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/iu-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne and Portland, IN |  | Dec 14 |
 | [Registered Nurse-Allergy-Ambulatory](https://nursingjobs.now/jobs/iu-health/registered-nurse-allergy-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, IN |  | Dec 14 |
 | [Registered Nurse-Urology-Ambulatory Triage](https://nursingjobs.now/jobs/iu-health/registered-nurse-urology-ambulatory-triage?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 14 |
+| [Clinical Nurse-Navigator](https://nursingjobs.now/jobs/iu-health/clinical-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 10 |
+| [Registered Nurse- Cardiac Cath Lab](https://nursingjobs.now/jobs/iu-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 10 |

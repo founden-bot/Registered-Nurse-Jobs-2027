@@ -49,6 +49,7 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [RN/GN (Acute Rehab) - full time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-acute-rehab-full-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
 | [RN/GN - Part time, Nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-gn-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
 | [Registered Nurse (RN) – Behavioral Health – Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 30 |
+| [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | [Registered Nurse - Operating Room - Days](https://nursingjobs.now/jobs/mercy/registered-nurse-operating-room-days?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 30 |
 | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
 | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
@@ -61,7 +62,6 @@ description: "Open registered nurse jobs at Mercy, with the pay each posting sta
 | [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK | $40/Hr | Dec 29 |
 | [Registered Nurse (Non-Exempt) (11011N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-11011n?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | [Registered Nurse (RN) – PreOp – Full Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-preop-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 29 |
-| [Registered Nurse - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/registered-nurse-emergency-dept-ft?utm_source=github&utm_medium=rn-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 29 |
 | [Registered Nurse, RN, PT, Day](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pt-day?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | [RN - Children's Neurology](https://nursingjobs.now/jobs/mercy/rn-children-s-neurology?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 28 |

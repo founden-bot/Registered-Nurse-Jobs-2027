@@ -5,7 +5,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 # Maxim Healthcare Services: registered nurse jobs (2027)
 
-**208 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
+**212 open registered nurse jobs at Maxim Healthcare Services, from its own job site. Updated Jan 1, 2027.** [Maxim Healthcare Services on NursingJobs.Now](https://nursingjobs.now/employers/maxim-healthcare-services?utm_source=github&utm_medium=rn-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,10 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [1.1 RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Jonesborough, TN | $28-$34/hr | Jan 1 |
+| [1.1 RN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-novice-nurse?utm_source=github&utm_medium=rn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
+| [RN - Skilled Nursing - Houston, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skilled-nursing-houston-tx?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX | $35 - $42 / hr | Jan 1 |
+| [RN - Skilled Nursing - League City, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skilled-nursing-league-city-tx?utm_source=github&utm_medium=rn-jobs-list) | League City, TX | $35 - $42 / hr | Jan 1 |
 | [Certified School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/certified-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | West Chester, PA |  | Dec 31 |
 | [Homecare - RN / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-1-1?utm_source=github&utm_medium=rn-jobs-list) | Erwin, TN | $28 - $34 / per hour | Dec 31 |
 | [Homecare - RN / Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-novice-nurse?utm_source=github&utm_medium=rn-jobs-list) | Erwin, TN | $24 - $28 / per hour | Dec 31 |
@@ -31,7 +35,6 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [RN - Multi Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-multi-patient?utm_source=github&utm_medium=rn-jobs-list) | Kentwood, MI | $50 - $55 / hr | Dec 30 |
 | [RN - Part-Time - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-homecare?utm_source=github&utm_medium=rn-jobs-list) | Shelbyville, Westfield and 1 more, IN | $36-$52/hr | Dec 30 |
 | [RN Homecare - Pediatrics - Full Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-pediatrics-full-time?utm_source=github&utm_medium=rn-jobs-list) | Michigan City and Crown Point, IN | $37 - $38/hr | Dec 30 |
-| [RN Homecare Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights?utm_source=github&utm_medium=rn-jobs-list) | Reliance, SD |  | Dec 30 |
 | [RN Pediatric Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-homecare?utm_source=github&utm_medium=rn-jobs-list) | Purcellville and Culpeper, VA |  | Dec 30 |
 | [RN Peds Night Shift for Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-peds-night-shift-for-homecare?utm_source=github&utm_medium=rn-jobs-list) | Merced, CA |  | Dec 30 |
 | [RN/LPN - Private Duty Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-private-duty-homecare?utm_source=github&utm_medium=rn-jobs-list) | Brockton and Plympton, MA | $39 - $42 / per hour | Dec 30 |
@@ -149,6 +152,7 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [RN Weekend Nights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-weekend-nights?utm_source=github&utm_medium=rn-jobs-list) | Keller, TX | $34 - $45 / an hour | Dec 15 |
 | [RN/LPN - 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-1-1-homecare?utm_source=github&utm_medium=rn-jobs-list) | New Bedford, MA | $37 - $56/hour | Dec 15 |
 | [RN/LPN - 1.1 Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-1-1-nursing?utm_source=github&utm_medium=rn-jobs-list) | Taunton, MA | $37 - $56/hour | Dec 15 |
+| [RN/LPN - 1.1 School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-1-1-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | New Bedford, MA | $37 - $56/hour | Dec 15 |
 | [RN/LPN - Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Attleboro, MA | $37 - $56/hour | Dec 15 |
 | [RN/LPN - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Taunton, MA | $37 - $56/hour | Dec 15 |
 | [RN/LPN Private Duty Nurse / Overnight Shifts / Hol](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-private-duty-nurse-overnight-shifts-hol?utm_source=github&utm_medium=rn-jobs-list) | Holyoke, MA | $38-$42/hr | Dec 15 |
@@ -159,7 +163,3 @@ description: "Open registered nurse jobs at Maxim Healthcare Services, with the 
 | [RN Homecare - FT Days / Weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-ft-days-weekends?utm_source=github&utm_medium=rn-jobs-list) | Santa Rosa Beach, FL | $32-34/hr | Dec 14 |
 | [RN Homecare - Veteran](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-veteran?utm_source=github&utm_medium=rn-jobs-list) | Montgomery, AL | $40-$45/hr | Dec 14 |
 | [RN Pediatric - School Position](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-school-position?utm_source=github&utm_medium=rn-jobs-list) | Newburgh, IN | $35 - $38/hour | Dec 14 |
-| [Registered Nurse - Private Duty Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-private-duty-homecare?utm_source=github&utm_medium=rn-jobs-list) | East Sandwich, MA |  | Dec 14 |
-| [Homecare Nurse (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Hartland, Appleton and 5 more, WI | $38-$50/hr | Dec 11 |
-| [RN - PDN 1 on 1](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pdn-1-on-1?utm_source=github&utm_medium=rn-jobs-list) | Elizabethton, TN | $28 - $34 / per hour | Dec 11 |
-| [RN Homecare - Overnights - $40 - $45 / Per Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights-40-45-per-hour?utm_source=github&utm_medium=rn-jobs-list) | Fenton, MO | $40 - $45 / Hour | Dec 11 |

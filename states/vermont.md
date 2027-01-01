@@ -28,13 +28,14 @@ By city: [Burlington](../cities/burlington-vt.md) (22), [Newport](../cities/newp
 
 Every open job by city area, with pay and employers: [Burlington, VT](https://nursingjobs.now/occupations/registered-nurse/in/burlington-vt?utm_source=github&utm_medium=rn-jobs-list) (157).
 
-**667 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $54.64, with $50.25 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
+**667 open in Vermont. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $54.64, with $50.25 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/vermont?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UVM Health | [Registered Nurse - Inpatient Psychiatry](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-psychiatry?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 31 |
 | UVM Health | [Registered Nurse - Ambulatory Infusion Center](https://nursingjobs.now/jobs/uvm-health/registered-nurse-ambulatory-infusion-center?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | UVM Health | [Registered Nurse - Perianesthesia - Pre-Op](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pre-op?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
+| Rutland Regional Medical Center | [Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/rutland-regional-medical-center/registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Rutland, VT | $37.34-$63.16/hr | Dec 22 |
 | UVM Health | [Registered Nurse - NICU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 21 |
 | Central Vermont Medical Center | [Registered Nurse - Medical/ Surgical Unit](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 18 |
 | UVM Health | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/uvm-health/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 18 |

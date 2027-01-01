@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Charleston, WV (2027)"
-description: "17 open registered nurse jobs in Charleston, West Virginia, with the pay each posting states. Updated every day."
+description: "16 open registered nurse jobs in Charleston, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Charleston, WV (2027)
 
-**17 open registered nurse jobs in Charleston, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 187 registered nurse jobs in the Charleston, WV area](https://nursingjobs.now/occupations/registered-nurse/in/charleston-wv?utm_source=github&utm_medium=rn-jobs-list).
+**16 open registered nurse jobs in Charleston, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 187 registered nurse jobs in the Charleston, WV area](https://nursingjobs.now/occupations/registered-nurse/in/charleston-wv?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "17 open registered nurse jobs in Charleston, West Virginia, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $30.83-$59.85/hr | Dec 28 |
 | Maxim Healthcare Services | [RN - Private Duty - Part Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-part-time?utm_source=github&utm_medium=rn-jobs-list) | $28-$32/hr | Dec 17 |
 | Anders Group | [Travel Operating Room Nurse](https://nursingjobs.now/jobs/anders-group/travel-operating-room-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel RN - Case Manager](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | $1,887-$3,166/wk | Jan 1 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Baltimore, MD (2027)"
-description: "27 open registered nurse jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
+description: "21 open registered nurse jobs in Baltimore, Maryland, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Baltimore, MD (2027)
 
-**27 open registered nurse jobs in Baltimore, MD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,149 registered nurse jobs in the Baltimore, MD area](https://nursingjobs.now/occupations/registered-nurse/in/baltimore-md?utm_source=github&utm_medium=rn-jobs-list).
+**21 open registered nurse jobs in Baltimore, MD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,149 registered nurse jobs in the Baltimore, MD area](https://nursingjobs.now/occupations/registered-nurse/in/baltimore-md?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,12 +13,6 @@ description: "27 open registered nurse jobs in Baltimore, Maryland, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| University of Maryland Medical System | [Senior Clinical Nurse I, CMR](https://nursingjobs.now/jobs/university-of-maryland-medical-system/senior-clinical-nurse-i-cmr?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 23 |
-| BAYADA Home Health Care | [Registered Nurse On-Call - Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-on-call-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 2 |
-| University of Maryland Medical System | [Clinical Nurse II, RN, Spinal Cord Unit](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-spinal-cord-unit?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 16 |
-| University of Maryland Medical System | [Clinical Nurse II, RN, Spinal Cord Unit, Night](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-rn-spinal-cord-unit-night?utm_source=github&utm_medium=rn-jobs-list) |  | Sep 16 |
-| University of Maryland Medical System | [Senior Clinical Nurse I, Emergency Dept](https://nursingjobs.now/jobs/university-of-maryland-medical-system/senior-clinical-nurse-i-emergency-dept?utm_source=github&utm_medium=rn-jobs-list) |  | Jun 29 |
-| University of Maryland Medical System | [Registered Nurse (RN), Comprehensive Medical Rehab Unit](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-comprehensive-medical-rehab-unit?utm_source=github&utm_medium=rn-jobs-list) |  | May 7 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | ARMStaffing | [Travel RN Cardiac Cath Lab - Baltimore, MD - $3096 Est. Wkly - Baltimore, MD](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-baltimore-md-3096-est-wkly-baltimore-md?utm_source=github&utm_medium=rn-jobs-list) | $3096/wk | Jan 1 |
 | Advantis Medical | [Admin/Mgmt Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/admin-mgmt-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,005-$3,224/wk | Jan 1 |

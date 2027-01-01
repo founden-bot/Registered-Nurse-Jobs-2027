@@ -1,11 +1,11 @@
 ---
 title: "Clinic RN Jobs (2027)"
-description: "67 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
+description: "63 open jobs whose title says Clinic RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Clinic RN Jobs (2027)
 
-**67 open jobs whose title names this work, in 28 states. Updated Jan 1, 2027.**
+**63 open jobs whose title names this work, in 29 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -32,10 +32,8 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Intermountain Health | [Registered Nurse Billings Cardiology Clinic](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-billings-cardiology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $35.22 - $53.29/hour | Dec 21 |
 | Methodist Health System (Dallas) | [Registered Nurse - Golden Cross Clinic - Part time/Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-golden-cross-clinic-part-time-days?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 21 |
 | Sanford Health | [RN, Ambulatory - Cardiology](https://nursingjobs.now/jobs/sanford-health/rn-ambulatory-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Minocqua, WI | $29.50 - $38.50/hour | Dec 21 |
-| The University of Kansas Health System | [Ambulatory Clinic (RN) - Cardiology](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
 | Texas Children's | [Registered Nurse (RN) - TC Urgent Care - Pearland](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-tc-urgent-care-pearland?utm_source=github&utm_medium=rn-jobs-list) | Pearland, TX |  | Dec 18 |
 | Texas Children's | [Registered Nurse (RN) - Outpatient Multidisciplinary (Genetics)](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-multidisciplinary-genetics?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 17 |
-| ThedaCare | [RN Clinical Nurse (Urgent Care)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Appleton, New London and 1 more, WI |  | Dec 17 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Family Health Center Marion Road Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-family-health-center-marion-road?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $22.50 - $44.25/hour | Dec 16 |
 | Geisinger | [RN - Registered Nurse - Coordinator - Primary Care](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-coordinator-primary-care?utm_source=github&utm_medium=rn-jobs-list) | Selinsgrove, PA |  | Dec 16 |
 | Texas Children's | [Registered Nurse (RN) - Outpatient Neurology Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-neurology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 16 |
@@ -45,10 +43,10 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | IU Health | [Registered Nurse-Urology-Ambulatory Triage](https://nursingjobs.now/jobs/iu-health/registered-nurse-urology-ambulatory-triage?utm_source=github&utm_medium=rn-jobs-list) | Muncie, IN |  | Dec 14 |
 | Texas Children's | [Registered Nurse (RN) - Outpatient Diabetes/Endocrine Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-diabetes-endocrine-clinic?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 12 |
 | Intermountain Health | [Registered Nurse Pulmonary and Sleep Clinic](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-pulmonary-and-sleep-clinic?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $35.22 - $53.29/hour | Dec 11 |
-| ThedaCare | [RN Clinical Nurse (Ambulatory) - Family Practice](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) | Appleton and Menasha, WI |  | Dec 11 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) Float / 69th and Cliff Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-float-69th-and-cliff-clinic?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $22.50 - $44.25/hour | Dec 10 |
 | Sanford Health | [RN Ambulatory - Family Practice](https://nursingjobs.now/jobs/sanford-health/rn-ambulatory-family-practice?utm_source=github&utm_medium=rn-jobs-list) | Rice Lake, WI |  | Dec 10 |
 | Sanford Health | [Registered Nurse - Ambulatory Float Pool](https://nursingjobs.now/jobs/sanford-health/registered-nurse-ambulatory-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Minocqua, WI |  | Dec 9 |
+| Inova | [Outpatient Registered Nurse (RN)](https://nursingjobs.now/jobs/inova/outpatient-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Fairfax and Ashburn, VA | $37-$59.25/hr | Dec 8 |
 | Texas Children's | [Clinical Nurse Coordinator - Outpatient Urology Clinic](https://nursingjobs.now/jobs/texas-childrens/clinical-nurse-coordinator-outpatient-urology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Conroe, TX |  | Dec 7 |
 | Texas Children's | [Registered Nurse (RN) - Outpatient Autism Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-autism-clinic?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 7 |
 | Texas Children's | [Registered Nurse (RN) - Outpatient Maternal Fetal Medicine Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-maternal-fetal-medicine-clinic?utm_source=github&utm_medium=rn-jobs-list) | Conroe and Austin, TX |  | Dec 7 |
@@ -56,11 +54,9 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Texas Children's | [Clinical Nurse Coordinator - Outpatient Leukemia Clinic](https://nursingjobs.now/jobs/texas-childrens/clinical-nurse-coordinator-outpatient-leukemia-clinic?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 6 |
 | Intermountain Health | [Registered Nurse Holy Rosary OBGYN & General Surgery Clinics](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-holy-rosary-obgyn-general-surgery-clinics?utm_source=github&utm_medium=rn-jobs-list) | Miles City, MT | $30.36 - $46.04/hour | Dec 4 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Neurosurgery Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-neurosurgery-clinic?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $22.50 - $44.25/hour | Dec 3 |
-| ThedaCare | [RN Clinical Nurse (Ambulatory)](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Shawano, Appleton and 2 more, WI |  | Dec 1 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Rheumatology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-rheumatology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 30 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Orthopedics and Sports Clinical Coordinator II](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-orthopedics-and-sports-clinical-coordinator-ii?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $41.98 - $64.81/hour | Nov 25 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Spencer Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-spencer-clinic?utm_source=github&utm_medium=rn-jobs-list) | Spencer, IA | $22.50 - $44.25/hour | Nov 23 |
-| ThedaCare | [RN Clinical Nurse (Ambulatory) - New Grads Welcome](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse-ambulatory-new-grads-welcome?utm_source=github&utm_medium=rn-jobs-list) | Neenah, WI |  | Nov 23 |
 | LifePoint Health | [Registered Nurse (RN) Urgent Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-urgent-care?utm_source=github&utm_medium=rn-jobs-list) | Clyde, NC |  | Nov 18 |
 | Central Vermont Medical Center | [Registered Nurse - Ambulatory Cardiology](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-ambulatory-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Nov 12 |
 | Sanford Health | [Registered Nurse - Urology Clinic](https://nursingjobs.now/jobs/sanford-health/registered-nurse-urology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $29.50 - $44.50/hour | Oct 29 |

@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Alabama (2027)"
-description: "1,378 open registered nurse jobs in Alabama, at UnitedHealth Group, Anders Group, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "1,378 open registered nurse jobs in Alabama, at Anders Group, Converdia Health Staffing, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Alabama (2027)
@@ -22,18 +22,17 @@ One schedule from these dates
 
 - [5 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=AL&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,862/week across 5 distinct rates
 
-By city: [Gadsden](../cities/gadsden-al.md) (13), [Dothan](../cities/dothan-al.md) (12), [Florence](../cities/florence-al.md) (10), [Birmingham](../cities/birmingham-al.md) (7)
+By city: [Dothan](../cities/dothan-al.md) (13), [Gadsden](../cities/gadsden-al.md) (13), [Florence](../cities/florence-al.md) (10), [Birmingham](../cities/birmingham-al.md) (7)
 
 Every open job by city area, with pay and employers: [Birmingham, AL](https://nursingjobs.now/occupations/registered-nurse/in/birmingham-al?utm_source=github&utm_medium=rn-jobs-list) (554), [Montgomery, AL](https://nursingjobs.now/occupations/registered-nurse/in/montgomery-al?utm_source=github&utm_medium=rn-jobs-list) (291), [Gadsden, AL](https://nursingjobs.now/occupations/registered-nurse/in/gadsden-al?utm_source=github&utm_medium=rn-jobs-list) (118), [Florence, AL](https://nursingjobs.now/occupations/registered-nurse/in/florence-al?utm_source=github&utm_medium=rn-jobs-list) (113), [Dothan, AL](https://nursingjobs.now/occupations/registered-nurse/in/dothan-al?utm_source=github&utm_medium=rn-jobs-list) (100), [Columbus, GA](https://nursingjobs.now/occupations/registered-nurse/in/columbus-ga?utm_source=github&utm_medium=rn-jobs-list) (99), [Tuscaloosa, AL](https://nursingjobs.now/occupations/registered-nurse/in/tuscaloosa-al?utm_source=github&utm_medium=rn-jobs-list) (51), [Mobile, AL](https://nursingjobs.now/occupations/registered-nurse/in/mobile-al?utm_source=github&utm_medium=rn-jobs-list) (36), [Daphne, AL](https://nursingjobs.now/occupations/registered-nurse/in/daphne-al?utm_source=github&utm_medium=rn-jobs-list) (31), [Huntsville, AL](https://nursingjobs.now/occupations/registered-nurse/in/huntsville-al?utm_source=github&utm_medium=rn-jobs-list) (30), [Auburn, AL](https://nursingjobs.now/occupations/registered-nurse/in/auburn-al?utm_source=github&utm_medium=rn-jobs-list) (28), [Decatur, AL](https://nursingjobs.now/occupations/registered-nurse/in/decatur-al?utm_source=github&utm_medium=rn-jobs-list) (8).
 
-**1,378 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.27 and $42.46, with $39.00 in the middle. The 49 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/alabama?utm_source=github&utm_medium=rn-jobs-list).
+**1,378 open in Alabama. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.27 and $42.46, with $39.00 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/alabama?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Huntsville, Dothan and 5 more, AL |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscumbia, AL |  | Dec 31 |
 | UnitedHealth Group | [RN Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscaloosa, AL | $71,640-$125,370/yr | Dec 31 |
-| UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Rogersville, Decatur and 1 more, AL | $30.83-$59.85/hr | Dec 28 |
-| UnitedHealth Group | [Registered Nurse (Atmore Community Home Care))](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-atmore-community-home-care?utm_source=github&utm_medium=rn-jobs-list) | Atmore, AL | $32.65 - $48.97 hourly | Dec 18 |
 | Maxim Healthcare Services | [RN Homecare weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekends?utm_source=github&utm_medium=rn-jobs-list) | Prattville, AL | $30-$45/hr | Dec 17 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Mobile, Daphne and 1 more, AL |  | Dec 15 |
 | DaVita | [Registered Nurse Night Shift](https://nursingjobs.now/jobs/davita/registered-nurse-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Birmingham, AL |  | Dec 15 |

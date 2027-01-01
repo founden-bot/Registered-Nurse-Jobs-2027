@@ -1,11 +1,11 @@
 ---
 title: "Psych Nurse Jobs (2027)"
-description: "30 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
+description: "27 open jobs whose title says Psych nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Psych Nurse Jobs (2027)
 
-**30 open jobs whose title names this work, in 34 states. Updated Jan 1, 2027.**
+**27 open jobs whose title names this work, in 33 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -31,10 +31,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | UnitedHealth Group | [Psychiatric RN Home Health](https://nursingjobs.now/jobs/unitedhealth-group/psychiatric-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Gainesville, GA | $36.06 to $44.23 Hourly | Dec 7 |
 | LifePoint Health | [Registered Nurse (RN) - Behavioral Health (BH)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health-bh?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 20 |
 | Endeavor Health | [Registered Nurse - Adult/Psych - Evanston Hospital - Night Shift](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-adult-psych-evanston-hospital-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $37.25 - $57.74/hour | Nov 16 |
-| University of Maryland Medical System | [Registered Nurse II Behavioral Health](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-ii-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, MD |  | Oct 12 |
 | LifePoint Health | [Registered Nurse (RN) Clinic-Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Athens, TN |  | Oct 1 |
-| University of Maryland Medical System | [Registered Nurse II PRN - Behavioral Health](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-ii-prn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, MD | $40/ hour | Mar 9 |
-| University of Maryland Medical System | [Registered Nurse II Behavioral Health PRN](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-ii-behavioral-health-prn?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, MD | $40.00/ hour | Mar 5, 2026 |
 | Convergence Medical Staffing | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Kealakekua, HI | $1,851-$2,553/wk | Jan 1 |
 | Health Advocates Network | [RN - Behavioral Health](https://nursingjobs.now/jobs/health-advocates-network/rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Fort Defiance and Tuba City, AZ |  | Jan 1 |
 | Openwork Health | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/openwork-health/travel-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Kealakekua, HI | $883-$2,617/wk | Jan 1 |

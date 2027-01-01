@@ -1,11 +1,11 @@
 ---
 title: "Cath Lab Nurse Jobs (2027)"
-description: "70 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "66 open jobs whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Cath Lab Nurse Jobs (2027)
 
-**70 open jobs whose title names this work, in 39 states and Washington, DC. Updated Jan 1, 2027.**
+**66 open jobs whose title names this work, in 38 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,17 +15,15 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ChristianaCare | [Registered Nurse (RN) / Vascular/Neuro Interventional Radiology Lab](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-vascular-neuro-interventional-radiology-lab?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 30 |
 | Geisinger | [RN - Registered Nurse - Interventional Radiology](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre and Lewistown, PA |  | Dec 30 |
 | Intermountain Health | [Registered Nurse Electrophysiology Lab EP](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-electrophysiology-lab-ep?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $43.09 - $66.47/hour | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City and Fort Mohave, AZ |  | Dec 30 |
-| Rochester Regional Health | [Registered Nurse - Interventional Radiology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-radiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 30 |
+| Mercy | [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Mayo Clinic | [Registered Nurse - Cath Lab - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-rn?utm_source=github&utm_medium=rn-jobs-list) | Jacksonville, FL |  | Dec 29 |
 | OhioHealth | [Staff RN - Cath Lab (Mansfield)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-cath-lab-mansfield?utm_source=github&utm_medium=rn-jobs-list) | Mansfield, OH | $34.68 - $43.81 Per hour | Dec 28 |
 | OhioHealth | [Staff RN - Cath Lab (Mansfield)l](https://nursingjobs.now/jobs/ohiohealth/staff-rn-cath-lab-mansfield-l?utm_source=github&utm_medium=rn-jobs-list) | Mansfield, OH | $34.68 - $43.81 Per hour | Dec 28 |
 | OhioHealth | [Staff RN - Interventional Radiology (Mansfield)](https://nursingjobs.now/jobs/ohiohealth/staff-rn-interventional-radiology-mansfield?utm_source=github&utm_medium=rn-jobs-list) | Mansfield, OH | $34.68 - $43.81 Per hour | Dec 28 |
 | OhioHealth | [Staff RN, Cath Lab/Interventional Radiology](https://nursingjobs.now/jobs/ohiohealth/staff-rn-cath-lab-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Dublin, OH | $34.68 - $43.81 Per hour | Dec 28 |
-| Rochester Regional Health | [Registered Nurse - EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 28 |
 | Providence | [RN - Cath Lab Full Time Day](https://nursingjobs.now/jobs/providence/rn-cath-lab-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 24 |
 | Methodist Health System (Dallas) | [Registered Nurse - Interventional Radiology - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-interventional-radiology-prn?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 23 |
 | Cone Health | [RN Cardiac Cath Lab - 16,000 Sign On Bonus](https://nursingjobs.now/jobs/cone-health/rn-cardiac-cath-lab-16-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 22 |
@@ -34,16 +32,14 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Sanford Health | [RN Traveler - 6CD Cardiac Cath Lab](https://nursingjobs.now/jobs/sanford-health/rn-traveler-6cd-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 17 |
 | Wellstar Health System | [Kennestone Cath Lab & EP- Clinical Coordinator (RN)](https://nursingjobs.now/jobs/wellstar-health-system/kennestone-cath-lab-ep-clinical-coordinator-rn?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 17 |
 | Avera Health | [Registered Nurse (RN) / Interventional Radiology/Neuro / Radiology](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-interventional-radiology-neuro-radiology?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $33.00 - $49.50/hour | Dec 16 |
+| Methodist Health System (Dallas) | [Registered Nurse - Cath Lab](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Dallas, Southlake and 2 more, TX |  | Dec 16 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Cath Lab](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Decatur and O'Fallon, IL | $32-$51/hr | Dec 15 |
 | Hospital Sisters Health System | [Registered Nurse (RN)- Dedicated Call - Cath Lab/Neuro Biplane](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-dedicated-call-cath-lab-neuro-biplane?utm_source=github&utm_medium=rn-jobs-list) | Green Bay, WI | $37.50 - $56.50/hour | Dec 15 |
 | Hospital Sisters Health System | [Registered Nurse (RN) Interventional Radiology](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-interventional-radiology?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Dec 10 |
+| IU Health | [Registered Nurse- Cardiac Cath Lab](https://nursingjobs.now/jobs/iu-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 10 |
 | Intermountain Health | [Registered Nurse Cardiac Cath Lab](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Brighton, CO | $43.09 - $66.47/hour | Dec 8 |
 | Intermountain Health | [Registered Nurse Cardiac Cath Lab $20,000 Sign On Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiac-cath-lab-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Brighton, CO | $43.09 - $66.47/hour | Dec 8 |
-| Rochester Regional Health | [Registered Nurse - Cardiac Cath Lab Holding - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-cath-lab-holding-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.59/hour | Dec 7 |
-| Rochester Regional Health | [Registered Nurse - Interventional Cardiology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-cardiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.82 - $53.47/hour | Dec 6 |
 | Cone Health | [RN Cardiac Cath - PV Lab 16,000 Sign On Bonus](https://nursingjobs.now/jobs/cone-health/rn-cardiac-cath-pv-lab-16-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 4 |
-| ThedaCare | [RN - Cath Lab - Day Shift](https://nursingjobs.now/jobs/thedacare/rn-cath-lab-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Appleton, WI |  | Dec 4 |
-| Rochester Regional Health | [Registered Nurse - Cardiac EP Lab - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-ep-lab-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 3 |
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
 | Mercy | [Registered Nurse (Cath Lab)](https://nursingjobs.now/jobs/mercy/registered-nurse-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 30 |
 | Providence | [RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/providence/rn-cardiac-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.94-$80.71/hr | Nov 19 |

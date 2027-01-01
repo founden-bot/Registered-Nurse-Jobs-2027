@@ -15,8 +15,8 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 36 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 71 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 35 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 70 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 20 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NH&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3 contracts
 
@@ -28,13 +28,12 @@ By city: [Manchester](../cities/manchester-nh.md) (10), [Keene](../cities/keene-
 
 Every open job by city area, with pay and employers: [Boston, MA](https://nursingjobs.now/occupations/registered-nurse/in/boston-ma?utm_source=github&utm_medium=rn-jobs-list) (2,957), [Manchester, NH](https://nursingjobs.now/occupations/registered-nurse/in/manchester-nh?utm_source=github&utm_medium=rn-jobs-list) (529).
 
-**1,589 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.00 and $50.00, with $47.90 in the middle. The 45 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-hampshire?utm_source=github&utm_medium=rn-jobs-list).
+**1,589 open in New Hampshire. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.00 and $50.00, with $47.90 in the middle. The 44 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-hampshire?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Somersworth, NH |  | Dec 31 |
 | UnitedHealth Group | [RN Hospice Nurse Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Somersworth, NH |  | Dec 31 |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Bow and Grantham, NH |  | Dec 22 |
 | UnitedHealth Group | [RN Hospice Registered Nurse Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-registered-nurse-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Bedford, NH | $83,580 - $125,370/year | Dec 7 |
 | Tufts Medicine | [Home Health Registered Nurse, RN, Case Manager, Full-Time - Day Shift, Sign on Bonus Eligible!](https://nursingjobs.now/jobs/tufts-medicine/home-health-registered-nurse-rn-case-manager-full-time-day-shift-sign-on-bonus-eligible?utm_source=github&utm_medium=rn-jobs-list) | Bedford, NH | $84,300.22 - $107,481.20/year | Nov 16 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | New London, NH | $2,424-$4,064/wk | Jan 1 |

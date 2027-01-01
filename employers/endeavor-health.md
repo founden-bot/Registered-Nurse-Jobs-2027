@@ -13,9 +13,11 @@ description: "Open registered nurse jobs at Endeavor Health, with the pay each p
 
 | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|
+| [RN - HOA - Per Diem Night shift](https://nursingjobs.now/jobs/endeavor-health/rn-hoa-per-diem-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $45.21 - $70.08/hour | Dec 31 |
 | [RN - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Highland Park, Chicago and 2 more, IL | $37.25 - $57.74/hour | Dec 29 |
 | [Registered Nurse - Emergency Department - Day](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-emergency-department-day?utm_source=github&utm_medium=rn-jobs-list) | Arlington Heights and Naperville, IL | $37.25 - $57.74/hour | Dec 28 |
 | [Registered Nurse Emergency Department - Evening](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-emergency-department-evening?utm_source=github&utm_medium=rn-jobs-list) | Arlington Heights and Naperville, IL | $37.25 - $57.74/hour | Dec 28 |
+| [Clinical Nurse Coordinator - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $45.21 - $70.08/hour | Dec 18 |
 | [RN - Immediate Care](https://nursingjobs.now/jobs/endeavor-health/rn-immediate-care?utm_source=github&utm_medium=rn-jobs-list) | Schaumburg, Kildeer and 1 more, IL | $37.25 - $57.74/hour | Dec 17 |
 | [RN - Short Stay/ Observation Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-short-stay-observation-unit-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst and Naperville, IL | $37.25 - $57.74/hour | Dec 16 |
 | [Registered Nurse-Cardiac/Stroke-Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiac-stroke-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $37.25 - $57.74/hour | Dec 16 |
@@ -41,5 +43,3 @@ description: "Open registered nurse jobs at Endeavor Health, with the pay each p
 | [RN - ICU Transition Program (PCCU) - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-transition-program-pccu-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst, IL | $37.25 - $57.74/hour | Nov 9 |
 | [Registered Nurse - Post Surgical Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-post-surgical-unit-nights?utm_source=github&utm_medium=rn-jobs-list) | Arlington Heights, IL | $37.25 - $57.74/hour | Nov 9 |
 | [Registered Nurse - Cardiovascular Medical Surgical Care Unit - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-days?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
-| [Registered Nurse - Cardiovascular Medical Surgical Care Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-nights?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
-| [Registered Nurse - Cardiovascular Medical Surgical Unit Care- Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-unit-care-days?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |

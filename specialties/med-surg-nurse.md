@@ -1,11 +1,11 @@
 ---
 title: "Med-Surg Nurse Jobs (2027)"
-description: "183 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
+description: "181 open jobs whose title says Med-surg nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Med-Surg Nurse Jobs (2027)
 
-**183 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
+**181 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -54,14 +54,12 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Methodist Health System (Dallas) | [Registered Nurse - Med Surg - Days](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-med-surg-days?utm_source=github&utm_medium=rn-jobs-list) | Richardson, TX |  | Dec 22 |
 | Baptist Memorial Health Care | [RN 2E Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-2e-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 21 |
 | Baptist Memorial Health Care | [RN PRN 2E Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-2e-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Meridian, MS |  | Dec 21 |
-| ChristianaCare | [Registered Nurse - Per Diem - Med/Surg](https://nursingjobs.now/jobs/christianacare/registered-nurse-per-diem-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $52/hr | Dec 21 |
 | Mercy | [Registered Nurse - Med Surg Nights - Mercy Hospital Kingfisher](https://nursingjobs.now/jobs/mercy/registered-nurse-med-surg-nights-mercy-hospital-kingfisher?utm_source=github&utm_medium=rn-jobs-list) | Kingfisher, OK |  | Dec 21 |
 | Wellstar Health System | [RN MedSurg - Nights - Extended Assignment Team](https://nursingjobs.now/jobs/wellstar-health-system/rn-medsurg-nights-extended-assignment-team?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 20 |
 | Wellstar Health System | [Registered Nurse (RN) - Med Surg](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 20 |
 | IU Health | [Registered Nurse - Resource - Ped Med/Surg - Riley - FT Nights](https://nursingjobs.now/jobs/iu-health/registered-nurse-resource-ped-med-surg-riley-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Indianapolis, IN |  | Dec 18 |
 | Advocate Health | [Registered Nurse (RN) - Med Surg Cardiac](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-cardiac?utm_source=github&utm_medium=rn-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Dec 17 |
 | Avera Health | [Registered Nurse Coordinator (RN) / Med Surg Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-coordinator-rn-med-surg-unit?utm_source=github&utm_medium=rn-jobs-list) | Gettysburg, SD | $35.00 - $52.50/hour | Dec 17 |
-| Rochester Regional Health | [Registered Nurse (RN) - Med Surg/Complex Care - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-rn-med-surg-complex-care-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $38.67-$53.47/hr | Dec 17 |
 | Sanford Health | [RN Traveler - Med Surge](https://nursingjobs.now/jobs/sanford-health/rn-traveler-med-surge?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 17 |
 | Sanford Health | [RN Traveler-Med Surg Resource Team](https://nursingjobs.now/jobs/sanford-health/rn-traveler-med-surg-resource-team?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 17 |
 | Sanford Health | [Registered Nurse - Med/Surg, Pediatrics](https://nursingjobs.now/jobs/sanford-health/registered-nurse-med-surg-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Iron Mountain, MI | $34.00 - $50.75/hour | Dec 17 |
@@ -86,24 +84,25 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Baptist Memorial Health Care | [RN-PRN II- Med/Surg- 6T](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-6t?utm_source=github&utm_medium=rn-jobs-list) | Southaven, MS |  | Dec 14 |
 | Baptist Memorial Health Care | [RN-Seasonal Nurse No Benefits- 3 East Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-seasonal-nurse-no-benefits-3-east-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 14 |
 | IU Health | [Registered Nurse - Medical Surgical](https://nursingjobs.now/jobs/iu-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Fort Wayne and Portland, IN |  | Dec 14 |
+| ChristianaCare | [Registered Nurse (RN) - Medical Surgical - PT Night Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-surgical-pt-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 11 |
+| ChristianaCare | [Registered Nurse (RN) - Medical Surgical - Rotating days/midnights](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-surgical-rotating-days-midnights?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $42.11 - $67.37/hour | Dec 11 |
 | LifePoint Health | [Registered Nurse (RN) Med/Surg](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Clyde, Sylva and 1 more, NC |  | Dec 10 |
 | Providence | [RN - 4N Medical Surgical](https://nursingjobs.now/jobs/providence/rn-4n-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$79.13/hr | Dec 10 |
 | Baptist Memorial Health Care | [RN Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Collierville and Somerville, TN |  | Dec 9 |
 | Cone Health | [Registered Nurse Nights Med Surg 30K Sign On](https://nursingjobs.now/jobs/cone-health/registered-nurse-nights-med-surg-30k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 9 |
 | Mercy | [Registered Nurse- Medical Surgical Unit (Oncology) Nights-FT ($20,000 Sign-On-Bonus)](https://nursingjobs.now/jobs/mercy/registered-nurse-medical-surgical-unit-oncology-nights-ft-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 9 |
 | Intermountain Health | [Registered Nurse iFlex Internal Travel Team Med Surg](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-iflex-internal-travel-team-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Park City, UT | $68/hour | Dec 8 |
+| Adventist Health | [RN Nurse Lead, Med/Surg, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-nurse-lead-med-surg-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | San Luis Obispo, CA | $60.37-$90.48/hr | Dec 4 |
 | Advocate Health | [Registered Nurse (RN) - Med Surg Ortho](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-ortho?utm_source=github&utm_medium=rn-jobs-list) | Macon, GA | $38.2-$57.3/hr | Dec 4 |
 | Baptist Memorial Health Care | [RN-PRN II-Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Somerville, TN |  | Dec 4 |
 | Cone Health | [Registered Nurse (RN) Med Surg FT Nights](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-med-surg-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 4 |
 | Baptist Memorial Health Care | [RN Med Surg Day Weekend](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-day-weekend?utm_source=github&utm_medium=rn-jobs-list) | Starkville, MS |  | Dec 3 |
-| Rochester Regional Health | [Clinical Nurse Leader - Med/Surg - Full-Time - Newark, NY](https://nursingjobs.now/jobs/rochester-regional-health/clinical-nurse-leader-med-surg-full-time-newark-ny?utm_source=github&utm_medium=rn-jobs-list) | Newark, NY | $42.18 - $55.43/hour | Dec 3 |
 | Advocate Health | [New Graduate Registered Nurse (RN) - Med/Surg](https://nursingjobs.now/jobs/advocate-health/new-graduate-registered-nurse-rn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Oconomowoc, WI | $38.2-$57.3/hr | Dec 2 |
 | Advocate Health | [Registered Nurse - Medical/Surgical](https://nursingjobs.now/jobs/advocate-health/registered-nurse-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Oconomowoc, WI | $38.2-$57.3/hr | Dec 2 |
 | Baptist Memorial Health Care | [RN Med Surg Night Weekend](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-night-weekend?utm_source=github&utm_medium=rn-jobs-list) | Starkville, MS |  | Dec 2 |
 | Baptist Memorial Health Care | [RN - Med/Surg FT days](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Starkville, MS |  | Dec 1 |
 | Baptist Memorial Health Care | [RN-PRN II 3PT Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3pt-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Dec 1 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Med Surg](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Estherville, IA | $25.00 - $49.50/hour | Nov 24 |
-| Avera Health | [Registered Nurse (RN) / Medical Surgical Unit](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Marshall, MN | $39.43 - $62.99/hour | Nov 24 |
 | Advocate Health | [Registered Nurse (RN) Med Surg Float Pool](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Barrington, IL | $38.2-$57.3/hr | Nov 23 |
 | Baptist Memorial Health Care | [RN 6C Ortho Med Surg FT Days](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-6c-ortho-med-surg-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Jackson, MS |  | Nov 23 |
 | Mayo Clinic | [Registered Nurse- Medical Surgical - Wishart 2 - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-surgical-wishart-2-rn?utm_source=github&utm_medium=rn-jobs-list) | Eau Claire, WI | $36.78/hr | Nov 23 |
@@ -123,8 +122,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Baptist Memorial Health Care | [RN 3PT Med/Surg 7A-7P (FT)](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3pt-med-surg-7a-7p-ft?utm_source=github&utm_medium=rn-jobs-list) | Columbus, MS |  | Nov 6 |
 | Baptist Memorial Health Care | [RN 5 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-5-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 6 |
 | Endeavor Health | [Registered Nurse - Cardiovascular Medical Surgical Care Unit - Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-days?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
-| Endeavor Health | [Registered Nurse - Cardiovascular Medical Surgical Care Unit - Nights](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-care-unit-nights?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
-| Endeavor Health | [Registered Nurse - Cardiovascular Medical Surgical Unit Care- Days](https://nursingjobs.now/jobs/endeavor-health/registered-nurse-cardiovascular-medical-surgical-unit-care-days?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $37.25 - $57.74/hour | Nov 6 |
 | MUSC Health | [Registered Nurse / Orthopedic MedSurg / Nights / Part-time](https://nursingjobs.now/jobs/musc-health/registered-nurse-orthopedic-medsurg-nights-part-time?utm_source=github&utm_medium=rn-jobs-list) | Lancaster, SC |  | Nov 6 |
 | Baptist Memorial Health Care | [BMH: Rankin-Med Surg RN Day Shift](https://nursingjobs.now/jobs/baptist-memorial-health-care/bmh-rankin-med-surg-rn-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Brandon, MS |  | Nov 5 |
 | Baptist Memorial Health Care | [BMH:Rankin-Med Surg RN Night Shift](https://nursingjobs.now/jobs/baptist-memorial-health-care/bmh-rankin-med-surg-rn-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Brandon, MS |  | Nov 5 |
@@ -150,6 +147,7 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Baptist Memorial Health Care | [RN- 3 East: Med/Surg Observation](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-east-med-surg-observation?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Jun 23 |
 | Baptist Memorial Health Care | [RN-Med/Surg Observation](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-med-surg-observation?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Jun 23 |
 | Advocate Health | [Registered Nurse (RN)- Medical/Surgical IU](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-medical-surgical-iu?utm_source=github&utm_medium=rn-jobs-list) | Macon, GA | $38.2-$57.3/hr | May 26 |
+| Morgan Medical Center | [Med Surg Registered Nurse FT Nights](https://nursingjobs.now/jobs/morgan-medical-center/med-surg-registered-nurse-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Madison, GA |  | May 26 |
 | Advocate Health | [Registered Nurse (RN)-Med Surg Float Level II- FT Nights](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-float-level-ii-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Macon, GA | $38.2-$57.3/hr | Mar 10 |
 | MUSC Health | [Registered Nurse Weekend Option - Medical Surgical Units (FT)](https://nursingjobs.now/jobs/musc-health/registered-nurse-weekend-option-medical-surgical-units-ft?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Nov 20, 2025 |
 | MUSC Health | [Registered Nurse - Med/Surg General Surgery, FT](https://nursingjobs.now/jobs/musc-health/registered-nurse-med-surg-general-surgery-ft?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Apr 29, 2024 |
@@ -165,3 +163,5 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Convergence Medical Staffing | [Travel RN - Med Surg/Ortho](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-med-surg-ortho?utm_source=github&utm_medium=rn-jobs-list) | Bowling Green, KY | $1,681-$2,311/wk | Jan 1 |
 | Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Atlanta, GA - Atlanta, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-atlanta-ga-atlanta-ga?utm_source=github&utm_medium=rn-jobs-list) | Atlanta, GA |  | Jan 1 |
 | Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Dothan, AL - Dothan, AL](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-dothan-al-dothan-al?utm_source=github&utm_medium=rn-jobs-list) | Dothan, AL |  | Jan 1 |
+| Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Evansville, IN - Evansville, IN](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-evansville-in-evansville-in?utm_source=github&utm_medium=rn-jobs-list) | Evansville, IN |  | Jan 1 |
+| Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in St. Louis, MO - St. Louis, MO](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-st-louis-mo-st-louis-mo?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Jan 1 |

@@ -1,11 +1,11 @@
 ---
 title: "L&D Nurse Jobs (2027)"
-description: "47 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
+description: "45 open jobs whose title says L&D nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # L&D Nurse Jobs (2027)
 
-**47 open jobs whose title names this work, in 35 states and Washington, DC. Updated Jan 1, 2027.**
+**45 open jobs whose title names this work, in 33 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,8 +16,10 @@ Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](htt
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Providence | [RN - Labor and Delivery Full Time Day](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Torrance, CA | $60.41-$81.46/hr | Jan 1 |
+| Adventist Health | [RN Lead - L&D, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-lead-l-d-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | San Luis Obispo, CA | $60.37-$90.48/hr | Dec 31 |
 | Providence | [RN - Labor and Delivery](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $38.09-$93.51/hr | Dec 31 |
 | Providence | [RN - Labor and Delivery- Full Time - Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, Burbank and 1 more, CA | $56.50-$90.33/hr | Dec 31 |
+| Adventist Health | [RN, Labor and Delivery (Full-time, Night Shift)](https://nursingjobs.now/jobs/adventist-health/rn-labor-and-delivery-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Hanford, Delano and 2 more, CA | $49.60-$79.40/hr | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Labor & Delivery](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 30 |
 | Mercy | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Methodist Health System (Dallas) | [Registered Nurse - PRN Tier 1 - Nights - Labor & Delivery](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-prn-tier-1-nights-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Celina, TX |  | Dec 24 |
@@ -27,17 +29,13 @@ Every open job by city area, with pay and employers: [Dallas-Fort Worth, TX](htt
 | Geisinger | [RN - Registered Nurse Part- Time - Childbirth Center](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-part-time-childbirth-center?utm_source=github&utm_medium=rn-jobs-list) | Scranton, PA |  | Dec 18 |
 | Mayo Clinic | [Registered Nurse - Family Birth Center - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-family-birth-center-rn?utm_source=github&utm_medium=rn-jobs-list) | La Crosse, WI | $36.78/hr | Dec 17 |
 | Providence | [RN - Labor and Delivery FT Nights](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Orange, CA | $54.05-$83.9/hr | Dec 17 |
-| Rochester Regional Health | [Registered Nurse - Labor and Delivery - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-labor-and-delivery-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $38.67-$53.47/hr | Dec 16 |
-| University of Maryland Medical System | [Registered Nurse (RN), Labor & Delivery, Nights](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-labor-delivery-nights?utm_source=github&utm_medium=rn-jobs-list) | Bel Air and Towson, MD | $37.75-$56.21/hr | Dec 8 |
 | Intermountain Health | [Registered Nurse Obstetrics](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-obstetrics?utm_source=github&utm_medium=rn-jobs-list) | Miles City, MT | $34.62 - $52.51/hour | Dec 4 |
 | UVM Health | [Registered Nurse - Labor & Delivery](https://nursingjobs.now/jobs/uvm-health/registered-nurse-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 3 |
 | Intermountain Health | [Registered Nurse Labor and Delivery $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $37.45 - $57.29/hour | Nov 25 |
+| Adventist Health | [RN, Nurse Lead - Obstetrics Acute Care, Full-time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-nurse-lead-obstetrics-acute-care-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Bakersfield, CA | $57.5-$78.87/hr | Nov 19 |
 | Mercy | [RN Labor & Delivery](https://nursingjobs.now/jobs/mercy/rn-labor-delivery?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Nov 17 |
 | Springfield Clinic | [RN/LPN - OB 1st](https://nursingjobs.now/jobs/springfield-clinic/rn-lpn-ob-1st?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $30.76-$46.14/hr | Nov 13 |
-| University of Maryland Medical System | [Clinical Nurse II - Labor and Delivery- rotating](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-labor-and-delivery-rotating?utm_source=github&utm_medium=rn-jobs-list) | Towson, MD |  | Nov 11 |
 | LifePoint Health | [Registered Nurse - RN - L&D - WCS](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-l-d-wcs?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Oct 12 |
-| University of Maryland Medical System | [Clinical Nurse II- Labor and Delivery- RN - Rotating](https://nursingjobs.now/jobs/university-of-maryland-medical-system/clinical-nurse-ii-labor-and-delivery-rn-rotating?utm_source=github&utm_medium=rn-jobs-list) | Towson, MD |  | Sep 24 |
-| University of Maryland Medical System | [Registered Nurse (RN), Labor and Delivery, PRN Tier IV](https://nursingjobs.now/jobs/university-of-maryland-medical-system/registered-nurse-rn-labor-and-delivery-prn-tier-iv?utm_source=github&utm_medium=rn-jobs-list) | Towson, MD |  | May 4 |
 | ARMStaffing | [Travel RN L&D - Flowood, MS - $1943 Est. Wkly - Flowood, MS](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-flowood-ms-1943-est-wkly-flowood-ms?utm_source=github&utm_medium=rn-jobs-list) | Flowood, MS | $1943.8/wk | Jan 1 |
 | Clear Choice Resources | [Travel RN - L&D](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | Hilo, HI | $1,102-$3,265/wk | Jan 1 |
 | Concentric Healthcare Solutions | [Backfill - Travel - RN - L&D - Cost Center (660) - 7:00pm - 7:00am](https://nursingjobs.now/jobs/concentric-healthcare-solutions/backfill-travel-rn-l-d-cost-center-660-7-00pm-7-00am?utm_source=github&utm_medium=rn-jobs-list) | Hendersonville, TN |  | Jan 1 |

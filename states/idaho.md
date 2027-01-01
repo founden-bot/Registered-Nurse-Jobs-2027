@@ -23,15 +23,16 @@ One schedule from these dates
 
 - [10 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=ID&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,207/week across 10 distinct rates
 
-By city: [Boise](../cities/boise-id.md) (15), [Lewiston](../cities/lewiston-id.md) (9), [Caldwell](../cities/caldwell-id.md) (7), [Idaho Falls](../cities/idaho-falls-id.md) (7), [Nampa](../cities/nampa-id.md) (6), [Pocatello](../cities/pocatello-id.md) (6)
+By city: [Boise](../cities/boise-id.md) (16), [Lewiston](../cities/lewiston-id.md) (9), [Caldwell](../cities/caldwell-id.md) (7), [Idaho Falls](../cities/idaho-falls-id.md) (7), [Nampa](../cities/nampa-id.md) (6), [Pocatello](../cities/pocatello-id.md) (6)
 
 Every open job by city area, with pay and employers: [Boise, ID](https://nursingjobs.now/occupations/registered-nurse/in/boise-id?utm_source=github&utm_medium=rn-jobs-list) (333), [Lewiston, ID](https://nursingjobs.now/occupations/registered-nurse/in/lewiston-id?utm_source=github&utm_medium=rn-jobs-list) (102), [Pocatello, ID](https://nursingjobs.now/occupations/registered-nurse/in/pocatello-id?utm_source=github&utm_medium=rn-jobs-list) (75), [Idaho Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/idaho-falls-id?utm_source=github&utm_medium=rn-jobs-list) (51), [Coeur d'Alene, ID](https://nursingjobs.now/occupations/registered-nurse/in/coeur-dalene-id?utm_source=github&utm_medium=rn-jobs-list) (36), [Twin Falls, ID](https://nursingjobs.now/occupations/registered-nurse/in/twin-falls-id?utm_source=github&utm_medium=rn-jobs-list) (34), [Logan, UT](https://nursingjobs.now/occupations/registered-nurse/in/logan-ut?utm_source=github&utm_medium=rn-jobs-list) (13).
 
-**619 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.50 and $55.00, with $48.48 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
+**619 open in Idaho. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $42.50 and $55.00, with $48.48 in the middle. The 48 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/idaho?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boise, Fruitland and 1 more, ID |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boise, ID |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, Lewiston and 3 more, ID |  | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Adult Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-adult-patient?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, ID | $45 - $50 per hour | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric?utm_source=github&utm_medium=rn-jobs-list) | Moscow, ID | $50 per hour | Dec 30 |

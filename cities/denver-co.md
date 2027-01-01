@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Denver, CO (2027)"
-description: "18 open registered nurse jobs in Denver, Colorado, with the pay each posting states. Updated every day."
+description: "19 open registered nurse jobs in Denver, Colorado, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Denver, CO (2027)
 
-**18 open registered nurse jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,482 registered nurse jobs in the Denver, CO area](https://nursingjobs.now/occupations/registered-nurse/in/denver-co?utm_source=github&utm_medium=rn-jobs-list).
+**19 open registered nurse jobs in Denver, CO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,482 registered nurse jobs in the Denver, CO area](https://nursingjobs.now/occupations/registered-nurse/in/denver-co?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -23,10 +23,11 @@ description: "18 open registered nurse jobs in Denver, Colorado, with the pay ea
 | Intermountain Health | [Registered Nurse Telemetry](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-telemetry?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 21 |
 | Intermountain Health | [RN Care Manager](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager?utm_source=github&utm_medium=rn-jobs-list) | $41.20 - $62.17/hour | Dec 20 |
 | Intermountain Health | [Registered Nurse Respiratory Oncology](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-respiratory-oncology?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 14 |
+| Optimal Home Care | [Registered Nurse](https://nursingjobs.now/jobs/optimal-home-care/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $55-$110/hr | Dec 8 |
 | Intermountain Health | [Registered Nurse Emergency Department $25,000 Sign On Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-emergency-department-25-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Dec 7 |
-| UnitedHealth Group | [RN \* Sign On Bonus $7,500 (At Home Healthcare-Denver)](https://nursingjobs.now/jobs/unitedhealth-group/rn-sign-on-bonus-7-500-at-home-healthcare-denver?utm_source=github&utm_medium=rn-jobs-list) | $39.90 - $59.85 hourly | Dec 7 |
 | Intermountain Health | [Registered Nurse Labor and Delivery $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-labor-and-delivery-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Nov 25 |
 | Intermountain Health | [Registered Nurse NICU $20,000 Sign on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-nicu-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Nov 25 |
+| Denver Health | [RN Registered Nurse - PRN - Denver CARES](https://nursingjobs.now/jobs/denver-health/rn-registered-nurse-prn-denver-cares?utm_source=github&utm_medium=rn-jobs-list) | $36.32 - $54.48 / hr | Sep 22 |
 | Intermountain Health | [Registered Nurse Cardiovascular Operating Room](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-cardiovascular-operating-room?utm_source=github&utm_medium=rn-jobs-list) | $37.45 - $57.29/hour | Sep 8 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

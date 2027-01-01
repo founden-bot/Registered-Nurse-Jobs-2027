@@ -1,11 +1,11 @@
 ---
 title: "Dialysis Nurse Jobs (2027)"
-description: "17 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
+description: "19 open jobs whose title says Dialysis nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Dialysis Nurse Jobs (2027)
 
-**17 open jobs whose title names this work, in 20 states and Washington, DC. Updated Jan 1, 2027.**
+**19 open jobs whose title names this work, in 21 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,10 +16,12 @@ Every open job by city area, with pay and employers: [Rochester, NY](https://nur
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Hospital Dialysis Registered Nurse](https://nursingjobs.now/jobs/davita/hospital-dialysis-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Covington, Conyers and 3 more, GA |  | Dec 31 |
+| Encompass Health | [Dialysis RN](https://nursingjobs.now/jobs/encompass-health/dialysis-rn?utm_source=github&utm_medium=rn-jobs-list) | Sarasota, Altamonte Springs and 5 more, FL |  | Dec 31 |
 | Mercy | [RN Dialysis (PRN)](https://nursingjobs.now/jobs/mercy/rn-dialysis-prn?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [Registered Nurse - Dialysis](https://nursingjobs.now/jobs/mercy/registered-nurse-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [RN - Dialysis](https://nursingjobs.now/jobs/mercy/rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 30 |
 | Cone Health | [RN Kidney Dialysis Days 8K Sign On](https://nursingjobs.now/jobs/cone-health/rn-kidney-dialysis-days-8k-sign-on?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 23 |
+| Cherry County Hospital and Clinic | [RN-Dialysis Staff Nurse](https://nursingjobs.now/jobs/cherry-county-hospital-and-clinic/rn-dialysis-staff-nurse?utm_source=github&utm_medium=rn-jobs-list) | Valentine, NE |  | Dec 21 |
 | UVM Health | [Registered Nurse- Inpatient Dialysis](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Oct 26 |
 | LifePoint Health | [Registered Nurse - RN - Dialysis Coordinator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-dialysis-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Sep 14 |
 | DaVita | [Registered Nurse HHD - Home Hemodialysis](https://nursingjobs.now/jobs/davita/registered-nurse-hhd-home-hemodialysis?utm_source=github&utm_medium=rn-jobs-list) | San Francisco, CA | $53-$74/hr | Jul 9 |

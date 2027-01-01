@@ -23,7 +23,7 @@ One schedule from these dates
 
 - [6 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=SD&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,482/week across 6 distinct rates
 
-By city: [Sioux Falls](../cities/sioux-falls-sd.md) (40), [Rapid City](../cities/rapid-city-sd.md) (21), [Hot Springs](../cities/hot-springs-sd.md) (5)
+By city: [Sioux Falls](../cities/sioux-falls-sd.md) (42), [Rapid City](../cities/rapid-city-sd.md) (21), [Hot Springs](../cities/hot-springs-sd.md) (5)
 
 Every open job by city area, with pay and employers: [Sioux Falls, SD](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list) (323), [Rapid City, SD](https://nursingjobs.now/occupations/registered-nurse/in/rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) (296), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (111).
 
@@ -31,7 +31,7 @@ Every open job by city area, with pay and employers: [Sioux Falls, SD](https://n
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [RN Homecare Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights?utm_source=github&utm_medium=rn-jobs-list) | Reliance, SD |  | Dec 30 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 31 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Same Day Surgery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-same-day-surgery?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 29 |
 | Avera Health | [Registered Nurse (RN) / Transplant Coordinator](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-transplant-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $35.00 - $52.50/hour | Dec 29 |
 | Avera Health | [Registered Nurse (RN) Case Manager / Avera Health Plans Medical Management](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-case-manager-avera-health-plans-medical-management?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $31.50 - $47.25/hour | Dec 28 |
@@ -56,7 +56,6 @@ Every open job by city area, with pay and employers: [Sioux Falls, SD](https://n
 | Avera Health | [Registered Nurse (RN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, Parkston and 2 more, SD |  | Dec 15 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Family Medicine and Urgent Care Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-family-medicine-and-urgent-care-clinic?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, SD |  | Dec 15 |
 | Avera Health | [Registered Nurse (RN) / Pediatric Neurology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-neurology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $29.50 - $44.25/hour | Dec 14 |
-| Avera Health | [Registered Nurse (RN) / Pre-Post Operative](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pre-post-operative?utm_source=github&utm_medium=rn-jobs-list) | Yankton, SD | $33.00 - $49.50/hour | Dec 14 |
 | Avera Health | [Registered Nurse (RN) / Postpartum / GYN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-postpartum-gyn?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $33.00 - $49.50/hour | Dec 11 |
 | Avera Health | [Registered Nurse (RN) / Virtual RN](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-virtual-rn?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $33.00 - $49.50/hour | Dec 11 |
 | Sanford Health | [RN - Tyndall - FT - Straight Nights](https://nursingjobs.now/jobs/sanford-health/rn-tyndall-ft-straight-nights?utm_source=github&utm_medium=rn-jobs-list) | Tyndall, SD | $32.00 - $48.00/hour | Dec 11 |
@@ -69,6 +68,7 @@ Every open job by city area, with pay and employers: [Sioux Falls, SD](https://n
 | Avera Health | [Registered Nurse (RN) / Pediatric Pulmonology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-pulmonology-clinic?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $29.50 - $44.25/hour | Dec 2 |
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $32.00 - $48.00/hour | Dec 2 |
 | Avera Health | [Registered Nurse (RN) / Endo](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-endo?utm_source=github&utm_medium=rn-jobs-list) | Aberdeen, SD | $33.50 - $49.50/hour | Dec 1 |
+| Avera Health | [Registered Nurse (RN) Patient Care Coordinator / Avera at Home Hospice and Home Health](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-patient-care-coordinator-avera-at-home-hospice-and-home-health?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $33.00 - $49.50/hour | Dec 1 |
 | Sanford Health | [RN - Full Time Evenings - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-full-time-evenings-luther-manor?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $34.00 - $48.00/hour | Nov 19 |
 | Sanford Health | [RN Traveler - Cardiovascular OR](https://nursingjobs.now/jobs/sanford-health/rn-traveler-cardiovascular-or?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Nov 12 |
 | Sanford Health | [RN Traveler- Medical Cardiopulmonary/Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-traveler-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Nov 5 |

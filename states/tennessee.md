@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Tennessee (2027)"
-description: "3,073 open registered nurse jobs in Tennessee, at Baptist Memorial Health Care, UnitedHealth Group, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "3,073 open registered nurse jobs in Tennessee, at Baptist Memorial Health Care, Maxim Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Tennessee (2027)
@@ -16,24 +16,28 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TN&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 30 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 62 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TN&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 60 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TN&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 12 contracts
 - [Mar 1 to Mar 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=TN&from=2027-03-01&to=2027-03-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
 
 One schedule from these dates
 
-- [23 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,021/week across 23 distinct rates
+- [22 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,021/week across 22 distinct rates
 
-By city: [Memphis](../cities/memphis-tn.md) (25), [Nashville](../cities/nashville-tn.md) (18), [Knoxville](../cities/knoxville-tn.md) (6), [Athens](../cities/athens-tn.md) (5), [Maryville](../cities/maryville-tn.md) (5), [Murfreesboro](../cities/murfreesboro-tn.md) (5)
+By city: [Memphis](../cities/memphis-tn.md) (26), [Nashville](../cities/nashville-tn.md) (18), [Knoxville](../cities/knoxville-tn.md) (6), [Athens](../cities/athens-tn.md) (5), [Maryville](../cities/maryville-tn.md) (5), [Murfreesboro](../cities/murfreesboro-tn.md) (5)
 
 Every open job by city area, with pay and employers: [Nashville, TN](https://nursingjobs.now/occupations/registered-nurse/in/nashville-tn?utm_source=github&utm_medium=rn-jobs-list) (1,431), [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (607), [Knoxville, TN](https://nursingjobs.now/occupations/registered-nurse/in/knoxville-tn?utm_source=github&utm_medium=rn-jobs-list) (379), [Chattanooga, TN](https://nursingjobs.now/occupations/registered-nurse/in/chattanooga-tn?utm_source=github&utm_medium=rn-jobs-list) (346), [Clarksville, TN](https://nursingjobs.now/occupations/registered-nurse/in/clarksville-tn?utm_source=github&utm_medium=rn-jobs-list) (152), [Kingsport, TN](https://nursingjobs.now/occupations/registered-nurse/in/kingsport-tn?utm_source=github&utm_medium=rn-jobs-list) (110), [Johnson City, TN](https://nursingjobs.now/occupations/registered-nurse/in/johnson-city-tn?utm_source=github&utm_medium=rn-jobs-list) (83), [Jackson, TN](https://nursingjobs.now/occupations/registered-nurse/in/jackson-tn?utm_source=github&utm_medium=rn-jobs-list) (51), [Morristown, TN](https://nursingjobs.now/occupations/registered-nurse/in/morristown-tn?utm_source=github&utm_medium=rn-jobs-list) (34), [Cleveland, TN](https://nursingjobs.now/occupations/registered-nurse/in/cleveland-tn?utm_source=github&utm_medium=rn-jobs-list) (18).
 
-**3,073 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.08 and $57.55, with $46.54 in the middle. The 100 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/tennessee?utm_source=github&utm_medium=rn-jobs-list).
+**3,073 open in Tennessee. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.08 and $57.55, with $46.54 in the middle. The 103 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/tennessee?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [1.1 RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Jonesborough, TN | $28-$34/hr | Jan 1 |
+| Maxim Healthcare Services | [1.1 RN Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-novice-nurse?utm_source=github&utm_medium=rn-jobs-list) | Jonesborough, TN | $24 - $28 / per hour | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Athens, Hartsville and 1 more, TN |  | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Jackson, Memphis and 7 more, TN |  | Dec 31 |
 | LifePoint Health | [Registered Nurse (RN)Behavioral Health](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) | Gallatin, Winchester and 1 more, TN |  | Dec 31 |
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnson City, Bristol and 5 more, TN |  | Dec 31 |
 | Maxim Healthcare Services | [Homecare - RN / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-1-1?utm_source=github&utm_medium=rn-jobs-list) | Erwin, TN | $28 - $34 / per hour | Dec 31 |
 | Maxim Healthcare Services | [Homecare - RN / Novice Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-novice-nurse?utm_source=github&utm_medium=rn-jobs-list) | Erwin, TN | $24 - $28 / per hour | Dec 31 |
 | Maxim Healthcare Services | [RN / 1 on 1](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-on-1?utm_source=github&utm_medium=rn-jobs-list) | Johnson City, TN | $28 - $34 / per hour | Dec 31 |
@@ -44,7 +48,6 @@ Every open job by city area, with pay and employers: [Nashville, TN](https://nur
 | Baptist Memorial Health Care | [RN- 3 North- Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II-3 North - Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 28 |
 | UnitedHealth Group | [Full-Time Registered Nurse Cookeville, TN](https://nursingjobs.now/jobs/unitedhealth-group/full-time-registered-nurse-cookeville-tn?utm_source=github&utm_medium=rn-jobs-list) | Cookeville, TN | $34.46 - $51.69 hourly | Dec 28 |
-| UnitedHealth Group | [Registered Nurse - RN (Home Health)](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Cordova and Franklin, TN | $32.65-$51.69/hr | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-south-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 22 |
 | UnitedHealth Group | [Hospice RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Nashville and Kimball, TN |  | Dec 22 |
 | Maxim Healthcare Services | [RN/LPN / 1.1 Homecare / Flexible Schedules / Clinton, TN](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-lpn-1-1-homecare-flexible-schedules-clinton-tn?utm_source=github&utm_medium=rn-jobs-list) | Clinton, TN | $28.00 - $32.00 per hour | Dec 21 |

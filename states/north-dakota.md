@@ -16,7 +16,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 39 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 21 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 20 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=ND&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 7 contracts
 
 One schedule from these dates
@@ -27,10 +27,11 @@ By city: [Fargo](../cities/fargo-nd.md) (29), [Devils Lake](../cities/devils-lak
 
 Every open job by city area, with pay and employers: [Bismarck, ND](https://nursingjobs.now/occupations/registered-nurse/in/bismarck-nd?utm_source=github&utm_medium=rn-jobs-list) (288), [Fargo, ND](https://nursingjobs.now/occupations/registered-nurse/in/fargo-nd?utm_source=github&utm_medium=rn-jobs-list) (270), [Grand Forks, ND](https://nursingjobs.now/occupations/registered-nurse/in/grand-forks-nd?utm_source=github&utm_medium=rn-jobs-list) (62).
 
-**854 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $42.25, with $41.00 in the middle. The 64 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/north-dakota?utm_source=github&utm_medium=rn-jobs-list).
+**854 open in North Dakota. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $42.25, with $41.00 in the middle. The 65 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/north-dakota?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Grand Forks, ND |  | Dec 31 |
 | Sanford Health | [RN Traveler- 2E ICU](https://nursingjobs.now/jobs/sanford-health/rn-traveler-2e-icu?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 29 |
 | Sanford Health | [RN Traveler- ICU Resource Team](https://nursingjobs.now/jobs/sanford-health/rn-traveler-icu-resource-team?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 29 |
 | Sanford Health | [RN Traveler - OR](https://nursingjobs.now/jobs/sanford-health/rn-traveler-or?utm_source=github&utm_medium=rn-jobs-list) | Bismarck and Fargo, ND |  | Dec 24 |

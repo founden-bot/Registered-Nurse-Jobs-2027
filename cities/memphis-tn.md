@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Memphis, TN (2027)"
-description: "25 open registered nurse jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
+description: "26 open registered nurse jobs in Memphis, Tennessee, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Memphis, TN (2027)
 
-**25 open registered nurse jobs in Memphis, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 607 registered nurse jobs in the Memphis, TN area](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list).
+**26 open registered nurse jobs in Memphis, TN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 607 registered nurse jobs in the Memphis, TN area](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "25 open registered nurse jobs in Memphis, Tennessee, with the pay 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Baptist Memorial Health Care | [RN- 3 North- Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II-3 North - Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 28 |
 | Baptist Memorial Health Care | [RN-PRN II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-3-south-med-surg?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 22 |

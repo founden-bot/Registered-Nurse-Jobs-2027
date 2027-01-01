@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Rochester, MN (2027)"
-description: "7 open registered nurse jobs in Rochester, Minnesota, with the pay each posting states. Updated every day."
+description: "8 open registered nurse jobs in Rochester, Minnesota, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Rochester, MN (2027)
 
-**7 open registered nurse jobs in Rochester, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 130 registered nurse jobs in the Rochester, MN area](https://nursingjobs.now/occupations/registered-nurse/in/rochester-mn?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Rochester, MN, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 130 registered nurse jobs in the Rochester, MN area](https://nursingjobs.now/occupations/registered-nurse/in/rochester-mn?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "7 open registered nurse jobs in Rochester, Minnesota, with the pay
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Nexus Family Healing | [Registered Nurse (RN)](https://nursingjobs.now/jobs/nexus-family-healing/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | $40-$48/hr | Nov 23 |
 | Mayo Clinic | [Registered Nurse - Rapid Diagnostic and Treatment/Short Stay Observation](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-rapid-diagnostic-and-treatment-short-stay-observation?utm_source=github&utm_medium=rn-jobs-list) | $43.84-$66.84/hr | Nov 18 |
 | Mayo Clinic | [Registered Nurse- Psychiatric Emergency Services and Complex Intervention Unit Blended - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-psychiatric-emergency-services-and-complex-intervention-unit-blended-rn?utm_source=github&utm_medium=rn-jobs-list) | $43.84-$66.84/hr | Nov 13 |
 | Mayo Clinic | [Registered Nurse- Behavioral Emergency Response Team-BERT/ Psychiatric Acute Care Program- RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-behavioral-emergency-response-team-bert-psychiatric-acute-care-program-rn?utm_source=github&utm_medium=rn-jobs-list) | $43.84-$66.84/hr | Nov 4 |

@@ -30,6 +30,7 @@ Every open job by city area, with pay and employers: [Providence, RI](https://nu
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnston, RI |  | Dec 31 |
 | Maxim Healthcare Services | [Little Patients, BIG Impact! Pediatric Evening Nurse / RN/LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/little-patients-big-impact-pediatric-evening-nurse-rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI |  | Dec 22 |
 | Maxim Healthcare Services | [New Nurses Welcome! Pediatric Homecare RN/LPN Opportunity](https://nursingjobs.now/jobs/maxim-healthcare-services/new-nurses-welcome-pediatric-homecare-rn-lpn-opportunity?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $30 - $35/hour | Dec 22 |
 | Maxim Healthcare Services | [Pediatric Nurses Wanted! Make Your Evenings Meaningful / RN/LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nurses-wanted-make-your-evenings-meaningful-rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | East Providence, RI | $40 - $45/hour | Dec 22 |
@@ -72,7 +73,6 @@ Every open job by city area, with pay and employers: [Providence, RI](https://nu
 | Trustaff | [Travel ICU RN - Warwick, RI](https://nursingjobs.now/jobs/trustaff/travel-icu-rn-warwick-ri?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $2,543/wk | Dec 31 |
 | Cross Country Healthcare | [Travel Registered Nurse - Intensive Care Unit - Warwick, RI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-warwick-ri?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $2548/wk | Dec 31 |
 | OneStaff Medical | [Travel Registered Nurse RN Intensive Care Unit ICU - Providence, RI](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-intensive-care-unit-icu-providence-ri?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $2507.49/wk | Dec 31 |
-| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnston, RI |  | Dec 31 |
 | Trustaff | [Travel ICU RN - Providence, RI](https://nursingjobs.now/jobs/trustaff/travel-icu-rn-providence-ri?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $2,433-$2,828/wk | Dec 31 |
 | Everleap Fertility | [Per Diem Registered Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $45/hr | Dec 31 |
 | Brown University Health | [Registered Nurse - East Providence, RI](https://nursingjobs.now/jobs/brown-university-health/registered-nurse-east-providence-ri?utm_source=github&utm_medium=rn-jobs-list) | East Providence, RI |  | Dec 31 |

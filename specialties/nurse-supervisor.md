@@ -1,11 +1,11 @@
 ---
 title: "Nurse Supervisor Jobs (2027)"
-description: "33 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
+description: "31 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
 ---
 
 # Nurse Supervisor Jobs (2027)
 
-**33 open jobs whose title names this work, in 17 states. Updated Jan 1, 2027.**
+**31 open jobs whose title names this work, in 17 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -27,17 +27,15 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Providence | [Assistant Nurse Manager - Surgical Co-Caring FT Day](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-surgical-co-caring-ft-day?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $68.94-$108.84/hr | Dec 23 |
 | Providence | [House Supervisor RN - Part Time Night](https://nursingjobs.now/jobs/providence/house-supervisor-rn-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $62.9-$99.31/hr | Dec 23 |
 | ChristianaCare | [Registered Nurse (RN) Supervisor / Home Healthcare](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-supervisor-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Smyrna, DE | $42.11 - $67.37/hour | Dec 21 |
-| ThedaCare | [RN Clinical Supervisor](https://nursingjobs.now/jobs/thedacare/rn-clinical-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Appleton, Berlin and 1 more, WI |  | Dec 18 |
 | Addus HomeCare | [Full Time Home Care Registered Nurse Supervisor](https://nursingjobs.now/jobs/addus-homecare/full-time-home-care-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Abingdon, VA | $60,000 - $65,000/year | Dec 17 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Yankton, SD |  | Dec 17 |
 | Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |
 | IU Health | [Assistant Nurse Manager - Maternity Services](https://nursingjobs.now/jobs/iu-health/assistant-nurse-manager-maternity-services?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 17 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Family Medicine and Urgent Care Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-family-medicine-and-urgent-care-clinic?utm_source=github&utm_medium=rn-jobs-list) | Mitchell, SD |  | Dec 15 |
-| Rochester Regional Health | [Assistant Nurse Manager - General Surgical Unit - Rochester General Hospital - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/assistant-nurse-manager-general-surgical-unit-rochester-general-hospital-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $85,000.00 - $130,000.00/year | Dec 15 |
 | Advocate Health | [Registered Nurse Supervisor - Harrisburg Emergency Department](https://nursingjobs.now/jobs/advocate-health/registered-nurse-supervisor-harrisburg-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Charlotte, NC | $44.15-$66.25/hr | Dec 10 |
 | Advocate Health | [Clinical Nurse Supervisor - Medical Telemetry & Progressive Care](https://nursingjobs.now/jobs/advocate-health/clinical-nurse-supervisor-medical-telemetry-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | Concord, NC | $44.15-$66.25/hr | Dec 9 |
+| ChristianaCare | [Assistant Nurse Manager - 5N Medical Unit](https://nursingjobs.now/jobs/christianacare/assistant-nurse-manager-5n-medical-unit?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $54.03 - $86.45/hour | Dec 9 |
 | Corning Center | [Registered Nurse (RN) Supervisor Overnight](https://nursingjobs.now/jobs/corning-center/registered-nurse-rn-supervisor-overnight?utm_source=github&utm_medium=rn-jobs-list) | Corning, NY | $88500-$93600/yr | Dec 7 |
-| ThedaCare | [RN House Supervisor - PRN](https://nursingjobs.now/jobs/thedacare/rn-house-supervisor-prn?utm_source=github&utm_medium=rn-jobs-list) | Neenah and Appleton, WI |  | Dec 2 |
 | Advocate Health | [Nursing Supervisor (RN) - Med Surg Ortho Unit](https://nursingjobs.now/jobs/advocate-health/nursing-supervisor-rn-med-surg-ortho-unit?utm_source=github&utm_medium=rn-jobs-list) | Milwaukee, WI | $44.15-$66.25/hr | Nov 23 |
 | Advocate Health | [Registered Nurse (RN) ICU and House Supervisor](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-icu-and-house-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cudahy, WI | $38.2-$61.65/hr | Nov 20 |
 | Advocate Health | [Assistant Nurse Manager - Med Surg (PM shift)](https://nursingjobs.now/jobs/advocate-health/assistant-nurse-manager-med-surg-pm-shift?utm_source=github&utm_medium=rn-jobs-list) | Marinette, WI | $44.15-$66.25/hr | Nov 13 |

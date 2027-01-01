@@ -1,11 +1,11 @@
 ---
 title: "Oncology Nurse Jobs (2027)"
-description: "32 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+description: "30 open jobs whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Oncology Nurse Jobs (2027)
 
-**32 open jobs whose title names this work, in 23 states and Washington, DC. Updated Jan 1, 2027.**
+**30 open jobs whose title names this work, in 22 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -30,13 +30,11 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Intermountain Health | [Registered Nurse Medical Oncology](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $35.22-$57.29/hr | Dec 11 |
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Hematology & Bone Marrow Transplant Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-hematology-bone-marrow-transplant?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD | $22.50 - $44.25/hour | Dec 10 |
 | Sanford Health | [RN Traveler - 5SE Fargo Surgical Oncology, Medical and Transplant Services](https://nursingjobs.now/jobs/sanford-health/rn-traveler-5se-fargo-surgical-oncology-medical-and-transplant-services?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 8 |
-| Rochester Regional Health | [Registered Nurse - Inpatient Oncology/Hematology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-inpatient-oncology-hematology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.82 - $53.47/hour | Dec 7 |
 | Advocate Health | [Newly Licensed Registered Nurse - Oncology/Bone Marrow Transplant](https://nursingjobs.now/jobs/advocate-health/newly-licensed-registered-nurse-oncology-bone-marrow-transplant?utm_source=github&utm_medium=rn-jobs-list) | Milwaukee, WI | $38.2-$57.3/hr | Dec 1 |
 | Dana-Farber Cancer Institute | [Registered Nurse Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Boston, MA | $44.14 - $109.51/hour | Nov 20 |
 | Providence | [RN - 5N Medical Oncology](https://nursingjobs.now/jobs/providence/rn-5n-medical-oncology?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $45.04-$79.13/hr | Nov 19 |
 | Hospital Sisters Health System | [Neurology, Oncology, & Surgical Registered Nurse RN](https://nursingjobs.now/jobs/hospital-sisters-health-system/neurology-oncology-surgical-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |
 | Endeavor Health | [Clinical Nurse Coordinator-Oncology-Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-oncology-nights?utm_source=github&utm_medium=rn-jobs-list) | Evanston, IL | $45.21 - $70.08/hour | Nov 9 |
-| RWJBarnabas Health | [Registered Nurse (RN) Cancer Ctr - Office Practice](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-cancer-ctr-office-practice?utm_source=github&utm_medium=rn-jobs-list) | Livingston Township, NJ | $47.85-$76.27/hr | Oct 27 |
 | Sanford Health | [RN Traveler -Surgical Oncology, Medical Transplant Services](https://nursingjobs.now/jobs/sanford-health/rn-traveler-surgical-oncology-medical-transplant-services?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Sep 11 |
 | Advocate Health | [Registered Nurse (RN) - Oncology](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-oncology?utm_source=github&utm_medium=rn-jobs-list) | Rome, GA | $38.2-$57.3/hr | Aug 18 |
 | Clear Choice Resources | [Travel RN - Oncology](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-oncology?utm_source=github&utm_medium=rn-jobs-list) | South Bend and Elkhart, IN | $1,021-$2,447/wk | Jan 1 |

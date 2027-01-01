@@ -2,7 +2,7 @@
 
 Open registered nurse jobs at US hospitals, clinics, home health and hospice companies, by state and by specialty, with the pay each posting states.
 
-**107,162 open registered nurse jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 2,105 of them, 1,264 with the pay in the posting: open your state for its jobs.
+**107,162 open registered nurse jobs in 50 states and Washington, DC. Updated Jan 1, 2027.** This list holds 2,002 of them, 1,226 with the pay in the posting: open your state for its jobs.
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=rn-jobs-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
@@ -14,10 +14,10 @@ The busiest schedules in the start date search, including jobs outside this list
 |---|---|---:|---:|---:|
 | [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 501 | $2,215 (501 rates, 2 agencies) |
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 682 | $2,181 (682 rates, 5 agencies) |
-| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 213 | $2,444 (213 rates, 4 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 809 | $2,179 (809 rates, 6 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 224 | $2,536 (224 rates, 5 agencies) |
-| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 569 | $2,143 (559 rates, 6 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 211 | $2,444 (211 rates, 4 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 806 | $2,180 (806 rates, 6 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 40 | 221 | $2,543 (221 rates, 5 agencies) |
+| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) | RN | 36 | 568 | $2,143 (559 rates, 6 agencies) |
 
 Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.
 
@@ -31,9 +31,9 @@ Jump to: [by state](#by-state), [by city](#by-city), [by specialty](#by-specialt
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1,965 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3,027 contracts
-- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 536 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1,959 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 3,004 contracts
+- [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 534 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 12 contracts
 
 ## Remote clinical AI projects
@@ -110,19 +110,19 @@ Pay is the middle half of the hourly pay in the state's postings: a quarter pay 
 
 ## By city
 
-[Newark, DE](cities/newark-de.md) (42), [Anchorage, AK](cities/anchorage-ak.md) (41), [Washington, DC](cities/washington-dc.md) (41), [Sioux Falls, SD](cities/sioux-falls-sd.md) (40), [Portland, OR](cities/portland-or.md) (36), [Rochester, NY](cities/rochester-ny.md) (36), [Columbus, OH](cities/columbus-oh.md) (32), [Fargo, ND](cities/fargo-nd.md) (29), [Baltimore, MD](cities/baltimore-md.md) (27), [Hilo, HI](cities/hilo-hi.md) (27), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (27), [Providence, RI](cities/providence-ri.md) (27), [St. Louis, MO](cities/st-louis-mo.md) (27), [Houston, TX](cities/houston-tx.md) (26), [Fort Smith, AR](cities/fort-smith-ar.md) (25), [Hickory, NC](cities/hickory-nc.md) (25), [Memphis, TN](cities/memphis-tn.md) (25), [Dallas, TX](cities/dallas-tx.md) (24), [Richmond, VA](cities/richmond-va.md) (24), [Burlington, VT](cities/burlington-vt.md) (22), [Greensboro, NC](cities/greensboro-nc.md) (22), [Wichita, KS](cities/wichita-ks.md) (22), [Indianapolis, IN](cities/indianapolis-in.md) (21), [Milwaukee, WI](cities/milwaukee-wi.md) (21), [Rapid City, SD](cities/rapid-city-sd.md) (21), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (21), [Spokane, WA](cities/spokane-wa.md) (21), [Springfield, IL](cities/springfield-il.md) (21), [Johnstown, PA](cities/johnstown-pa.md) (20), [Reno, NV](cities/reno-nv.md) (20), [Albuquerque, NM](cities/albuquerque-nm.md) (18), [Appleton, WI](cities/appleton-wi.md) (18), [Augusta, GA](cities/augusta-ga.md) (18), [Denver, CO](cities/denver-co.md) (18), [Lewiston, ME](cities/lewiston-me.md) (18), [Nashville, TN](cities/nashville-tn.md) (18), [Charleston, WV](cities/charleston-wv.md) (17), [Des Moines, IA](cities/des-moines-ia.md) (17), [Macon, GA](cities/macon-ga.md) (17), [Omaha, NE](cities/omaha-ne.md) (17), [Seattle, WA](cities/seattle-wa.md) (17), [Chicago, IL](cities/chicago-il.md) (16), [Lander, WY](cities/lander-wy.md) (16), [Opelousas, LA](cities/opelousas-la.md) (16), [Warwick, RI](cities/warwick-ri.md) (16), [Boise, ID](cities/boise-id.md) (15), [Devils Lake, ND](cities/devils-lake-nd.md) (15), [Elko, NV](cities/elko-nv.md) (15), [Florence, SC](cities/florence-sc.md) (15), [Wilkes-Barre, PA](cities/wilkes-barre-pa.md) (15), [Bismarck, ND](cities/bismarck-nd.md) (14), [Bountiful, UT](cities/bountiful-ut.md) (14), [Charleston, SC](cities/charleston-sc.md) (14), [Charlotte, NC](cities/charlotte-nc.md) (14), [Lake Havasu City, AZ](cities/lake-havasu-city-az.md) (14), [Newport, VT](cities/newport-vt.md) (14), [Sierra Vista, AZ](cities/sierra-vista-az.md) (14), [Tulsa, OK](cities/tulsa-ok.md) (14), [Alexandria, LA](cities/alexandria-la.md) (13), [Atlanta, GA](cities/atlanta-ga.md) (13)
+[Sioux Falls, SD](cities/sioux-falls-sd.md) (42), [Anchorage, AK](cities/anchorage-ak.md) (41), [Washington, DC](cities/washington-dc.md) (41), [Newark, DE](cities/newark-de.md) (38), [Portland, OR](cities/portland-or.md) (36), [Columbus, OH](cities/columbus-oh.md) (32), [Fargo, ND](cities/fargo-nd.md) (29), [St. Louis, MO](cities/st-louis-mo.md) (28), [Hilo, HI](cities/hilo-hi.md) (27), [Houston, TX](cities/houston-tx.md) (27), [Oklahoma City, OK](cities/oklahoma-city-ok.md) (27), [Providence, RI](cities/providence-ri.md) (27), [Memphis, TN](cities/memphis-tn.md) (26), [Fort Smith, AR](cities/fort-smith-ar.md) (25), [Hickory, NC](cities/hickory-nc.md) (25), [Milwaukee, WI](cities/milwaukee-wi.md) (25), [Richmond, VA](cities/richmond-va.md) (24), [Burlington, VT](cities/burlington-vt.md) (22), [Dallas, TX](cities/dallas-tx.md) (22), [Greensboro, NC](cities/greensboro-nc.md) (22), [Wichita, KS](cities/wichita-ks.md) (22), [Baltimore, MD](cities/baltimore-md.md) (21), [Rapid City, SD](cities/rapid-city-sd.md) (21), [Salt Lake City, UT](cities/salt-lake-city-ut.md) (21), [Spokane, WA](cities/spokane-wa.md) (21), [Springfield, IL](cities/springfield-il.md) (21), [Johnstown, PA](cities/johnstown-pa.md) (20), [Reno, NV](cities/reno-nv.md) (20), [Denver, CO](cities/denver-co.md) (19), [Albuquerque, NM](cities/albuquerque-nm.md) (18), [Augusta, GA](cities/augusta-ga.md) (18), [Indianapolis, IN](cities/indianapolis-in.md) (18), [Lewiston, ME](cities/lewiston-me.md) (18), [Nashville, TN](cities/nashville-tn.md) (18), [Chicago, IL](cities/chicago-il.md) (17), [Des Moines, IA](cities/des-moines-ia.md) (17), [Macon, GA](cities/macon-ga.md) (17), [Omaha, NE](cities/omaha-ne.md) (17), [Boise, ID](cities/boise-id.md) (16), [Charleston, WV](cities/charleston-wv.md) (16), [Lander, WY](cities/lander-wy.md) (16), [Opelousas, LA](cities/opelousas-la.md) (16), [Seattle, WA](cities/seattle-wa.md) (16), [Warwick, RI](cities/warwick-ri.md) (16), [Devils Lake, ND](cities/devils-lake-nd.md) (15), [Elko, NV](cities/elko-nv.md) (15), [Florence, SC](cities/florence-sc.md) (15), [Wilmington, DE](cities/wilmington-de.md) (15), [Bismarck, ND](cities/bismarck-nd.md) (14), [Bountiful, UT](cities/bountiful-ut.md) (14), [Charleston, SC](cities/charleston-sc.md) (14), [Charlotte, NC](cities/charlotte-nc.md) (14), [Lake Havasu City, AZ](cities/lake-havasu-city-az.md) (14), [Morgantown, WV](cities/morgantown-wv.md) (14), [Newport, VT](cities/newport-vt.md) (14), [Sierra Vista, AZ](cities/sierra-vista-az.md) (14), [Tulsa, OK](cities/tulsa-ok.md) (14), [Wilkes-Barre, PA](cities/wilkes-barre-pa.md) (14), [Alexandria, LA](cities/alexandria-la.md) (13), [Atlanta, GA](cities/atlanta-ga.md) (13)
 
-203 more cities have a page: each state's page names its own.
+204 more cities have a page: each state's page names its own.
 
 ## By specialty
 
-[Home health RN](specialties/home-health-nurse.md) (183), [Med-surg nurse](specialties/med-surg-nurse.md) (183), [ER nurse](specialties/er-nurse.md) (154), [ICU nurse](specialties/icu-nurse.md) (126), [Tele nurse](specialties/telemetry-nurse.md) (121), [OR nurse](specialties/or-nurse.md) (100), [Hospice nurse](specialties/hospice-nurse.md) (76), [Cath lab nurse](specialties/cath-lab-nurse.md) (70), [Clinic RN](specialties/ambulatory-care-nurse.md) (67), [Peds nurse](specialties/pediatric-nurse.md) (59), [RN case manager](specialties/rn-case-manager.md) (52), [L&D nurse](specialties/labor-and-delivery-nurse.md) (47), [Nurse supervisor](specialties/nurse-supervisor.md) (33), [Oncology nurse](specialties/oncology-nurse.md) (32), [Psych nurse](specialties/psychiatric-nurse.md) (30), [PACU nurse](specialties/pacu-nurse.md) (28), [School nurse](specialties/school-nurse.md) (25), [NICU nurse](specialties/nicu-nurse.md) (21), [Charge nurse](specialties/charge-nurse.md) (18), [Endo nurse](specialties/endoscopy-nurse.md) (18), [Dialysis nurse](specialties/dialysis-nurse.md) (17), [Infusion nurse](specialties/infusion-nurse.md) (17), [Mother-baby nurse](specialties/mother-baby-nurse.md) (13), [Nurse educator](specialties/nurse-educator.md) (6), [Wound nurse](specialties/wound-care-nurse.md) (6), [Nurse navigator](specialties/nurse-navigator.md) (5)
+[Med-surg nurse](specialties/med-surg-nurse.md) (181), [Home health RN](specialties/home-health-nurse.md) (163), [ER nurse](specialties/er-nurse.md) (143), [ICU nurse](specialties/icu-nurse.md) (129), [Tele nurse](specialties/telemetry-nurse.md) (110), [OR nurse](specialties/or-nurse.md) (97), [Hospice nurse](specialties/hospice-nurse.md) (76), [Cath lab nurse](specialties/cath-lab-nurse.md) (66), [Clinic RN](specialties/ambulatory-care-nurse.md) (63), [RN case manager](specialties/rn-case-manager.md) (61), [Peds nurse](specialties/pediatric-nurse.md) (48), [L&D nurse](specialties/labor-and-delivery-nurse.md) (45), [Nurse supervisor](specialties/nurse-supervisor.md) (31), [Oncology nurse](specialties/oncology-nurse.md) (30), [PACU nurse](specialties/pacu-nurse.md) (28), [Psych nurse](specialties/psychiatric-nurse.md) (27), [School nurse](specialties/school-nurse.md) (24), [NICU nurse](specialties/nicu-nurse.md) (21), [Dialysis nurse](specialties/dialysis-nurse.md) (19), [Charge nurse](specialties/charge-nurse.md) (18), [Endo nurse](specialties/endoscopy-nurse.md) (18), [Infusion nurse](specialties/infusion-nurse.md) (16), [Mother-baby nurse](specialties/mother-baby-nurse.md) (13), [Wound nurse](specialties/wound-care-nurse.md) (7), [Nurse educator](specialties/nurse-educator.md) (6), [Nurse navigator](specialties/nurse-navigator.md) (6)
 
 The counts are of the jobs on this list whose title names the work.
 
 ## By employer
 
-[Maxim Healthcare Services](employers/maxim-healthcare-services.md) (208), [UnitedHealth Group](employers/unitedhealth-group.md) (126), [Providence](employers/providence.md) (115), [Advocate Health](employers/advocate-health.md) (104), [Sanford Health](employers/sanford-health.md) (94), [Mercy](employers/mercy.md) (93), [Gifted Healthcare](employers/gifted-healthcare.md) (63), [LifePoint Health](employers/lifepoint-health.md) (60), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (47), [BAYADA Home Health Care](employers/bayada.md) (46), [ChristianaCare](employers/christianacare.md) (37), [Intermountain Health](employers/intermountain-health.md) (37), [Avera Health](employers/avera-health.md) (34), [Cone Health](employers/cone-health.md) (30), [Endeavor Health](employers/endeavor-health.md) (30), [Geisinger](employers/geisinger.md) (30), [IU Health](employers/iu-health.md) (30), [Methodist Health System (Dallas)](employers/methodist-health-system-dallas.md) (30), [OhioHealth](employers/ohiohealth.md) (30), [Rochester Regional Health](employers/rochester-regional-health.md) (30), [Talent4Health](employers/talent4health.md) (30), [Texas Children's](employers/texas-childrens.md) (30), [ThedaCare](employers/thedacare.md) (30), [Wellstar Health System](employers/wellstar-health-system.md) (30), [Care Options for Kids](employers/care-options-for-kids.md) (27), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (27), [Health Advocates Network](employers/health-advocates-network.md) (26), [Mayo Clinic](employers/mayo-clinic.md) (25), [Hospital Sisters Health System](employers/hospital-sisters-health-system.md) (23), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (20), [UVM Health](employers/uvm-health.md) (20), [Residential Home Health and Hospice](employers/residential-home-health-and-hospice.md) (19), [TGL MedStaff](employers/tgl-medstaff.md) (19), [Converdia Health Staffing](employers/converdia-health-staffing.md) (18), [Voca Healthcare](employers/voca-healthcare.md) (18), [Prime Healthcare Staffing](employers/prime-healthcare-staffing.md) (17), [White Glove Placement](employers/white-glove-placement.md) (17), [Modern Healthcare Solutions](employers/modern-healthcare-solutions.md) (16), [MUSC Health](employers/musc-health.md) (16), [Openwork Health](employers/openwork-health.md) (15), [The University of Kansas Health System](employers/the-university-of-kansas-health-system.md) (14), [THP Healthcare Staffing](employers/thp-healthcare-staffing.md) (14), [University of Maryland Medical System](employers/university-of-maryland-medical-system.md) (14), [Central Vermont Medical Center](employers/central-vermont-medical-center.md) (13), [Skyline Med Staff](employers/skyline-med-staff.md) (12), [TotalMed](employers/totalmed.md) (12), [Clear Choice Resources](employers/clear-choice-resources.md) (11), [Life Care Centers of America](employers/life-care-centers-of-america.md) (11), [VitalCaring](employers/vitalcaring.md) (11), [Anders Group](employers/anders-group.md) (10), [ARMStaffing](employers/armstaffing.md) (10), [Malone Healthcare](employers/malone-healthcare.md) (10), [Methodist Le Bonheur Healthcare](employers/methodist-le-bonheur-healthcare.md) (10), [OneStaff Medical](employers/onestaff-medical.md) (10), [Advantis Medical](employers/advantis-medical.md) (9), [Astrya Global](employers/astrya-global.md) (9), [CVS Health](employers/cvs-health.md) (9), [AMN Healthcare](employers/amn-healthcare.md) (8), [Coast Medical Service](employers/coast-medical-service.md) (8), [Hebrew SeniorLife](employers/hebrew-seniorlife.md) (8), [Prime Time Healthcare](employers/prime-time-healthcare.md) (8), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (8), [Trustaff](employers/trustaff.md) (8), [American Traveler](employers/american-traveler.md) (7), [Addus HomeCare](employers/addus-homecare.md) (6), [DaVita](employers/davita.md) (6), [Health Carousel Travel Nursing](employers/health-carousel.md) (6), [Pulse Healthcare Services](employers/pulse-healthcare-services.md) (6), [Ro Health](employers/ro-health.md) (6), [Atlas MedStaff](employers/atlas-medstaff.md) (5), [Pediatric Home Service](employers/pediatric-home-service.md) (5), [Supplemental Health Care](employers/supplemental-healthcare.md) (5), [Tufts Medicine](employers/tufts-medicine.md) (5)
+[Maxim Healthcare Services](employers/maxim-healthcare-services.md) (212), [UnitedHealth Group](employers/unitedhealth-group.md) (119), [Providence](employers/providence.md) (115), [Advocate Health](employers/advocate-health.md) (104), [Sanford Health](employers/sanford-health.md) (94), [Mercy](employers/mercy.md) (93), [Gifted Healthcare](employers/gifted-healthcare.md) (63), [LifePoint Health](employers/lifepoint-health.md) (60), [Baptist Memorial Health Care](employers/baptist-memorial-health-care.md) (47), [ChristianaCare](employers/christianacare.md) (38), [Intermountain Health](employers/intermountain-health.md) (37), [Avera Health](employers/avera-health.md) (33), [Cone Health](employers/cone-health.md) (30), [Endeavor Health](employers/endeavor-health.md) (30), [Geisinger](employers/geisinger.md) (30), [IU Health](employers/iu-health.md) (30), [Methodist Health System (Dallas)](employers/methodist-health-system-dallas.md) (30), [OhioHealth](employers/ohiohealth.md) (30), [Talent4Health](employers/talent4health.md) (30), [Texas Children's](employers/texas-childrens.md) (30), [Wellstar Health System](employers/wellstar-health-system.md) (30), [Care Options for Kids](employers/care-options-for-kids.md) (27), [Concentric Healthcare Solutions](employers/concentric-healthcare-solutions.md) (26), [Health Advocates Network](employers/health-advocates-network.md) (26), [Mayo Clinic](employers/mayo-clinic.md) (25), [Hospital Sisters Health System](employers/hospital-sisters-health-system.md) (23), [Convergence Medical Staffing](employers/convergence-medical-staffing.md) (20), [UVM Health](employers/uvm-health.md) (20), [Residential Home Health and Hospice](employers/residential-home-health-and-hospice.md) (19), [TGL MedStaff](employers/tgl-medstaff.md) (19), [Converdia Health Staffing](employers/converdia-health-staffing.md) (18), [Voca Healthcare](employers/voca-healthcare.md) (18), [Prime Healthcare Staffing](employers/prime-healthcare-staffing.md) (17), [White Glove Placement](employers/white-glove-placement.md) (17), [Modern Healthcare Solutions](employers/modern-healthcare-solutions.md) (16), [MUSC Health](employers/musc-health.md) (16), [CVS Health](employers/cvs-health.md) (15), [Openwork Health](employers/openwork-health.md) (15), [Adventist Health](employers/adventist-health.md) (14), [THP Healthcare Staffing](employers/thp-healthcare-staffing.md) (14), [Central Vermont Medical Center](employers/central-vermont-medical-center.md) (13), [Skyline Med Staff](employers/skyline-med-staff.md) (12), [TotalMed](employers/totalmed.md) (12), [Clear Choice Resources](employers/clear-choice-resources.md) (11), [Life Care Centers of America](employers/life-care-centers-of-america.md) (11), [VitalCaring](employers/vitalcaring.md) (11), [Anders Group](employers/anders-group.md) (10), [ARMStaffing](employers/armstaffing.md) (10), [Malone Healthcare](employers/malone-healthcare.md) (10), [Methodist Le Bonheur Healthcare](employers/methodist-le-bonheur-healthcare.md) (10), [OneStaff Medical](employers/onestaff-medical.md) (10), [Advantis Medical](employers/advantis-medical.md) (9), [Astrya Global](employers/astrya-global.md) (9), [AMN Healthcare](employers/amn-healthcare.md) (8), [Coast Medical Service](employers/coast-medical-service.md) (8), [Hebrew SeniorLife](employers/hebrew-seniorlife.md) (8), [Prime Time Healthcare](employers/prime-time-healthcare.md) (8), [TLC Nursing Associates](employers/tlc-nursing-associates.md) (8), [Trustaff](employers/trustaff.md) (8), [American Traveler](employers/american-traveler.md) (7), [Addus HomeCare](employers/addus-homecare.md) (6), [Health Carousel Travel Nursing](employers/health-carousel.md) (6), [Pulse Healthcare Services](employers/pulse-healthcare-services.md) (6), [Atlas MedStaff](employers/atlas-medstaff.md) (5), [DaVita](employers/davita.md) (5), [Pediatric Home Service](employers/pediatric-home-service.md) (5), [Supplemental Health Care](employers/supplemental-healthcare.md) (5), [Tufts Medicine](employers/tufts-medicine.md) (5)
 
 ## Before you apply
 
@@ -144,6 +144,7 @@ The counts are of the jobs on this list whose title names the work.
 - [Per Diem and PRN Nurse Jobs by State](https://github.com/founden-bot/Per-Diem-PRN-Nurse-Jobs-2027)
 - [LPN and LVN Jobs by State](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
+- [Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)](https://github.com/founden-bot/Travel-to-Staff-Nurse-Jobs-2027)
 - [Nurse sign-on bonuses, with the amount and how long you must stay](https://github.com/founden-bot/Nurse-Sign-On-Bonuses-by-State-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
@@ -162,11 +163,11 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Huntsville, Dothan and 5 more, AL |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Tuscumbia, AL |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekends?utm_source=github&utm_medium=rn-jobs-list) | Prattville, AL | $30-$45/hr | Dec 17 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Mobile, Daphne and 1 more, AL |  | Dec 15 |
 | DaVita | [Registered Nurse Night Shift](https://nursingjobs.now/jobs/davita/registered-nurse-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Birmingham, AL |  | Dec 15 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Montgomery, AL | $2,418-$3,788/wk | Jan 1 |
 
 ### Alaska
 
@@ -183,17 +184,17 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, Sierra Vista and 1 more, AZ |  | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Glendale, Tucson and 4 more, AZ |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Tucson, Safford and 2 more, AZ |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Flagstaff, Tucson and 1 more, AZ |  | Dec 31 |
+| UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Phoenix and Tucson, AZ |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Scottsdale, Mesa and 7 more, AZ |  | Dec 30 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Phoenix and Tucson, AZ | $54,095-$142,576/yr | Dec 29 |
 
 ### Arkansas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Mercy | [Charge RN - Medical Telemetry (Nights)](https://nursingjobs.now/jobs/mercy/charge-rn-medical-telemetry-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Heber Springs, AR |  | Dec 31 |
+| UnitedHealth Group | [RN-Care Coordinator](https://nursingjobs.now/jobs/unitedhealth-group/rn-care-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Little Rock, AR | $38-$42/hour | Dec 23 |
 | Baptist Memorial Health Care | [RN-PRN II - Med/Surg - Crittenden](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-prn-ii-med-surg-crittenden?utm_source=github&utm_medium=rn-jobs-list) | West Memphis, AR |  | Sep 17 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Bentonville, AR | $2,418-$3,788/wk | Jan 1 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Bentonville, Hot Springs National Park and 1 more, AR |  | Jan 1 |
@@ -204,19 +205,19 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Providence | [RN - Labor and Delivery Full Time Day](https://nursingjobs.now/jobs/providence/rn-labor-and-delivery-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Torrance, CA | $60.41-$81.46/hr | Jan 1 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Merced, Monterey Park and 23 more, CA |  | Jan 1 |
+| Adventist Health | [RN Lead - L&D, Full Time, Night Shift](https://nursingjobs.now/jobs/adventist-health/rn-lead-l-d-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list) | San Luis Obispo, CA | $60.37-$90.48/hr | Dec 31 |
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Bakersfield, Pleasanton and 8 more, CA |  | Dec 31 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Pediatric & Adult Home](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-pediatric-adult-home?utm_source=github&utm_medium=rn-jobs-list) | Escondido, CA | $ 38 / per hour | Dec 31 |
-| UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Campbell, CA |  | Dec 31 |
 
 ### Colorado
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Littleton and Colorado Springs, CO |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Denver, Longmont and 13 more, CO |  | Dec 30 |
 | Intermountain Health | [Registered Nurse Electrophysiology Lab EP](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-electrophysiology-lab-ep?utm_source=github&utm_medium=rn-jobs-list) | Denver, CO | $43.09 - $66.47/hour | Dec 30 |
 | UnitedHealth Group | [RN Weekends Baylor (Berkley Home Health - Aurora)](https://nursingjobs.now/jobs/unitedhealth-group/rn-weekends-baylor-berkley-home-health-aurora?utm_source=github&utm_medium=rn-jobs-list) | Aurora, CO | $82,016 - $123,024/year | Dec 29 |
 | Sanford Health | [RN Case Manager, Home Health](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-home-health?utm_source=github&utm_medium=rn-jobs-list) | Loveland, CO | $34-$53.75/hr | Dec 18 |
-| CVS Health | [Registered Nurse $5K Sign on Bonus](https://nursingjobs.now/jobs/cvs-health/registered-nurse-5k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Aurora, CO | $66,575.00 - $142,576.00/year | Nov 25 |
 
 ### Connecticut
 
@@ -225,18 +226,18 @@ A few from every state, first the ones whose page takes you straight to the appl
 | UnitedHealth Group | [RN Hospice Admission Nurse](https://nursingjobs.now/jobs/unitedhealth-group/rn-hospice-admission-nurse?utm_source=github&utm_medium=rn-jobs-list) | East Hartford, CT | $87,560 - $131,340/year | Dec 29 |
 | Hartford HealthCare | [Registered Nurse (RN)- OR General Surgery](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-or-general-surgery?utm_source=github&utm_medium=rn-jobs-list) | Bridgeport, Manchester and 3 more, CT |  | Dec 17 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Norwalk, Waterbury and 3 more, CT |  | Dec 15 |
+| CVS Health | [Case Manager, Registered Nurse - Field (Yale and New Haven)](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-field-yale-and-new-haven?utm_source=github&utm_medium=rn-jobs-list) | New Haven, CT | $66,575.00 - $142,576.00/year | Nov 24 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Newington, Waterbury and 14 more, CT |  | Jan 1 |
-| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Farmington and New London, CT | $2,424-$4,064/wk | Jan 1 |
 
 ### Delaware
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ChristianaCare | [Registered Nurse II, Ferris School, 7a-7p, Wilmington](https://nursingjobs.now/jobs/christianacare/registered-nurse-ii-ferris-school-7a-7p-wilmington?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $36.10 - $57.76/hour | Dec 31 |
-| BAYADA Home Health Care | [Registered Nurse - Home Care](https://nursingjobs.now/jobs/bayada/registered-nurse-home-care?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 29 |
+| ChristianaCare | [OR Registered Nurse (RN) –Newark Every Other Weekend Overnight](https://nursingjobs.now/jobs/christianacare/or-registered-nurse-rn-newark-every-other-weekend-overnight?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 30 |
 | Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE |  | Dec 17 |
 | UnitedHealth Group | [RN Case Manager Hospice - Newark, DE](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-newark-de?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $90,000 - $100,000/year | Dec 9 |
 | Care Options for Kids | [Registered Nurse (RN)-SIGN ON BONUS](https://nursingjobs.now/jobs/care-options-for-kids/registered-nurse-rn-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | New Castle and Newark, DE | $66,560-$91,520/yr | Nov 5 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Middletown, DE |  | Dec 31 |
 
 ### District of Columbia
 
@@ -252,21 +253,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Dialysis RN](https://nursingjobs.now/jobs/encompass-health/dialysis-rn?utm_source=github&utm_medium=rn-jobs-list) | Sarasota, Altamonte Springs and 5 more, FL |  | Dec 31 |
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Pensacola, Clearwater and 6 more, FL |  | Dec 31 |
 | Care Options for Kids | [Pediatric Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Wesley Chapel, St. Petersburg and 7 more, FL |  | Dec 31 |
 | Maxim Healthcare Services | [RN 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare?utm_source=github&utm_medium=rn-jobs-list) | Orange Park, FL | $31-$47/hr | Dec 31 |
 | Residential Home Health and Hospice | [Home Health RN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Bradenton and Sarasota, FL |  | Dec 31 |
-| UnitedHealth Group | [RN, Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-home-health?utm_source=github&utm_medium=rn-jobs-list) | Tallahassee, FL | $32.65-$57.13/hr | Dec 31 |
 
 ### Georgia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Wellstar Health System | [Registered Nurse (RN) - Outpatient Oncology Infusions (Dtwn) PRN](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-outpatient-oncology-infusions-dtwn-prn?utm_source=github&utm_medium=rn-jobs-list) | Augusta, GA |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Athens, Savannah and 7 more, GA |  | Dec 31 |
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Atlanta, GA |  | Dec 31 |
 | DaVita | [Hospital Dialysis Registered Nurse](https://nursingjobs.now/jobs/davita/hospital-dialysis-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Covington, Conyers and 3 more, GA |  | Dec 31 |
 | UnitedHealth Group | [PPV RN (hourly)](https://nursingjobs.now/jobs/unitedhealth-group/ppv-rn-hourly?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA | $32.65-$54.41/hr | Dec 31 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Atlanta, GA | $54,095-$142,576/yr | Dec 29 |
 
 ### Hawaii
 
@@ -283,10 +284,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boise, Fruitland and 1 more, ID |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boise, ID |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, Lewiston and 3 more, ID |  | Dec 30 |
 | Maxim Healthcare Services | [Registered Nurse (RN) - Adult Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-adult-patient?utm_source=github&utm_medium=rn-jobs-list) | Post Falls, ID | $45 - $50 per hour | Dec 30 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Caldwell and Idaho Falls, ID | $2,418-$3,788/wk | Jan 1 |
-| Gifted Healthcare | [Travel Local Operating Room Registered Nurse (RN) job in Boise, ID - Boise, ID](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-operating-room-registered-nurse-rn-job-in-boise-id-boise-id?utm_source=github&utm_medium=rn-jobs-list) | Boise, ID |  | Jan 1 |
 
 ### Illinois
 
@@ -294,9 +295,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Bourbonnais, Bloomington and 1 more, IL |  | Dec 31 |
 | Care Options for Kids | [Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Danville, Joliet and 7 more, IL |  | Dec 31 |
+| Endeavor Health | [RN - HOA - Per Diem Night shift](https://nursingjobs.now/jobs/endeavor-health/rn-hoa-per-diem-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Glenview, IL | $45.21 - $70.08/hour | Dec 31 |
 | Maxim Healthcare Services | [Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Pearl City, Hampshire and 2 more, IL | $32-$60/hr | Dec 31 |
 | Residential Home Health and Hospice | [Home Health RN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Niles, Lincolnwood and 9 more, IL |  | Dec 31 |
-| CVS Health | [Float Registered Nurse](https://nursingjobs.now/jobs/cvs-health/float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $66,575-$155,538/yr | Dec 30 |
 
 ### Indiana
 
@@ -334,9 +335,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dawson Springs, KY |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-nursing?utm_source=github&utm_medium=rn-jobs-list) | Frankfort, KY | $30-$35/hr | Dec 31 |
-| UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Hopkinsville, KY |  | Dec 31 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Prestonsburg, KY | $2,418-$3,788/wk | Jan 1 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Bowling Green, Somerset and 3 more, KY |  | Jan 1 |
+| Voca Healthcare | [Travel RN - CVICU](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Lexington and Somerset, KY | $56.94-$74.44/hr | Jan 1 |
 
 ### Louisiana
 
@@ -362,21 +363,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Beltsville, MD |  | Dec 31 |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Forest Hill, Owings Mills and 16 more, MD |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Silver Spring, MD |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Salisbury, MD | $30.83-$59.85/hr | Dec 28 |
 | ChristianaCare | [Registered Nurse (RN) - Surgical Specialty Unit - Full-Time Night Shift - 36 hours per week - Union Hospital - Maryland](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-surgical-specialty-unit-full-time-night-shift-36-hours-per-week-union?utm_source=github&utm_medium=rn-jobs-list) | Elkton, MD | $42.11 - $67.37/hour | Dec 22 |
+| UnitedHealth Group | [Registered Nurse - Admission](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-admission?utm_source=github&utm_medium=rn-jobs-list) | Rosedale, MD | $83,580 - $125,370/year | Dec 21 |
+| GBMC HealthCare | [Field Hospice RN](https://nursingjobs.now/jobs/gbmc-healthcare/field-hospice-rn?utm_source=github&utm_medium=rn-jobs-list) | Gilchrist Hunt Valley, MD |  | Jan 1 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Baltimore and Towson, MD | $2,418-$3,788/wk | Jan 1 |
 
 ### Massachusetts
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boston, Winchester and 12 more, MA |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Braintree, Worcester and 4 more, MA |  | Dec 31 |
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Boston and Franklin, MA |  | Dec 31 |
 | Maxim Healthcare Services | [Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Franklin, MA | $32-$60/hr | Dec 31 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Wakefield and Plymouth, MA |  | Dec 31 |
-| Dana-Farber Cancer Institute | [Registered Nurse (RN), Inpatient Oncology](https://nursingjobs.now/jobs/dana-farber-cancer-institute/registered-nurse-rn-inpatient-oncology?utm_source=github&utm_medium=rn-jobs-list) | Cambridge and Boston, MA | $44.14 - $109.51/hour | Dec 23 |
 
 ### Michigan
 
@@ -386,7 +387,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Maxim Healthcare Services | [Registered Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Reading and Grand Rapids, MI | $32-$60/hr | Dec 31 |
 | Residential Home Health and Hospice | [Home Health RN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Bad Axe, Detroit and 17 more, MI |  | Dec 31 |
 | Sanford Health | [Registered Nurse, Inpatient - Med/Surg/ICU](https://nursingjobs.now/jobs/sanford-health/registered-nurse-inpatient-med-surg-icu?utm_source=github&utm_medium=rn-jobs-list) | Iron Mountain, MI |  | Dec 21 |
-| Valor Healthcare | [Occupational Health Registered Nurse PRN](https://nursingjobs.now/jobs/valor-healthcare/occupational-health-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Dundee, MI |  | Nov 9 |
+| Emmanuel Hospice | [Clinical Team Coordinator (RN)](https://nursingjobs.now/jobs/emmanuel-hospice/clinical-team-coordinator-rn?utm_source=github&utm_medium=rn-jobs-list) | Grand Rapids, MI |  | Dec 4 |
 
 ### Minnesota
 
@@ -395,8 +396,8 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Maxim Healthcare Services | [In-Home Nurse (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/in-home-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Farmington, MN | $38-$50/hr | Dec 24 |
 | Sanford Health | [RN - Neilson Place - Full Time Evenings](https://nursingjobs.now/jobs/sanford-health/rn-neilson-place-full-time-evenings?utm_source=github&utm_medium=rn-jobs-list) | Bemidji, MN | $38.73 - $58.33/hour | Dec 21 |
 | Avera Health | [Registered Nurse (RN) / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Marshall and Granite Falls, MN |  | Dec 15 |
+| Nexus Family Healing | [Registered Nurse (RN)](https://nursingjobs.now/jobs/nexus-family-healing/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Rochester, MN | $40-$48/hr | Nov 23 |
 | Mayo Clinic | [Registered Nurse - Rapid Diagnostic and Treatment/Short Stay Observation](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-rapid-diagnostic-and-treatment-short-stay-observation?utm_source=github&utm_medium=rn-jobs-list) | Rochester, MN | $43.84-$66.84/hr | Nov 18 |
-| Allina Health | [RN New Graduate](https://nursingjobs.now/jobs/allina-health/rn-new-graduate?utm_source=github&utm_medium=rn-jobs-list) | Minneapolis, MN | $44.64/hour | Jan 1 |
 
 ### Mississippi
 
@@ -434,9 +435,9 @@ A few from every state, first the ones whose page takes you straight to the appl
 |---|---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare - $38/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-38-hr?utm_source=github&utm_medium=rn-jobs-list) | Lincoln, NE |  | Dec 29 |
 | Sanford Health | [RN Case Manager, Hospice - Hastings Office](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-hospice-hastings-office?utm_source=github&utm_medium=rn-jobs-list) | Hastings, NE | $34.75 - $51.00/hour | Dec 22 |
+| Cherry County Hospital and Clinic | [RN-Dialysis Staff Nurse](https://nursingjobs.now/jobs/cherry-county-hospital-and-clinic/rn-dialysis-staff-nurse?utm_source=github&utm_medium=rn-jobs-list) | Valentine, NE |  | Dec 21 |
 | Sidney Regional Medical Center | [Employee & Community Health Registered Nurse (RN)](https://nursingjobs.now/jobs/sidney-regional-medical-center/employee-community-health-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Sidney, NE |  | Dec 11 |
 | Pediatric Home Service | [Overnight Shifts / Pediatric Home Health RN/LPNs near La Vista](https://nursingjobs.now/jobs/pediatric-home-service/overnight-shifts-pediatric-home-health-rn-lpns-near-la-vista?utm_source=github&utm_medium=rn-jobs-list) | Omaha, NE |  | Jan 1 |
-| TotalMed | [Travel RN - Intensive Care (ICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-intensive-care-icu?utm_source=github&utm_medium=rn-jobs-list) | Kearney, Scottsbluff and 1 more, NE | $2,409-$5,078/wk | Jan 1 |
 
 ### Nevada
 
@@ -453,20 +454,20 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Somersworth, NH |  | Dec 31 |
-| BAYADA Home Health Care | [Registered Nurse, Home Health](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Bow and Grantham, NH |  | Dec 22 |
 | Tufts Medicine | [Home Health Registered Nurse, RN, Case Manager, Full-Time - Day Shift, Sign on Bonus Eligible!](https://nursingjobs.now/jobs/tufts-medicine/home-health-registered-nurse-rn-case-manager-full-time-day-shift-sign-on-bonus-eligible?utm_source=github&utm_medium=rn-jobs-list) | Bedford, NH | $84,300.22 - $107,481.20/year | Nov 16 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | New London, NH | $2,424-$4,064/wk | Jan 1 |
 | Gifted Healthcare | [Travel Emergency Room Registered Nurse (RN) job in Manchester, NH - Manchester, NH](https://nursingjobs.now/jobs/gifted-healthcare/travel-emergency-room-registered-nurse-rn-job-in-manchester-nh-manchester-nh?utm_source=github&utm_medium=rn-jobs-list) | Manchester, NH |  | Jan 1 |
+| White Glove Placement | [Travel RN - Medical Surgical Jobs in Keene, NH - Keene, NH](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-medical-surgical-jobs-in-keene-nh-keene-nh?utm_source=github&utm_medium=rn-jobs-list) | Keene, NH | $2,367-$2,517/wk | Jan 1 |
 
 ### New Jersey
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Hazlet Township, New Brunswick and 23 more, NJ |  | Jan 1 |
-| BAYADA Home Health Care | [Pediatric Trach and Vent Registered Nurse (RN)](https://nursingjobs.now/jobs/bayada/pediatric-trach-and-vent-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Edison Township, NJ | up to $39/hr | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Toms River Township, Tinton Falls and 1 more, NJ |  | Dec 31 |
 | Care Options for Kids | [Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Clinton, Bridgewater Township and 23 more, NJ |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Burlington, Rockaway and 2 more, NJ |  | Dec 31 |
-| RWJBarnabas Health | [Registered Nurse (RN) Pediatric Unit Per Diem Day](https://nursingjobs.now/jobs/rwjbarnabas-health/registered-nurse-rn-pediatric-unit-per-diem-day?utm_source=github&utm_medium=rn-jobs-list) | Newark, NJ | $49.28-$67.04/hr | Dec 23 |
+| CVS Health | [Case Manager Registered Nurse - Field in Passaic & Surrounding Counties, NJ](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-field-in-passaic-surrounding-counties-nj?utm_source=github&utm_medium=rn-jobs-list) | Trenton, NJ | $66,575.00 - $142,576.00/year | Dec 21 |
 
 ### New Mexico
 
@@ -485,15 +486,15 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Buffalo, NY |  | Dec 31 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Niagara Falls, NY |  | Dec 31 |
 | CVS Health | [Float Registered Nurse](https://nursingjobs.now/jobs/cvs-health/float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Brooklyn, NY | $66,575-$155,538/yr | Dec 30 |
-| Rochester Regional Health | [Registered Nurse - Interventional Radiology - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-interventional-radiology-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY |  | Dec 30 |
 | Cooperstown Center | [Registered Nurse (RN)](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $36-$40/hr | Dec 17 |
+| One Medical | [In Office RN- NY Licensed](https://nursingjobs.now/jobs/one-medical/in-office-rn-ny-licensed?utm_source=github&utm_medium=rn-jobs-list) | New York, NY | $49.50 to $52.50 per hour | Dec 14 |
 
 ### North Carolina
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Chadbourn, Hendersonville and 23 more, NC |  | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Hickory, Henderson and 1 more, NC |  | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Winston-Salem, NC |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Marion, Newland and 5 more, NC |  | Dec 31 |
 | UnitedHealth Group | [Hospice Registered Nurse - PRN](https://nursingjobs.now/jobs/unitedhealth-group/hospice-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Bolivia, NC | $21.70-$62.05/hr | Dec 31 |
 | Cone Health | [RN CV Interventional PCU - FT Days - 8K Sign On Bonus](https://nursingjobs.now/jobs/cone-health/rn-cv-interventional-pcu-ft-days-8k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Greensboro, NC |  | Dec 30 |
@@ -502,21 +503,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Grand Forks, ND |  | Dec 31 |
 | Sanford Health | [RN Traveler- 2E ICU](https://nursingjobs.now/jobs/sanford-health/rn-traveler-2e-icu?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND |  | Dec 29 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Fargo, ND | $2,418-$3,788/wk | Jan 1 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Dickinson, Garrison and 4 more, ND |  | Jan 1 |
 | Voca Healthcare | [Travel RN - Emergency](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-emergency?utm_source=github&utm_medium=rn-jobs-list) | Bismarck and Garrison, ND | $48.94-$78.94/hr | Jan 1 |
-| Health Advocates Network | [RN - L & D](https://nursingjobs.now/jobs/health-advocates-network/rn-l-d?utm_source=github&utm_medium=rn-jobs-list) | Devils Lake, ND |  | Jan 1 |
 
 ### Ohio
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dayton, Westerville and 2 more, OH |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Gallipolis, Marietta and 14 more, OH |  | Dec 31 |
 | OhioHealth | [Staff RN - Bone and Joint Ambulatory](https://nursingjobs.now/jobs/ohiohealth/staff-rn-bone-and-joint-ambulatory?utm_source=github&utm_medium=rn-jobs-list) | Columbus, OH | $33.03 - $41.28 Per hour | Dec 31 |
 | UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Marietta and Blue Ash, OH |  | Dec 31 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Cleveland, OH | $54,095-$142,576/yr | Dec 29 |
-| Addus HomeCare | [Registered Nurse, RN](https://nursingjobs.now/jobs/addus-homecare/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Perry and Ashtabula, OH |  | Jan 1 |
 
 ### Oklahoma
 
@@ -543,7 +544,7 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | LifePoint Health | [Registered Nurse (RN)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Roaring Spring and Johnstown, PA |  | Dec 31 |
-| BAYADA Home Health Care | [Registered Nurse-Home Health Visits](https://nursingjobs.now/jobs/bayada/registered-nurse-home-health-visits?utm_source=github&utm_medium=rn-jobs-list) | Whitehall, Hazleton and 10 more, PA |  | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Altoona, Sewickley and 9 more, PA |  | Dec 31 |
 | Geisinger | [RN - Registered Nurse - Critical Care Float - GWV](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-critical-care-float-gwv?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 31 |
 | Maxim Healthcare Services | [Certified School Nurse](https://nursingjobs.now/jobs/maxim-healthcare-services/certified-school-nurse?utm_source=github&utm_medium=rn-jobs-list) | West Chester, PA |  | Dec 31 |
 | Residential Home Health and Hospice | [Home Health RN $10,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Montgomeryville, Scranton and 2 more, PA |  | Dec 31 |
@@ -552,10 +553,10 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnston, RI |  | Dec 31 |
 | Maxim Healthcare Services | [Little Patients, BIG Impact! Pediatric Evening Nurse / RN/LPN](https://nursingjobs.now/jobs/maxim-healthcare-services/little-patients-big-impact-pediatric-evening-nurse-rn-lpn?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI |  | Dec 22 |
 | UnitedHealth Group | [RN Case Manager - EAST BAY/PAWTUCKET/CENTRAL FALLS](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-east-bay-pawtucket-central-falls?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Warwick, North Providence and 2 more, RI |  | Jan 1 |
-| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnston, RI |  | Dec 31 |
 | Everleap Fertility | [Per Diem Registered Nurse](https://nursingjobs.now/jobs/everleap-fertility/per-diem-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Providence, RI | $45/hr | Dec 31 |
 
 ### South Carolina
@@ -563,16 +564,16 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Orangeburg, Pendleton and 7 more, SC |  | Jan 1 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Irmo, Greenville and 9 more, SC |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Greenville, SC |  | Dec 31 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC | $54,095-$142,576/yr | Dec 29 |
 | MUSC Health | [Registered Nurse II - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-10e-orthopedics?utm_source=github&utm_medium=rn-jobs-list) | Charleston, SC |  | Dec 18 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Rock Hill, Beaufort and 2 more, SC | $2,418-$3,788/wk | Jan 1 |
 
 ### South Dakota
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| Maxim Healthcare Services | [RN Homecare Overnights](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-overnights?utm_source=github&utm_medium=rn-jobs-list) | Reliance, SD |  | Dec 30 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 31 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Same Day Surgery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-same-day-surgery?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 29 |
 | Sanford Health | [RN Traveler - Central Resource Pool Cluster B](https://nursingjobs.now/jobs/sanford-health/rn-traveler-central-resource-pool-cluster-b?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls, SD |  | Dec 21 |
 | Monument Health | [Inpatient RN - Rapid City, SD](https://nursingjobs.now/jobs/monument-health/inpatient-rn-rapid-city-sd?utm_source=github&utm_medium=rn-jobs-list) | Rapid City, SD | $35.00 - $43.75/hour | Oct 1 |
@@ -582,21 +583,21 @@ A few from every state, first the ones whose page takes you straight to the appl
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Maxim Healthcare Services | [1.1 RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Jonesborough, TN | $28-$34/hr | Jan 1 |
 | LifePoint Health | [Registered Nurse (RN) - Medical/Surgical](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Athens, Hartsville and 1 more, TN |  | Dec 31 |
-| Maxim Healthcare Services | [Homecare - RN / 1.1](https://nursingjobs.now/jobs/maxim-healthcare-services/homecare-rn-1-1?utm_source=github&utm_medium=rn-jobs-list) | Erwin, TN | $28 - $34 / per hour | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Jackson, Memphis and 7 more, TN |  | Dec 31 |
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Johnson City, Bristol and 5 more, TN |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager Hospice](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice?utm_source=github&utm_medium=rn-jobs-list) | Elizabethton and Kingsport, TN |  | Dec 31 |
-| Baptist Memorial Health Care | [RN- 3 North- Med Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/rn-3-north-med-surg?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Dec 28 |
-| Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Emergency Department / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-emergency-department-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 14 |
 
 ### Texas
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | DaVita | [Registered Nurse](https://nursingjobs.now/jobs/davita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | League City, Beaumont and 23 more, TX |  | Jan 1 |
+| Maxim Healthcare Services | [RN - Skilled Nursing - Houston, TX](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-skilled-nursing-houston-tx?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX | $35 - $42 / hr | Jan 1 |
 | VitalCaring | [RN, Registered Nurse Home Health](https://nursingjobs.now/jobs/vitalcaring/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Henderson, Tyler and 5 more, TX |  | Dec 31 |
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Round Rock, Arlington and 20 more, TX |  | Dec 31 |
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | San Angelo, Denton and 3 more, TX |  | Dec 31 |
-| Texas Children's | [Registered Nurse (RN) - Outpatient Physical Medicine and Rehabilitation Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-physical-medicine-and-rehabilitation-clinic?utm_source=github&utm_medium=rn-jobs-list) | Conroe, TX |  | Dec 31 |
-| Care Options for Kids | [Pediatric Registered Nurse (RN)](https://nursingjobs.now/jobs/care-options-for-kids/pediatric-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Killeen, Grand Prairie and 23 more, TX |  | Dec 31 |
 
 ### Utah
 
@@ -613,20 +614,20 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | UVM Health | [Registered Nurse - Inpatient Psychiatry](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-psychiatry?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 31 |
+| Rutland Regional Medical Center | [Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/rutland-regional-medical-center/registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Rutland, VT | $37.34-$63.16/hr | Dec 22 |
 | Central Vermont Medical Center | [Registered Nurse - Medical/ Surgical Unit](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-medical-surgical-unit?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 18 |
 | Lamoille Health Partners | [Registered Nurse/LPN](https://nursingjobs.now/jobs/lamoille-health-partners/registered-nurse-lpn?utm_source=github&utm_medium=rn-jobs-list) | Morrisville, VT | $31-$40/hr | Dec 7 |
 | White Glove Placement | [Travel RN - Medical Surgical Jobs in Windsor, VT - Windsor, VT](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-medical-surgical-jobs-in-windsor-vt-windsor-vt?utm_source=github&utm_medium=rn-jobs-list) | Windsor, VT | $2,342-$2,508/wk | Jan 1 |
-| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | White River Junction, VT | $2,424-$4,064/wk | Jan 1 |
 
 ### Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Richmond, Fredericksburg and 4 more, VA |  | Dec 31 |
+| Ballad Health | [Registered Nurse](https://nursingjobs.now/jobs/ballad-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Norton, Marion and 5 more, VA |  | Dec 31 |
 | Maxim Healthcare Services | [RN 1.1 Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare?utm_source=github&utm_medium=rn-jobs-list) | Centreville, VA | $31-$47/hr | Dec 31 |
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Staunton, VA |  | Dec 31 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Richmond, VA | $54,095-$142,576/yr | Dec 29 |
-| Addus HomeCare | [Full Time Home Care Registered Nurse Supervisor](https://nursingjobs.now/jobs/addus-homecare/full-time-home-care-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Abingdon, VA | $60,000 - $65,000/year | Dec 17 |
-| VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Woodbridge and Fairfax, VA |  | Dec 15 |
 
 ### Washington
 
@@ -635,28 +636,28 @@ A few from every state, first the ones whose page takes you straight to the appl
 | Providence | [RN - Cardiac Transplant](https://nursingjobs.now/jobs/providence/rn-cardiac-transplant?utm_source=github&utm_medium=rn-jobs-list) | Spokane, WA | $44.51-$85.7/hr | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Battle Ground, WA |  | Dec 31 |
 | Life Care Centers of America | [RN Registered Nurse](https://nursingjobs.now/jobs/life-care-centers-of-america/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Marysville, Federal Way and 6 more, WA |  | Dec 30 |
-| CVS Health | [Cardiopulmonary Patient Educator - Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Seattle, WA | $60,522-$142,576/yr | Dec 10 |
 | Ro Health | [RN -Registered Nurse - Corrections](https://nursingjobs.now/jobs/ro-health/rn-registered-nurse-corrections?utm_source=github&utm_medium=rn-jobs-list) | Tacoma, Spokane and 9 more, WA | $45-$75/hr | Dec 30 |
+| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Renton and Seattle, WA | $2,424-$4,064/wk | Jan 1 |
 
 ### West Virginia
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Princeton, Morgantown and 1 more, WV |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Harpers Ferry, Huntington and 2 more, WV |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Elkins, WV |  | Dec 31 |
+| UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wheeling, Princeton and 1 more, WV |  | Dec 31 |
 | Sevita | [RN Registered Nurse](https://nursingjobs.now/jobs/sevita/rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Martinsburg and Buckhannon, WV |  | Nov 12 |
 | Marshall Health Network | [Clinical Trials Nurse - Cancer Center (Full Time) - 6018](https://nursingjobs.now/jobs/marshall-health-network/clinical-trials-nurse-cancer-center-full-time-6018?utm_source=github&utm_medium=rn-jobs-list) | Huntington, WV |  | Jan 1 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Morgantown, Charleston and 1 more, WV | $2,418-$3,788/wk | Jan 1 |
 
 ### Wisconsin
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
-| ThedaCare | [RN Clinical Nurse](https://nursingjobs.now/jobs/thedacare/rn-clinical-nurse?utm_source=github&utm_medium=rn-jobs-list) | Fond du Lac, Appleton and 5 more, WI |  | Dec 31 |
 | Mayo Clinic | [Nurse Residency - Medical Surgical/Transitional Care - RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Sparta, WI | $36.78/hr | Dec 30 |
 | Advocate Health | [Registered Nurse (RN) - Medical Surgical](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) | Mount Pleasant and Marinette, WI | $38.2-$57.3/hr | Dec 29 |
 | Sanford Health | [Registered Nurse (RN)- Med Surg/ICU](https://nursingjobs.now/jobs/sanford-health/registered-nurse-rn-med-surg-icu?utm_source=github&utm_medium=rn-jobs-list) | Rice Lake, WI |  | Dec 28 |
 | Maxim Healthcare Services | [1.1 In-Home Nursing (RN)](https://nursingjobs.now/jobs/maxim-healthcare-services/1-1-in-home-nursing-rn?utm_source=github&utm_medium=rn-jobs-list) | Madison, WI | $38-$44/hr | Dec 24 |
+| Hospital Sisters Health System | [Registered Nurse (RN) Critical Care - Cath Lab](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-critical-care-cath-lab?utm_source=github&utm_medium=rn-jobs-list) | Green Bay, WI | $37.50 - $56.50/hour | Dec 16 |
 
 ### Wyoming
 

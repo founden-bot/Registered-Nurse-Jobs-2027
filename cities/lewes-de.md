@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Lewes, DE (2027)"
-description: "11 open registered nurse jobs in Lewes, Delaware, with the pay each posting states. Updated every day."
+description: "9 open registered nurse jobs in Lewes, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Lewes, DE (2027)
 
-**11 open registered nurse jobs in Lewes, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
+**9 open registered nurse jobs in Lewes, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,8 +13,6 @@ description: "11 open registered nurse jobs in Lewes, Delaware, with the pay eac
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| BAYADA Home Health Care | [RN - Pediatric Homecare](https://nursingjobs.now/jobs/bayada/rn-pediatric-homecare?utm_source=github&utm_medium=rn-jobs-list) | $33-$43 per hour | Nov 25 |
-| BAYADA Home Health Care | [RN – Adult Private Duty Nursing](https://nursingjobs.now/jobs/bayada/rn-adult-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | up to $43 HOURLY | Nov 25 |
 | Anders Group | [Travel Operating Room Nurse](https://nursingjobs.now/jobs/anders-group/travel-operating-room-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Malone Healthcare | [Med Surg - RN](https://nursingjobs.now/jobs/malone-healthcare/med-surg-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Malone Healthcare | [OR - RN](https://nursingjobs.now/jobs/malone-healthcare/or-rn?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

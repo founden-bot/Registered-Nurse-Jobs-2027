@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Missouri (2027)"
-description: "3,642 open registered nurse jobs in Missouri, at Mercy, The University of Kansas Health System, Maxim Healthcare Services and others, with the pay each posting states. Updated every day."
+description: "3,642 open registered nurse jobs in Missouri, at Mercy, Maxim Healthcare Services, UnitedHealth Group and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Missouri (2027)
@@ -23,11 +23,11 @@ One schedule from these dates
 
 - [33 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,026/week across 32 distinct rates
 
-By city: [St. Louis](../cities/st-louis-mo.md) (27), [Kansas City](../cities/kansas-city-mo.md) (13), [Liberty](../cities/liberty-mo.md) (10), [Springfield](../cities/springfield-mo.md) (7), [Columbia](../cities/columbia-mo.md) (6), [Festus](../cities/festus-mo.md) (6)
+By city: [St. Louis](../cities/st-louis-mo.md) (28), [Kansas City](../cities/kansas-city-mo.md) (13), [Springfield](../cities/springfield-mo.md) (7), [Columbia](../cities/columbia-mo.md) (6), [Festus](../cities/festus-mo.md) (6)
 
 Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list) (1,637), [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,280), [Springfield, MO](https://nursingjobs.now/occupations/registered-nurse/in/springfield-mo?utm_source=github&utm_medium=rn-jobs-list) (449), [Columbia, MO](https://nursingjobs.now/occupations/registered-nurse/in/columbia-mo?utm_source=github&utm_medium=rn-jobs-list) (358), [Cape Girardeau, MO](https://nursingjobs.now/occupations/registered-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=rn-jobs-list) (155), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (110), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (72), [Jefferson City, MO](https://nursingjobs.now/occupations/registered-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=rn-jobs-list) (67).
 
-**3,642 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 92 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**3,642 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 86 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -40,6 +40,7 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [Clinical Nurse Educator - Mercy South](https://nursingjobs.now/jobs/mercy/clinical-nurse-educator-mercy-south?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Mercy | [Device RN](https://nursingjobs.now/jobs/mercy/device-rn?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
 | Mercy | [Primary Care RN or LPN - Mercy Clinic Sunset, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-sunset-float?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
+| Mercy | [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Mercy | [Registered Nurse - Operating Room - Days](https://nursingjobs.now/jobs/mercy/registered-nurse-operating-room-days?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 30 |
 | Mercy | [Registered Nurse or Graduate Nurse Ortho 3C Full Time Nights](https://nursingjobs.now/jobs/mercy/registered-nurse-or-graduate-nurse-ortho-3c-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
 | Mercy | [RN (Acute Rehab) - part time, nights - Mercy Jefferson](https://nursingjobs.now/jobs/mercy/rn-acute-rehab-part-time-nights-mercy-jefferson?utm_source=github&utm_medium=rn-jobs-list) | Festus, MO |  | Dec 30 |
@@ -53,7 +54,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [RN WEO- Med Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-weo-med-stepdown-ft-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
-| Mercy | [Registered Nurse - Emergency Dept (FT)](https://nursingjobs.now/jobs/mercy/registered-nurse-emergency-dept-ft?utm_source=github&utm_medium=rn-jobs-list) | Cape Girardeau, MO |  | Dec 29 |
 | Mercy | [Registered Nurse (Non-Exempt) (11011N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-11011n?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | Mercy | [Registered Nurse, RN, PT, Day](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pt-day?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | Mercy | [RN 7A part time](https://nursingjobs.now/jobs/mercy/rn-7a-part-time?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 29 |
@@ -69,12 +69,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [Registered Nurse - FT/Days - Med Surg - Mercy Perry](https://nursingjobs.now/jobs/mercy/registered-nurse-ft-days-med-surg-mercy-perry?utm_source=github&utm_medium=rn-jobs-list) | Perryville, MO |  | Dec 23 |
 | UnitedHealth Group | [RN Case Manager - Hospice (Independence, MO)](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-hospice-independence-mo?utm_source=github&utm_medium=rn-jobs-list) | Independence, MO | $84,620 - $95,000/year | Dec 22 |
 | UnitedHealth Group | [Part-Time Registered Nurse Poplar Bluff, MO](https://nursingjobs.now/jobs/unitedhealth-group/part-time-registered-nurse-poplar-bluff-mo?utm_source=github&utm_medium=rn-jobs-list) | Poplar Bluff, MO | $30.83 - $46.25 hourly | Dec 21 |
-| The University of Kansas Health System | [Ambulatory Clinic (RN) - Cardiology](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/ambulatory-clinic-rn-cardiology?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [Perioperative RN - GI Department](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/perioperative-rn-gi-department?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [Registered Nurse (RN) - Cardiac Clinical Decision Unit](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-rn-cardiac-clinical-decision-unit?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [Registered Nurse (RN) - Neuro/Tele](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-rn-neuro-tele?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [Registered Nurse (RN) - Progressive Care Unit](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-rn-progressive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
-| The University of Kansas Health System | [Weekend Program OR Charge Nurse (RN) - Premium Pay](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/weekend-program-or-charge-nurse-rn-premium-pay?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
 | Residential Home Health and Hospice | [Home Health RN $20,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-20-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Independence, MO |  | Dec 18 |
 | UnitedHealth Group | [Afterhours RN-7on/7off](https://nursingjobs.now/jobs/unitedhealth-group/afterhours-rn-7on-7off?utm_source=github&utm_medium=rn-jobs-list) | Bowling Green, MO | $67,104 - $100,656/year | Dec 15 |
 | VITAS Healthcare | [Hospice Admissions RN](https://nursingjobs.now/jobs/vitas-healthcare/hospice-admissions-rn?utm_source=github&utm_medium=rn-jobs-list) | Maryland Heights, MO |  | Dec 14 |

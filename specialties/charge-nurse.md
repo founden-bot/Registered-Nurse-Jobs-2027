@@ -5,7 +5,7 @@ description: "18 open jobs whose title says Charge nurse, with the place and the
 
 # Charge Nurse Jobs (2027)
 
-**18 open jobs whose title names this work, in 8 states. Updated Jan 1, 2027.**
+**18 open jobs whose title names this work, in 7 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -23,7 +23,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Intermountain Health | [Registered Charge Nurse Experienced](https://nursingjobs.now/jobs/intermountain-health/registered-charge-nurse-experienced?utm_source=github&utm_medium=rn-jobs-list) | Park City, UT | $41.20 - $62.17/hour | Dec 22 |
 | Wellstar Health System | [RN Charge Nurse CC KH CH NF](https://nursingjobs.now/jobs/wellstar-health-system/rn-charge-nurse-cc-kh-ch-nf?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 21 |
 | Wellstar Health System | [Registered Nurse Charge Labor & Delivery - Nights](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-charge-labor-delivery-nights?utm_source=github&utm_medium=rn-jobs-list) | Griffin, GA |  | Dec 21 |
-| The University of Kansas Health System | [Weekend Program OR Charge Nurse (RN) - Premium Pay](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/weekend-program-or-charge-nurse-rn-premium-pay?utm_source=github&utm_medium=rn-jobs-list) | Liberty, MO |  | Dec 20 |
 | Wellstar Health System | [Charge Nurse (RN) - Adult OR- WMCG- FT Night](https://nursingjobs.now/jobs/wellstar-health-system/charge-nurse-rn-adult-or-wmcg-ft-night?utm_source=github&utm_medium=rn-jobs-list) | Augusta, GA |  | Dec 20 |
 | Wellstar Health System | [Registered Nurse Charge – Acute Care – ER Transition Unit (FT Days)](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-charge-acute-care-er-transition-unit-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 18 |
 | Wellstar Health System | [Registered Nurse Charge – Acute Care – ER Transition Unit (FT Nights)](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-charge-acute-care-er-transition-unit-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 18 |
@@ -31,5 +30,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Mercy | [Charge RN - Med Tele (5200/5400) Days](https://nursingjobs.now/jobs/mercy/charge-rn-med-tele-5200-5400-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 17 |
 | Intermountain Health | [Charge Nurse NICU](https://nursingjobs.now/jobs/intermountain-health/charge-nurse-nicu?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $41.20 - $62.17/hour | Dec 10 |
 | LifePoint Health | [Charge (RN) Neuro Surgical](https://nursingjobs.now/jobs/lifepoint-health/charge-rn-neuro-surgical?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Nov 23 |
+| Upson Regional Medical Center | [Charge Nurse](https://nursingjobs.now/jobs/upson-regional-medical-center/charge-nurse?utm_source=github&utm_medium=rn-jobs-list) | Thomaston, GA |  | Nov 18 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Days](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |
 | MUSC Health | [Charge Registered Nurse (RN) MUSC Florence Orthopedics/Neurology/Stroke Unit - FT Nights](https://nursingjobs.now/jobs/musc-health/charge-registered-nurse-rn-musc-florence-orthopedics-neurology-stroke-unit-ft-nights?utm_source=github&utm_medium=rn-jobs-list) | Florence, SC |  | Oct 30 |

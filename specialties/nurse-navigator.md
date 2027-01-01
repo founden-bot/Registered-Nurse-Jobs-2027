@@ -1,11 +1,11 @@
 ---
 title: "Nurse Navigator Jobs (2027)"
-description: "5 open jobs whose title says Nurse navigator, with the place and the pay each posting states. Updated every day."
+description: "6 open jobs whose title says Nurse navigator, with the place and the pay each posting states. Updated every day."
 ---
 
 # Nurse Navigator Jobs (2027)
 
-**5 open jobs whose title names this work, in 3 states. Updated Jan 1, 2027.**
+**6 open jobs whose title names this work, in 4 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -19,4 +19,5 @@ Every open job by city area, with pay and employers: [Chicago, IL](https://nursi
 | Providence | [Navigator RN - Full time - Day](https://nursingjobs.now/jobs/providence/navigator-rn-full-time-day?utm_source=github&utm_medium=rn-jobs-list) | Santa Monica, CA | $56.5-$90.33/hr | Dec 23 |
 | Providence | [Oncology Nurse Navigator RN - Breast Cancer Program](https://nursingjobs.now/jobs/providence/oncology-nurse-navigator-rn-breast-cancer-program?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$77.83/hr | Dec 17 |
 | Providence | [Navigator RN - Shared Infusion](https://nursingjobs.now/jobs/providence/navigator-rn-shared-infusion?utm_source=github&utm_medium=rn-jobs-list) | Newberg, OR | $50.14-$77.83/hr | Dec 15 |
+| IU Health | [Clinical Nurse-Navigator](https://nursingjobs.now/jobs/iu-health/clinical-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list) | Bloomington, IN |  | Dec 10 |
 | LifePoint Health | [Registered Nurse - RN - Oncology Nurse Navigator](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-oncology-nurse-navigator?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Oct 12 |

@@ -28,7 +28,7 @@ By city: [Omaha](../cities/omaha-ne.md) (17), [Scottsbluff](../cities/scottsbluf
 
 Every open job by city area, with pay and employers: [Omaha, NE](https://nursingjobs.now/occupations/registered-nurse/in/omaha-ne?utm_source=github&utm_medium=rn-jobs-list) (563), [Lincoln, NE](https://nursingjobs.now/occupations/registered-nurse/in/lincoln-ne?utm_source=github&utm_medium=rn-jobs-list) (113), [Sioux City, IA](https://nursingjobs.now/occupations/registered-nurse/in/sioux-city-ia?utm_source=github&utm_medium=rn-jobs-list) (111), [Grand Island, NE](https://nursingjobs.now/occupations/registered-nurse/in/grand-island-ne?utm_source=github&utm_medium=rn-jobs-list) (42).
 
-**1,048 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $45.00, with $42.58 in the middle. The 56 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nebraska?utm_source=github&utm_medium=rn-jobs-list).
+**1,048 open in Nebraska. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.00 and $45.00, with $42.58 in the middle. The 58 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/nebraska?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -37,6 +37,7 @@ Every open job by city area, with pay and employers: [Omaha, NE](https://nursing
 | Maxim Healthcare Services | [RN 1.1 Homecare - $38/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-38-hour?utm_source=github&utm_medium=rn-jobs-list) | Randolph and Pilger, NE | $38/hr | Dec 22 |
 | Maxim Healthcare Services | [RN 1.1 Homecare - $50/ Hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-1-1-homecare-50-hour?utm_source=github&utm_medium=rn-jobs-list) | Wymore, NE | $50 / hour | Dec 22 |
 | Sanford Health | [RN Case Manager, Hospice - Hastings Office](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-hospice-hastings-office?utm_source=github&utm_medium=rn-jobs-list) | Hastings, NE | $34.75 - $51.00/hour | Dec 22 |
+| Cherry County Hospital and Clinic | [RN-Dialysis Staff Nurse](https://nursingjobs.now/jobs/cherry-county-hospital-and-clinic/rn-dialysis-staff-nurse?utm_source=github&utm_medium=rn-jobs-list) | Valentine, NE |  | Dec 21 |
 | Sanford Health | [RN - Registered Nurse - FT - (Straight Nights)](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-ft-straight-nights?utm_source=github&utm_medium=rn-jobs-list) | Bloomfield and Alma, NE | $32-$48/hr | Dec 18 |
 | Sanford Health | [RN / Registered Nurse - PRN](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-prn?utm_source=github&utm_medium=rn-jobs-list) | Beatrice, Alma and 2 more, NE |  | Dec 18 |
 | Sanford Health | [RN Long Term Care (LTC) - FT Days](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-ft-days?utm_source=github&utm_medium=rn-jobs-list) | Atkinson, Albion and 1 more, NE |  | Dec 17 |
@@ -45,6 +46,7 @@ Every open job by city area, with pay and employers: [Omaha, NE](https://nursing
 | Maxim Healthcare Services | [RN Homecare - $28/hour](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-28-hour?utm_source=github&utm_medium=rn-jobs-list) | Seward, NE | $28/hour | Dec 9 |
 | Sanford Health | [RN Long Term Care (LTC) - PRN](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-prn?utm_source=github&utm_medium=rn-jobs-list) | Atkinson and Superior, NE | $32-$48/hr | Nov 30 |
 | Sanford Health | [RN - Registered Nurse - PT Nights](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-pt-nights?utm_source=github&utm_medium=rn-jobs-list) | Bloomfield, NE | $32.00 - $48.00/hour | Nov 11 |
+| Sidney Regional Medical Center | [Registered Nurse Cardiopulmonary](https://nursingjobs.now/jobs/sidney-regional-medical-center/registered-nurse-cardiopulmonary?utm_source=github&utm_medium=rn-jobs-list) | Sidney, NE |  | Nov 9 |
 | Sanford Health | [RN Long Term Care (LTC) - PT Days](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Albion and Grand Island, NE | $32-$48/hr | Oct 29 |
 | Sanford Health | [RN - Registered Nurse - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-full-time?utm_source=github&utm_medium=rn-jobs-list) | Alma, NE | $35.00 - $48.00/hour | Oct 20 |
 | Sanford Health | [RN Long Term Care (LTC) - PT Nights](https://nursingjobs.now/jobs/sanford-health/rn-long-term-care-ltc-pt-nights?utm_source=github&utm_medium=rn-jobs-list) | Grand Island, NE | $35.00 - $48.00/hour | Oct 14 |

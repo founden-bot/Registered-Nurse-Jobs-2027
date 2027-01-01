@@ -1,11 +1,11 @@
 ---
 title: "Wound Nurse Jobs (2027)"
-description: "6 open jobs whose title says Wound nurse, with the place and the pay each posting states. Updated every day."
+description: "7 open jobs whose title says Wound nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Wound Nurse Jobs (2027)
 
-**6 open jobs whose title names this work, in 7 states. Updated Jan 1, 2027.**
+**7 open jobs whose title names this work, in 8 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -18,6 +18,7 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | LifePoint Health | [Registered Nurse (RN), Outpatient Wound Care](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-outpatient-wound-care?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 31 |
 | OhioHealth | [Staff RN - Wound Care](https://nursingjobs.now/jobs/ohiohealth/staff-rn-wound-care?utm_source=github&utm_medium=rn-jobs-list) | Columbus, OH | $33.03 - $41.28 Per hour | Dec 30 |
 | Wellstar Health System | [Registered Nurse (RN) - Wound Care Clinic](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-wound-care-clinic?utm_source=github&utm_medium=rn-jobs-list) | Roswell, GA |  | Dec 18 |
+| Adventist Health | [RN, Wound Care Specialist, Full Time Day Shift](https://nursingjobs.now/jobs/adventist-health/rn-wound-care-specialist-full-time-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Glendale and Delano, CA | $54.20-$78.87/hr | Dec 9 |
 | Intermountain Health | [Registered Nurse Wound Care](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-wound-care?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $37.45 - $57.29/hour | Dec 4 |
 | Brickyard Healthcare | [Wound Care Nurse (RN or LPN)](https://nursingjobs.now/jobs/brickyard-healthcare/wound-care-nurse-rn-or-lpn?utm_source=github&utm_medium=rn-jobs-list) | Mishawaka, IN |  | Jan 1 |
 | Malone Healthcare | [Wound Care - RN](https://nursingjobs.now/jobs/malone-healthcare/wound-care-rn?utm_source=github&utm_medium=rn-jobs-list) | Greenwich, CT |  | Jan 1 |

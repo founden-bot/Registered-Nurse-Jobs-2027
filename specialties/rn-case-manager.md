@@ -1,11 +1,11 @@
 ---
 title: "RN Case Manager Jobs (2027)"
-description: "52 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "61 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # RN Case Manager Jobs (2027)
 
-**52 open jobs whose title names this work, in 43 states and Washington, DC. Updated Jan 1, 2027.**
+**61 open jobs whose title names this work, in 43 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -27,19 +27,28 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | LifePoint Health | [Case Manager - RN - Registered Nurse](https://nursingjobs.now/jobs/lifepoint-health/case-manager-rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 24 |
 | UnitedHealth Group | [Case manager RN](https://nursingjobs.now/jobs/unitedhealth-group/case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Altamonte Springs, FL |  | Dec 24 |
 | UnitedHealth Group | [RN-Care Coordinator](https://nursingjobs.now/jobs/unitedhealth-group/rn-care-coordinator?utm_source=github&utm_medium=rn-jobs-list) | Little Rock, AR | $38-$42/hour | Dec 23 |
+| Element Care | [SCO RN Case Manager I](https://nursingjobs.now/jobs/element-care/sco-rn-case-manager-i?utm_source=github&utm_medium=rn-jobs-list) | Lynn, MA | $81900-$111000/yr | Dec 22 |
 | Geisinger | [RN - Registered Nurse - Hospital Case Manager](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-hospital-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wilkes-Barre, PA |  | Dec 22 |
+| CVS Health | [Case Manager Registered Nurse - Field in Passaic & Surrounding Counties, NJ](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-field-in-passaic-surrounding-counties-nj?utm_source=github&utm_medium=rn-jobs-list) | Trenton, NJ | $66,575.00 - $142,576.00/year | Dec 21 |
+| CVS Health | [Registered Nurse Case Manager - Field in Essex & surrounding Counties, New Jersey](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-field-in-essex-surrounding-counties-new-jersey?utm_source=github&utm_medium=rn-jobs-list) | Trenton, NJ | $66,575.00 - $142,576.00/year | Dec 21 |
+| CVS Health | [Registered Nurse Case Manager - Field in Essex and Surrounding Counties, NJ](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-field-in-essex-and-surrounding-counties-nj?utm_source=github&utm_medium=rn-jobs-list) | Trenton, NJ | $66,575.00 - $142,576.00/year | Dec 21 |
+| CVS Health | [Registered Nurse Case Manager – Field (Hudson & Surrounding Counties, NJ)](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-field-hudson-surrounding-counties-nj?utm_source=github&utm_medium=rn-jobs-list) | Trenton, NJ | $66,575.00 - $142,576.00/year | Dec 21 |
 | ChristianaCare | [RN Case Manager - Day Shift - Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/rn-case-manager-day-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 21 |
-| ChristianaCare | [RN Case Manager - Weekender Day Shift](https://nursingjobs.now/jobs/christianacare/rn-case-manager-weekender-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $40 per hour | Dec 21 |
 | Providence | [Care Manager RN](https://nursingjobs.now/jobs/providence/care-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Portland, OR | $50.14-$84.50/hr | Dec 21 |
 | Intermountain Health | [RN Care Manager](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager?utm_source=github&utm_medium=rn-jobs-list) | Lafayette and Denver, CO | $41.20 - $62.17/hour | Dec 20 |
+| CVS Health | [\*5K New Hire Bonus!\*Case Manager, Registered Nurse - Field (Lake County, IL)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il?utm_source=github&utm_medium=rn-jobs-list) | Lake Forest, IL | $66,575.00 - $142,576.00/year | Dec 15 |
+| CVS Health | [5K New Hire Bonus! Case Manager, Registered Nurse - Field (Williamson, Jackson, Union Counties)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-williamson-jackson-union-counties?utm_source=github&utm_medium=rn-jobs-list) | Marion, IL | $66,575.00 - $142,576.00/year | Dec 15 |
 | CVS Health | [Registered Nurse Case Manager - Bilingual Spanish](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-bilingual-spanish?utm_source=github&utm_medium=rn-jobs-list) | New York and Bronx, NY | $72,627.00 - $155,538.00/year | Dec 15 |
 | VitalCaring | [Clinical Care Manager - RN](https://nursingjobs.now/jobs/vitalcaring/clinical-care-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Crystal River, Winter Haven and 2 more, FL |  | Dec 15 |
+| CVS Health | [Care Manager Registered Nurse - Field (Cary, NC)](https://nursingjobs.now/jobs/cvs-health/care-manager-registered-nurse-field-cary-nc?utm_source=github&utm_medium=rn-jobs-list) | Raleigh, NC | $54,095.00 - $116,760.00/year | Dec 8 |
 | UnitedHealth Group | [RN Case Manager - Greenwich/Stamford](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-greenwich-stamford?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 8 |
+| Adventist Health | [RN - Lead Care Manager (Full-Time, Day Shift)](https://nursingjobs.now/jobs/adventist-health/rn-lead-care-manager-full-time-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Los Angeles, CA | $62.83-$86.18/hr | Dec 3 |
 | UnitedHealth Group | [RN Case Manager - EAST BAY/PAWTUCKET/CENTRAL FALLS](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-east-bay-pawtucket-central-falls?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - KENT/WASHINGTON COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-kent-washington-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WASHINGTON/SOUTH COUNTIES](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-washington-south-counties?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | UnitedHealth Group | [RN Case Manager - WESTERLY/WASHINGTON COUNTY/SOUTH](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-westerly-washington-county-south?utm_source=github&utm_medium=rn-jobs-list) | Warwick, RI | $38.09 - $57.13 hourly | Dec 1 |
 | Mayo Clinic | [Registered Nurse Case Manager - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-case-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | La Crosse, WI | $39.86-$59.84/hr | Nov 25 |
+| CVS Health | [Case Manager, Registered Nurse - Field (Yale and New Haven)](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-field-yale-and-new-haven?utm_source=github&utm_medium=rn-jobs-list) | New Haven, CT | $66,575.00 - $142,576.00/year | Nov 24 |
 | Providence | [RN Care Manager - Care Management Team](https://nursingjobs.now/jobs/providence/rn-care-manager-care-management-team?utm_source=github&utm_medium=rn-jobs-list) | Medford, OR | $46.74-$72.56/hr | Nov 20 |
 | Advocate Health | [Advance Care at Home RN Case Manager West side -Chicago](https://nursingjobs.now/jobs/advocate-health/advance-care-at-home-rn-case-manager-west-side-chicago?utm_source=github&utm_medium=rn-jobs-list) | Oak Brook, IL | $38.2-$57.3/hr | Nov 19 |
 | CVS Health | [Registered Nurse - Case Manager - Dayton Ohio](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-dayton-ohio?utm_source=github&utm_medium=rn-jobs-list) | Dayton, OH | $60,522.00 - $129,615.00/year | Nov 17 |

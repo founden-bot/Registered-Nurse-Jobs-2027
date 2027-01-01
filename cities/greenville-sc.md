@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Greenville, SC (2027)"
-description: "5 open registered nurse jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
+description: "6 open registered nurse jobs in Greenville, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Greenville, SC (2027)
 
-**5 open registered nurse jobs in Greenville, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 367 registered nurse jobs in the Greenville, SC area](https://nursingjobs.now/occupations/registered-nurse/in/greenville-sc?utm_source=github&utm_medium=rn-jobs-list).
+**6 open registered nurse jobs in Greenville, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 367 registered nurse jobs in the Greenville, SC area](https://nursingjobs.now/occupations/registered-nurse/in/greenville-sc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "5 open registered nurse jobs in Greenville, South Carolina, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | UnitedHealth Group | [RN Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/rn-registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | $32.65-$57.13/hr | Dec 20 |
 | Gifted Healthcare | [Travel Emergency Room Registered Nurse (RN) job in Greenville, SC - Greenville, SC](https://nursingjobs.now/jobs/gifted-healthcare/travel-emergency-room-registered-nurse-rn-job-in-greenville-sc-greenville-sc?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

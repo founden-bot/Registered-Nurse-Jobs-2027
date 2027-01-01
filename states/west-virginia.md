@@ -16,29 +16,28 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WV&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 28 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WV&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 16 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WV&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 14 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=WV&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 11 contracts
 
 One schedule from these dates
 
 - [14 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=WV&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,278/week across 14 distinct rates
 
-By city: [Charleston](../cities/charleston-wv.md) (17), [Morgantown](../cities/morgantown-wv.md) (13), [Parkersburg](../cities/parkersburg-wv.md) (8)
+By city: [Charleston](../cities/charleston-wv.md) (16), [Morgantown](../cities/morgantown-wv.md) (14), [Parkersburg](../cities/parkersburg-wv.md) (8)
 
 Every open job by city area, with pay and employers: [Washington, DC](https://nursingjobs.now/occupations/registered-nurse/in/washington-dc?utm_source=github&utm_medium=rn-jobs-list) (1,684), [Morgantown, WV](https://nursingjobs.now/occupations/registered-nurse/in/morgantown-wv?utm_source=github&utm_medium=rn-jobs-list) (308), [Charleston, WV](https://nursingjobs.now/occupations/registered-nurse/in/charleston-wv?utm_source=github&utm_medium=rn-jobs-list) (187), [Winchester, VA](https://nursingjobs.now/occupations/registered-nurse/in/winchester-va?utm_source=github&utm_medium=rn-jobs-list) (166), [Hagerstown, MD](https://nursingjobs.now/occupations/registered-nurse/in/hagerstown-md?utm_source=github&utm_medium=rn-jobs-list) (160), [Parkersburg, WV](https://nursingjobs.now/occupations/registered-nurse/in/parkersburg-wv?utm_source=github&utm_medium=rn-jobs-list) (158), [Huntington, WV](https://nursingjobs.now/occupations/registered-nurse/in/huntington-wv?utm_source=github&utm_medium=rn-jobs-list) (157), [Wheeling, WV](https://nursingjobs.now/occupations/registered-nurse/in/wheeling-wv?utm_source=github&utm_medium=rn-jobs-list) (130), [Weirton, WV](https://nursingjobs.now/occupations/registered-nurse/in/weirton-wv?utm_source=github&utm_medium=rn-jobs-list) (107), [Beckley, WV](https://nursingjobs.now/occupations/registered-nurse/in/beckley-wv?utm_source=github&utm_medium=rn-jobs-list) (79).
 
-**1,450 open in West Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.44 and $63.09, with $44.21 in the middle. The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/west-virginia?utm_source=github&utm_medium=rn-jobs-list).
+**1,450 open in West Virginia. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $41.44 and $63.09, with $44.21 in the middle. The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/west-virginia?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Princeton, Morgantown and 1 more, WV |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Harpers Ferry, Huntington and 2 more, WV |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse / RN](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Elkins, WV |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Wheeling, Princeton and 1 more, WV |  | Dec 31 |
 | Maxim Healthcare Services | [PRN RN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-rn?utm_source=github&utm_medium=rn-jobs-list) | Morgantown and Beckley, WV | $28-$33/hr | Dec 29 |
 | Maxim Healthcare Services | [RN - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Bluefield, WV | $30-$54/hr | Dec 29 |
 | Maxim Healthcare Services | [RN - Private Duty Skilled Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-skilled-nursing?utm_source=github&utm_medium=rn-jobs-list) | Birch River, WV | $28-$32/hr | Dec 29 |
 | UnitedHealth Group | [Weekday Oncall RN - Petersburg, WV - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekday-oncall-rn-petersburg-wv-full-time?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, WV | $79,000 - $87,000/year | Dec 29 |
-| UnitedHealth Group | [Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Buckhannon and Charleston, WV | $30.83-$59.85/hr | Dec 28 |
 | UnitedHealth Group | [Weekend Oncall RN - Petersburg, WV - Full Time](https://nursingjobs.now/jobs/unitedhealth-group/weekend-oncall-rn-petersburg-wv-full-time?utm_source=github&utm_medium=rn-jobs-list) | Petersburg, WV | $79,000 - $87,000/year | Dec 23 |
 | Maxim Healthcare Services | [RN Private Duty Nursing](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-nursing?utm_source=github&utm_medium=rn-jobs-list) | Beckley, Parkersburg and 3 more, WV | $27-$45/hr | Dec 21 |
 | Maxim Healthcare Services | [RN - Part Time - Private Duty](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-part-time-private-duty?utm_source=github&utm_medium=rn-jobs-list) | Ripley, WV | $28 - $32/hr | Dec 17 |

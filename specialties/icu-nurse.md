@@ -1,11 +1,11 @@
 ---
 title: "ICU Nurse Jobs (2027)"
-description: "126 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
+description: "129 open jobs whose title says ICU nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ICU Nurse Jobs (2027)
 
-**126 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
+**129 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -43,20 +43,21 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Wellstar Health System | [CVICU RN](https://nursingjobs.now/jobs/wellstar-health-system/cvicu-rn?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 21 |
 | Wellstar Health System | [Registered Nurse (RN) Critical Care (Columbia County) PT Days](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-critical-care-columbia-county-pt-days?utm_source=github&utm_medium=rn-jobs-list) | Grovetown, GA |  | Dec 21 |
 | Wellstar Health System | [RN ICU - Nights - Extended Assignment Team](https://nursingjobs.now/jobs/wellstar-health-system/rn-icu-nights-extended-assignment-team?utm_source=github&utm_medium=rn-jobs-list) | Marietta, GA |  | Dec 20 |
-| ChristianaCare | [Registered Nurse (RN) / Neuro Critical Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-neuro-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 18 |
+| Endeavor Health | [Clinical Nurse Coordinator - ICU - Nights](https://nursingjobs.now/jobs/endeavor-health/clinical-nurse-coordinator-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $45.21 - $70.08/hour | Dec 18 |
 | Methodist Health System (Dallas) | [Registered Nurse - FT - Nights - Critical Care - Float Pool](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-ft-nights-critical-care-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 18 |
 | Providence | [RN - ICU - FT Night Shift](https://nursingjobs.now/jobs/providence/rn-icu-ft-night-shift?utm_source=github&utm_medium=rn-jobs-list) | Burbank and Eureka, CA | $56.25-$95/hr | Dec 18 |
 | Methodist Health System (Dallas) | [Registered Nurse - Intensive Care Unit - PRN Nights](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-intensive-care-unit-prn-nights?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 17 |
 | Mercy | [Registered Nurse - Critical Care Float Pool (Nights)](https://nursingjobs.now/jobs/mercy/registered-nurse-critical-care-float-pool-nights?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 16 |
 | Mercy | [Registered Nurse - Intensive Care Unit](https://nursingjobs.now/jobs/mercy/registered-nurse-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 16 |
-| Rochester Regional Health | [Registered Nurse - Cardiac ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiac-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.75-$54.58/hr | Dec 16 |
+| Methodist Health System (Dallas) | [Registered Nurse - Cardiovascular Intensive Care - PRN](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-cardiovascular-intensive-care-prn?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 16 |
 | Mercy | [Registered Nurse - Surgical ICU 7P](https://nursingjobs.now/jobs/mercy/registered-nurse-surgical-icu-7p?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 15 |
 | Central Vermont Medical Center | [Registered Nurse - ICU](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 14 |
 | Advocate Health | [Registered Nurse (RN): Dickson Cardiac ICU (CMC Tower Expansion)](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-dickson-cardiac-icu-cmc-tower-expansion?utm_source=github&utm_medium=rn-jobs-list) | Charlotte, NC | $38.2-$57.3/hr | Dec 9 |
+| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
+| ChristianaCare | [Registered Nurse (RN) / Cardiovascular Critical Care - Night Shift $20K Sign-on Bonus!](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-cardiovascular-critical-care-night-shift-20k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 9 |
 | Cone Health | [Registered Nurse (RN) ICU](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Greensboro and Burlington, NC |  | Dec 9 |
 | Intermountain Health | [Registered Nurse ICU Day $20,000 Sign-on Bonus](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-icu-day-20-000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Lafayette, CO | $37.45 - $57.29/hour | Dec 9 |
 | LifePoint Health | [Registered Nurse (RN) Cardiovascular Intensive Care Unit (CVICU)](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-cardiovascular-intensive-care-unit-cvicu?utm_source=github&utm_medium=rn-jobs-list) | Hickory, NC |  | Dec 9 |
-| Rochester Regional Health | [Registered Nurse - Cardiothoracic ICU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-cardiothoracic-icu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $40.94 - $54.58/hour | Dec 9 |
 | Providence | [RN - ICU](https://nursingjobs.now/jobs/providence/rn-icu?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $36.08-$84.68/hr | Dec 7 |
 | UVM Health | [Registered Nurse - Inpatient Medical Intensive Care Unit](https://nursingjobs.now/jobs/uvm-health/registered-nurse-inpatient-medical-intensive-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 7 |
 | Cone Health | [Registered Nurse (RN) ICU Days](https://nursingjobs.now/jobs/cone-health/registered-nurse-rn-icu-days?utm_source=github&utm_medium=rn-jobs-list) | Burlington, NC |  | Dec 3 |
@@ -77,6 +78,8 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / ICU - Pediatrics / Multiple Locations](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-icu-pediatrics-multiple-locations?utm_source=github&utm_medium=rn-jobs-list) | Memphis, TN |  | Nov 11 |
 | Endeavor Health | [RN - ICU Transition Program (PCCU) - Nights](https://nursingjobs.now/jobs/endeavor-health/rn-icu-transition-program-pccu-nights?utm_source=github&utm_medium=rn-jobs-list) | Elmhurst, IL | $37.25 - $57.74/hour | Nov 9 |
 | Advocate Health | [Registered Nurse - ICU Resource Team](https://nursingjobs.now/jobs/advocate-health/registered-nurse-icu-resource-team?utm_source=github&utm_medium=rn-jobs-list) | Rome, GA | $38.2-$57.3/hr | Aug 19 |
+| Adventist Health | [RN II Medical ICU, Night Shift, Full Time](https://nursingjobs.now/jobs/adventist-health/rn-ii-medical-icu-night-shift-full-time?utm_source=github&utm_medium=rn-jobs-list) | Fort Bragg, CA | $53.61-$80.34/hr | Jul 17 |
+| Adventist Health | [RN, Nurse Lead - ICU, Full-Time, Day Shift](https://nursingjobs.now/jobs/adventist-health/rn-nurse-lead-icu-full-time-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Montebello, CA | $59.23-$81.24/hr | Mar 19 |
 | ARMStaffing | [Travel RN CVICU - Vicksburg, MS - $1889 Est. Wkly - Vicksburg, MS](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-vicksburg-ms-1889-est-wkly-vicksburg-ms?utm_source=github&utm_medium=rn-jobs-list) | Vicksburg, MS | $1889.8/wk | Jan 1 |
 | American Traveler | [Travel RN - ICU - Somerset, KY](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-somerset-ky?utm_source=github&utm_medium=rn-jobs-list) | Somerset, KY | $1,951-$2,023/wk | Jan 1 |
 | Anders Group | [Travel ICU Nurse](https://nursingjobs.now/jobs/anders-group/travel-icu-nurse?utm_source=github&utm_medium=rn-jobs-list) | Gadsden, AL |  | Jan 1 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Dothan, AL (2027)"
-description: "12 open registered nurse jobs in Dothan, Alabama, with the pay each posting states. Updated every day."
+description: "13 open registered nurse jobs in Dothan, Alabama, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Dothan, AL (2027)
 
-**12 open registered nurse jobs in Dothan, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 100 registered nurse jobs in the Dothan, AL area](https://nursingjobs.now/occupations/registered-nurse/in/dothan-al?utm_source=github&utm_medium=rn-jobs-list).
+**13 open registered nurse jobs in Dothan, AL, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 100 registered nurse jobs in the Dothan, AL area](https://nursingjobs.now/occupations/registered-nurse/in/dothan-al?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "12 open registered nurse jobs in Dothan, Alabama, with the pay eac
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Coast Medical Service | [RN: Medical-Surgical](https://nursingjobs.now/jobs/coast-medical-service/rn-medical-surgical?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Concentric Healthcare Solutions | [Registered Nurse - ICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-icu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Convergence Medical Staffing | [Travel RN - Emergency Room](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

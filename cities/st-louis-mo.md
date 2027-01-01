@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in St. Louis, MO (2027)"
-description: "27 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
+description: "28 open registered nurse jobs in St. Louis, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in St. Louis, MO (2027)
 
-**27 open registered nurse jobs in St. Louis, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,637 registered nurse jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list).
+**28 open registered nurse jobs in St. Louis, MO, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 1,637 registered nurse jobs in the St. Louis, MO area](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -20,6 +20,7 @@ description: "27 open registered nurse jobs in St. Louis, Missouri, with the pay
 | Mercy | [RN - Center for Performance Medicine Part-time](https://nursingjobs.now/jobs/mercy/rn-center-for-performance-medicine-part-time?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Mercy | [RN WEO- Med Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-weo-med-stepdown-ft-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Mercy | [RN- Neuro Stepdown- PT Days](https://nursingjobs.now/jobs/mercy/rn-neuro-stepdown-pt-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
+| Mercy | [Registered Nurse - Non-Invasive Cardiology Diagnostic Testing](https://nursingjobs.now/jobs/mercy/registered-nurse-non-invasive-cardiology-diagnostic-testing?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [RN - Cardiovascular OR Full Time Days $10,000 SOB](https://nursingjobs.now/jobs/mercy/rn-cardiovascular-or-full-time-days-10-000-sob?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

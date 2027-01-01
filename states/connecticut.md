@@ -24,11 +24,11 @@ One schedule from these dates
 
 - [6 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=CT&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,340/week across 6 distinct rates
 
-By city: [Bridgeport](../cities/bridgeport-ct.md) (10), [Farmington](../cities/farmington-ct.md) (8), [Waterbury](../cities/waterbury-ct.md) (7), [Manchester](../cities/manchester-ct.md) (6), [New Haven](../cities/new-haven-ct.md) (6)
+By city: [Bridgeport](../cities/bridgeport-ct.md) (10), [Farmington](../cities/farmington-ct.md) (8), [New Haven](../cities/new-haven-ct.md) (7), [Waterbury](../cities/waterbury-ct.md) (7), [Manchester](../cities/manchester-ct.md) (6)
 
 Every open job by city area, with pay and employers: [Hartford, CT](https://nursingjobs.now/occupations/registered-nurse/in/hartford-ct?utm_source=github&utm_medium=rn-jobs-list) (621), [New Haven, CT](https://nursingjobs.now/occupations/registered-nurse/in/new-haven-ct?utm_source=github&utm_medium=rn-jobs-list) (320), [Bridgeport, CT](https://nursingjobs.now/occupations/registered-nurse/in/bridgeport-ct?utm_source=github&utm_medium=rn-jobs-list) (309), [Norwich, CT](https://nursingjobs.now/occupations/registered-nurse/in/norwich-ct?utm_source=github&utm_medium=rn-jobs-list) (174), [Waterbury, CT](https://nursingjobs.now/occupations/registered-nurse/in/waterbury-ct?utm_source=github&utm_medium=rn-jobs-list) (119).
 
-**1,408 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.50 and $53.00, with $49.50 in the middle. The 46 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/connecticut?utm_source=github&utm_medium=rn-jobs-list).
+**1,408 open in Connecticut. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $46.50 and $53.00, with $49.50 in the middle. The 47 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/connecticut?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -38,6 +38,7 @@ Every open job by city area, with pay and employers: [Hartford, CT](https://nurs
 | Hartford HealthCare | [Registered Nurse (RN)- OR General Surgery](https://nursingjobs.now/jobs/hartford-healthcare/registered-nurse-rn-or-general-surgery?utm_source=github&utm_medium=rn-jobs-list) | Bridgeport, Manchester and 3 more, CT |  | Dec 17 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Norwalk, Waterbury and 3 more, CT |  | Dec 15 |
 | UnitedHealth Group | [RN Case Manager - Greenwich/Stamford](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-greenwich-stamford?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 8 |
+| CVS Health | [Case Manager, Registered Nurse - Field (Yale and New Haven)](https://nursingjobs.now/jobs/cvs-health/case-manager-registered-nurse-field-yale-and-new-haven?utm_source=github&utm_medium=rn-jobs-list) | New Haven, CT | $66,575.00 - $142,576.00/year | Nov 24 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Farmington and New London, CT | $2,424-$4,064/wk | Jan 1 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=rn-jobs-list) | Danbury, Bridgeport and 4 more, CT | $2,418-$3,788/wk | Jan 1 |
 | TotalMed | [Travel RN - Electrophysiology Lab](https://nursingjobs.now/jobs/totalmed/travel-rn-electrophysiology-lab?utm_source=github&utm_medium=rn-jobs-list) | New Britain, Bridgeport and 1 more, CT | $2,470-$3,456/wk | Jan 1 |

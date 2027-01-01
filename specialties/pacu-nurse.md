@@ -5,7 +5,7 @@ description: "28 open jobs whose title says PACU nurse, with the place and the p
 
 # PACU Nurse Jobs (2027)
 
-**28 open jobs whose title names this work, in 22 states. Updated Jan 1, 2027.**
+**28 open jobs whose title names this work, in 21 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -23,9 +23,7 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Methodist Health System (Dallas) | [Registered Nurse - PACU - PRN Tier 2](https://nursingjobs.now/jobs/methodist-health-system-dallas/registered-nurse-pacu-prn-tier-2?utm_source=github&utm_medium=rn-jobs-list) | Dallas, TX |  | Dec 28 |
 | UVM Health | [Registered Nurse - Perianesthesia - Pre-Op](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pre-op?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | LifePoint Health | [Registered Nurse(RN)PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Fort Mohave and Sierra Vista, AZ |  | Dec 22 |
-| The University of Kansas Health System | [Registered Nurse - Pre Op/PACU](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Great Bend, KS |  | Dec 20 |
 | Wellstar Health System | [Registered Nurse (RN) - PACU Augusta- FT](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-rn-pacu-augusta-ft?utm_source=github&utm_medium=rn-jobs-list) | Augusta, GA |  | Dec 18 |
-| Rochester Regional Health | [Registered Nurse - PACU - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/registered-nurse-pacu-rochester-ny?utm_source=github&utm_medium=rn-jobs-list) | Rochester, NY | $39.83 - $53.47/hour | Dec 17 |
 | Texas Children's | [Registered Nurse (RN) - PACU](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 6 |
 | Central Vermont Medical Center | [Registered Nurse - Pre-op/PACU](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-pre-op-pacu?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $38.07 - $58.79/hour | Dec 3 |
 | Intermountain Health | [Registered Nurse Post Anesthesia](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-post-anesthesia?utm_source=github&utm_medium=rn-jobs-list) | Billings, MT | $38.37 - $57.29/hour | Dec 3 |
@@ -33,7 +31,9 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Providence | [RN - Post Anesthesia Care Unit](https://nursingjobs.now/jobs/providence/rn-post-anesthesia-care-unit?utm_source=github&utm_medium=rn-jobs-list) | Anchorage, AK | $44.16-$77.58/hr | Nov 30 |
 | LifePoint Health | [Registered Nurse (RN) - Clinic ASU/PACU](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-clinic-asu-pacu?utm_source=github&utm_medium=rn-jobs-list) | Johnstown, PA |  | Nov 25 |
 | Mayo Clinic | [Registered Nurse - Pre/Post/Short Stay - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pre-post-short-stay-rn?utm_source=github&utm_medium=rn-jobs-list) | Eau Claire, WI | $36.28/hr | Nov 11 |
+| Ascend Vision Partners | [PACU/Pre-Op RN or LPN - PRN](https://nursingjobs.now/jobs/ascend-vision-partners/pacu-pre-op-rn-or-lpn-prn?utm_source=github&utm_medium=rn-jobs-list) | Orlando, FL |  | Sep 24 |
 | UVM Health | [Registered Nurse - Perianesthesia - PACU](https://nursingjobs.now/jobs/uvm-health/registered-nurse-perianesthesia-pacu?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $39.42 - $64.62/hour | Sep 16 |
+| Morgan Medical Center | [PACU RN Full Time Days](https://nursingjobs.now/jobs/morgan-medical-center/pacu-rn-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Madison, GA |  | Jun 12 |
 | Anders Group | [Travel PACU Nurse](https://nursingjobs.now/jobs/anders-group/travel-pacu-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dakota Dunes, SD |  | Jan 1 |
 | Converdia Health Staffing | [Travel RN - PACU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Mishawaka, IN | $1,564-$2,749/wk | Jan 1 |
 | Convergence Medical Staffing | [RN - PACU](https://nursingjobs.now/jobs/convergence-medical-staffing/rn-pacu?utm_source=github&utm_medium=rn-jobs-list) | Columbia, SC |  | Jan 1 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Morgantown, WV (2027)"
-description: "13 open registered nurse jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
+description: "14 open registered nurse jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Morgantown, WV (2027)
 
-**13 open registered nurse jobs in Morgantown, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 308 registered nurse jobs in the Morgantown, WV area](https://nursingjobs.now/occupations/registered-nurse/in/morgantown-wv?utm_source=github&utm_medium=rn-jobs-list).
+**14 open registered nurse jobs in Morgantown, WV, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 308 registered nurse jobs in the Morgantown, WV area](https://nursingjobs.now/occupations/registered-nurse/in/morgantown-wv?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "13 open registered nurse jobs in Morgantown, West Virginia, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Maxim Healthcare Services | [PRN RN](https://nursingjobs.now/jobs/maxim-healthcare-services/prn-rn?utm_source=github&utm_medium=rn-jobs-list) | $28-$33/hr | Dec 29 |
 | Maxim Healthcare Services | [RN - Private Duty - Part Time](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-private-duty-part-time?utm_source=github&utm_medium=rn-jobs-list) | $28-$32/hr | Dec 17 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=rn-jobs-list) | $1,641-$3,447/wk | Jan 1 |

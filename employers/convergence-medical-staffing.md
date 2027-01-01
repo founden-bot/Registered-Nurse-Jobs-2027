@@ -31,5 +31,5 @@ description: "Open registered nurse jobs at Convergence Medical Staffing, with t
 | [Travel RN - Med Surg/Ortho](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-med-surg-ortho?utm_source=github&utm_medium=rn-jobs-list) | Bowling Green, KY | $1,681-$2,311/wk | Jan 1 |
 | [Travel RN - Med Surg/Telemetry](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-med-surg-telemetry?utm_source=github&utm_medium=rn-jobs-list) | Caldwell, ID | $1,585-$3,130/wk | Jan 1 |
 | [Travel RN - Operating Room](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-operating-room?utm_source=github&utm_medium=rn-jobs-list) | Plattsburgh and Buffalo, NY | $1,768-$3,154/wk | Jan 1 |
-| [Travel RN - PCU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-pcu?utm_source=github&utm_medium=rn-jobs-list) | Salt Lake City, UT | $1,570-$2,779/wk | Jan 1 |
+| [Travel RN - PCU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-pcu?utm_source=github&utm_medium=rn-jobs-list) | Darby, PA | $1,570-$2,779/wk | Jan 1 |
 | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-pediatrics?utm_source=github&utm_medium=rn-jobs-list) | Bethel, AK | $1,593-$3,199/wk | Jan 1 |

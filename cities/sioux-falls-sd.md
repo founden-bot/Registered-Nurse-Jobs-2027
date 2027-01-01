@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Sioux Falls, SD (2027)"
-description: "40 open registered nurse jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
+description: "42 open registered nurse jobs in Sioux Falls, South Dakota, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Sioux Falls, SD (2027)
 
-**40 open registered nurse jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 323 registered nurse jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list).
+**42 open registered nurse jobs in Sioux Falls, SD, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 323 registered nurse jobs in the Sioux Falls, SD area](https://nursingjobs.now/occupations/registered-nurse/in/sioux-falls-sd?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,6 +13,7 @@ description: "40 open registered nurse jobs in Sioux Falls, South Dakota, with t
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
+| Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Same Day Surgery](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-same-day-surgery?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Avera Health | [Registered Nurse (RN) / Transplant Coordinator](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-transplant-coordinator?utm_source=github&utm_medium=rn-jobs-list) | $35.00 - $52.50/hour | Dec 29 |
 | Avera Health | [Registered Nurse (RN) Case Manager / Avera Health Plans Medical Management](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-case-manager-avera-health-plans-medical-management?utm_source=github&utm_medium=rn-jobs-list) | $31.50 - $47.25/hour | Dec 28 |
@@ -39,6 +40,7 @@ description: "40 open registered nurse jobs in Sioux Falls, South Dakota, with t
 | Avera Health | [Registered Nurse (RN) or Licensed Practical Nurse (LPN) / Neurosurgery Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-or-licensed-practical-nurse-lpn-neurosurgery-clinic?utm_source=github&utm_medium=rn-jobs-list) | $22.50 - $44.25/hour | Dec 3 |
 | Avera Health | [Registered Nurse (RN) / Pediatric Pulmonology Clinic](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-pediatric-pulmonology-clinic?utm_source=github&utm_medium=rn-jobs-list) | $29.50 - $44.25/hour | Dec 2 |
 | Sanford Health | [RN - Registered Nurse - Cardiac Cath Lab - Full Time](https://nursingjobs.now/jobs/sanford-health/rn-registered-nurse-cardiac-cath-lab-full-time?utm_source=github&utm_medium=rn-jobs-list) | $32.00 - $48.00/hour | Dec 2 |
+| Avera Health | [Registered Nurse (RN) Patient Care Coordinator / Avera at Home Hospice and Home Health](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-patient-care-coordinator-avera-at-home-hospice-and-home-health?utm_source=github&utm_medium=rn-jobs-list) | $33.00 - $49.50/hour | Dec 1 |
 | Sanford Health | [RN - Full Time Evenings - Luther Manor](https://nursingjobs.now/jobs/sanford-health/rn-full-time-evenings-luther-manor?utm_source=github&utm_medium=rn-jobs-list) | $34.00 - $48.00/hour | Nov 19 |
 | Sanford Health | [RN Traveler - Cardiovascular OR](https://nursingjobs.now/jobs/sanford-health/rn-traveler-cardiovascular-or?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 12 |
 | Sanford Health | [RN Traveler- Medical Cardiopulmonary/Pulmonary Acute](https://nursingjobs.now/jobs/sanford-health/rn-traveler-medical-cardiopulmonary-pulmonary-acute?utm_source=github&utm_medium=rn-jobs-list) |  | Nov 5 |

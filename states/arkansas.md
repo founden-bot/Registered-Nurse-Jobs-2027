@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in Arkansas (2027)"
-description: "1,054 open registered nurse jobs in Arkansas, at Mercy, UnitedHealth Group, Concentric Healthcare Solutions and others, with the pay each posting states. Updated every day."
+description: "1,054 open registered nurse jobs in Arkansas, at Mercy, Concentric Healthcare Solutions, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Arkansas (2027)
@@ -16,7 +16,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
 - [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AR&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 12 contracts
-- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AR&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 19 contracts
+- [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AR&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 18 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AR&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 8 contracts
 
 One schedule from these dates
@@ -27,7 +27,7 @@ By city: [Fort Smith](../cities/fort-smith-ar.md) (25), [Little Rock](../cities/
 
 Every open job by city area, with pay and employers: [Memphis, TN](https://nursingjobs.now/occupations/registered-nurse/in/memphis-tn?utm_source=github&utm_medium=rn-jobs-list) (607), [Little Rock, AR](https://nursingjobs.now/occupations/registered-nurse/in/little-rock-ar?utm_source=github&utm_medium=rn-jobs-list) (324), [Fayetteville, AR](https://nursingjobs.now/occupations/registered-nurse/in/fayetteville-ar?utm_source=github&utm_medium=rn-jobs-list) (151), [Fort Smith, AR](https://nursingjobs.now/occupations/registered-nurse/in/fort-smith-ar?utm_source=github&utm_medium=rn-jobs-list) (130), [Jonesboro, AR](https://nursingjobs.now/occupations/registered-nurse/in/jonesboro-ar?utm_source=github&utm_medium=rn-jobs-list) (80), [Hot Springs, AR](https://nursingjobs.now/occupations/registered-nurse/in/hot-springs-ar?utm_source=github&utm_medium=rn-jobs-list) (61), [Texarkana, TX](https://nursingjobs.now/occupations/registered-nurse/in/texarkana-tx?utm_source=github&utm_medium=rn-jobs-list) (42).
 
-**1,054 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.02 and $45.40, with $39.85 in the middle. The 75 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
+**1,054 open in Arkansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $38.02 and $45.40, with $39.85 in the middle. The 74 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arkansas?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,7 +43,6 @@ Every open job by city area, with pay and employers: [Memphis, TN](https://nursi
 | Mercy | [RN- Med 3 (Days)](https://nursingjobs.now/jobs/mercy/rn-med-3-days?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [RN - Med 3 (Nights)](https://nursingjobs.now/jobs/mercy/rn-med-3-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
 | Mercy | [RN - Med 3 Stepdown (3400/3500) Nights](https://nursingjobs.now/jobs/mercy/rn-med-3-stepdown-3400-3500-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 31 |
-| UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Heber Springs, AR |  | Dec 31 |
 | Mercy | [Charge Nurse RN - Medical Telemetry 5100 (Nights)](https://nursingjobs.now/jobs/mercy/charge-nurse-rn-medical-telemetry-5100-nights?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 30 |
 | Mercy | [RN - Dialysis](https://nursingjobs.now/jobs/mercy/rn-dialysis?utm_source=github&utm_medium=rn-jobs-list) | Fort Smith, AR |  | Dec 30 |
 | Mercy | [Registered Nurse - ICU (PRN)](https://nursingjobs.now/jobs/mercy/registered-nurse-icu-prn?utm_source=github&utm_medium=rn-jobs-list) | Rogers, AR |  | Dec 29 |
