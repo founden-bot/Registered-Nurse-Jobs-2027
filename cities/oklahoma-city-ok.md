@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Oklahoma City, OK (2027)"
-description: "27 open registered nurse jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
+description: "26 open registered nurse jobs in Oklahoma City, Oklahoma, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Oklahoma City, OK (2027)
 
-**27 open registered nurse jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 663 registered nurse jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list).
+**26 open registered nurse jobs in Oklahoma City, OK, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 663 registered nurse jobs in the Oklahoma City, OK area](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -16,7 +16,6 @@ description: "27 open registered nurse jobs in Oklahoma City, Oklahoma, with the
 | Mercy | [Nurse Resident – ICU Step Down / Nights](https://nursingjobs.now/jobs/mercy/nurse-resident-icu-step-down-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Mercy | [RN - ED / 1p-1a](https://nursingjobs.now/jobs/mercy/rn-ed-1p-1a?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
 | Mercy | [RN - ED / Days](https://nursingjobs.now/jobs/mercy/rn-ed-days?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 30 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [RN - Labor & Birth / Nights](https://nursingjobs.now/jobs/mercy/rn-labor-birth-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |
 | Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 29 |

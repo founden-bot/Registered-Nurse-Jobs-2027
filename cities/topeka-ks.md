@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Topeka, KS (2027)"
-description: "11 open registered nurse jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
+description: "10 open registered nurse jobs in Topeka, Kansas, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Topeka, KS (2027)
 
-**11 open registered nurse jobs in Topeka, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 211 registered nurse jobs in the Topeka, KS area](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list).
+**10 open registered nurse jobs in Topeka, KS, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 211 registered nurse jobs in the Topeka, KS area](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,7 +14,6 @@ description: "11 open registered nurse jobs in Topeka, Kansas, with the pay each
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | Converdia Health Staffing | [Travel RN - Acute Care](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-acute-care?utm_source=github&utm_medium=rn-jobs-list) | $1,104-$2,853/wk | Jan 1 |
 | Convergence Medical Staffing | [Travel RN - ICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-icu?utm_source=github&utm_medium=rn-jobs-list) | $1,699-$2,968/wk | Jan 1 |
 | Health Advocates Network | [RN - Behavioral Health](https://nursingjobs.now/jobs/health-advocates-network/rn-behavioral-health?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

@@ -17,7 +17,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/augusta-ga.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/aurora-co.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/austell-ga.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/austin-tx.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/bakersfield-ca.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/baltimore-md.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/bay-city-mi.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/bemidji-mn.html
@@ -139,7 +138,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lewiston-id.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lewiston-me.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lexington-ky.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lima-oh.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lisle-il.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/little-rock-ar.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/lodi-ca.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/los-angeles-ca.html
@@ -263,7 +261,6 @@ https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/windsor-vt.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/winston-salem-nc.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/worcester-ma.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/cities/zanesville-oh.html
-https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/addus-homecare.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/advantis-medical.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/adventist-health.html
 https://founden-bot.github.io/Registered-Nurse-Jobs-2027/employers/advocate-health.html

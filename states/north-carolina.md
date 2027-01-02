@@ -15,7 +15,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NC&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 56 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NC&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 54 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NC&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 131 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NC&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 25 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=NC&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract

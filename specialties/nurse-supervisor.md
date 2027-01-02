@@ -1,11 +1,11 @@
 ---
 title: "Nurse Supervisor Jobs (2027)"
-description: "31 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
+description: "30 open jobs whose title says Nurse supervisor, with the place and the pay each posting states. Updated every day."
 ---
 
 # Nurse Supervisor Jobs (2027)
 
-**31 open jobs whose title names this work, in 17 states. Updated Jan 1, 2027.**
+**30 open jobs whose title names this work, in 16 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -27,7 +27,6 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | Providence | [Assistant Nurse Manager - Surgical Co-Caring FT Day](https://nursingjobs.now/jobs/providence/assistant-nurse-manager-surgical-co-caring-ft-day?utm_source=github&utm_medium=rn-jobs-list) | Mission Viejo, CA | $68.94-$108.84/hr | Dec 23 |
 | Providence | [House Supervisor RN - Part Time Night](https://nursingjobs.now/jobs/providence/house-supervisor-rn-part-time-night?utm_source=github&utm_medium=rn-jobs-list) | Eureka, CA | $62.9-$99.31/hr | Dec 23 |
 | ChristianaCare | [Registered Nurse (RN) Supervisor / Home Healthcare](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-supervisor-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Smyrna, DE | $42.11 - $67.37/hour | Dec 21 |
-| Addus HomeCare | [Full Time Home Care Registered Nurse Supervisor](https://nursingjobs.now/jobs/addus-homecare/full-time-home-care-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Abingdon, VA | $60,000 - $65,000/year | Dec 17 |
 | Avera Health | [Registered Nurse (RN) Supervisor / Long Term Care](https://nursingjobs.now/jobs/avera-health/registered-nurse-rn-supervisor-long-term-care?utm_source=github&utm_medium=rn-jobs-list) | Sioux Falls and Yankton, SD |  | Dec 17 |
 | Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |
 | IU Health | [Assistant Nurse Manager - Maternity Services](https://nursingjobs.now/jobs/iu-health/assistant-nurse-manager-maternity-services?utm_source=github&utm_medium=rn-jobs-list) | Fishers, IN |  | Dec 17 |

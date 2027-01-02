@@ -15,7 +15,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 99 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 96 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 162 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=AZ&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 22 contracts
 
@@ -23,11 +23,11 @@ One schedule from these dates
 
 - [47 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=AZ&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,150/week across 47 distinct rates
 
-By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (14), [Sierra Vista](../cities/sierra-vista-az.md) (14), [Tuba City](../cities/tuba-city-az.md) (12), [Fort Defiance](../cities/fort-defiance-az.md) (10), [Phoenix](../cities/phoenix-az.md) (10), [Tucson](../cities/tucson-az.md) (6), [Flagstaff](../cities/flagstaff-az.md) (5), [Globe](../cities/globe-az.md) (5)
+By city: [Lake Havasu City](../cities/lake-havasu-city-az.md) (14), [Sierra Vista](../cities/sierra-vista-az.md) (14), [Tuba City](../cities/tuba-city-az.md) (12), [Fort Defiance](../cities/fort-defiance-az.md) (10), [Phoenix](../cities/phoenix-az.md) (9), [Flagstaff](../cities/flagstaff-az.md) (5), [Globe](../cities/globe-az.md) (5), [Tucson](../cities/tucson-az.md) (5)
 
 Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursingjobs.now/occupations/registered-nurse/in/phoenix-az?utm_source=github&utm_medium=rn-jobs-list) (1,540), [Tucson, AZ](https://nursingjobs.now/occupations/registered-nurse/in/tucson-az?utm_source=github&utm_medium=rn-jobs-list) (657), [Lake Havasu City, AZ](https://nursingjobs.now/occupations/registered-nurse/in/lake-havasu-city-az?utm_source=github&utm_medium=rn-jobs-list) (264), [Prescott Valley, AZ](https://nursingjobs.now/occupations/registered-nurse/in/prescott-valley-az?utm_source=github&utm_medium=rn-jobs-list) (230), [Flagstaff, AZ](https://nursingjobs.now/occupations/registered-nurse/in/flagstaff-az?utm_source=github&utm_medium=rn-jobs-list) (220), [Sierra Vista, AZ](https://nursingjobs.now/occupations/registered-nurse/in/sierra-vista-az?utm_source=github&utm_medium=rn-jobs-list) (94), [Yuma, AZ](https://nursingjobs.now/occupations/registered-nurse/in/yuma-az?utm_source=github&utm_medium=rn-jobs-list) (75).
 
-**2,974 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.27 and $53.31, with $46.82 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
+**2,974 open in Arizona. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.27 and $53.31, with $46.82 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/arizona?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,7 +43,6 @@ Every open job by city area, with pay and employers: [Phoenix, AZ](https://nursi
 | Life Care Centers of America | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/life-care-centers-of-america/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Sierra Vista, AZ |  | Dec 30 |
 | Life Care Centers of America | [Staff Development Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/staff-development-coordinator-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Yuma and Sierra Vista, AZ |  | Dec 30 |
 | LifePoint Health | [Registered Nurse (RN) Float Pool](https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 29 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Phoenix and Tucson, AZ | $54,095-$142,576/yr | Dec 29 |
 | Life Care Centers of America | [MDS Coordinator (Registered Nurse/RN)](https://nursingjobs.now/jobs/life-care-centers-of-america/mds-coordinator-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Chandler and Yuma, AZ |  | Dec 28 |
 | LifePoint Health | [Case Manager - RN - Registered Nurse](https://nursingjobs.now/jobs/lifepoint-health/case-manager-rn-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Lake Havasu City, AZ |  | Dec 24 |
 | Maxim Healthcare Services | [Pediatric Nights RN](https://nursingjobs.now/jobs/maxim-healthcare-services/pediatric-nights-rn?utm_source=github&utm_medium=rn-jobs-list) | Gilbert, AZ | $38 - $40 per hour | Dec 23 |

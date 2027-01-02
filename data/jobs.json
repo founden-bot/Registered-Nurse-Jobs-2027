@@ -352,6 +352,7 @@
     "DC",
     "FL",
     "GA",
+    "IL",
     "IN",
     "KS",
     "KY",
@@ -460,6 +461,7 @@
     "GA",
     "HI",
     "ID",
+    "IL",
     "IN",
     "IA",
     "KS",
@@ -832,6 +834,7 @@
     "ME",
     "MI",
     "NV",
+    "PA",
     "VT"
    ],
    "pay": "$1,073–$2,793/wk",
@@ -2411,28 +2414,6 @@
    "url": "https://nursingjobs.now/jobs/lifepoint-health/registered-nurse-rn-float-pool?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse",
-   "employer": "CVS Health",
-   "where": "Phoenix and Tucson, AZ",
-   "states": [
-    "AZ",
-    "GA",
-    "IL",
-    "KS",
-    "MO",
-    "NC",
-    "OH",
-    "OK",
-    "PA",
-    "SC",
-    "TX",
-    "VA"
-   ],
-   "pay": "$54,095–$142,576/yr",
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "MDS Coordinator (Registered Nurse/RN)",
    "employer": "Life Care Centers of America",
    "where": "Chandler and Yuma, AZ",
@@ -3823,28 +3804,6 @@
    "url": "https://nursingjobs.now/jobs/adventist-health/rn-lead-l-d-full-time-night-shift?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse",
-   "employer": "Sevita",
-   "where": "Bakersfield, Pleasanton and 8 more, CA",
-   "states": [
-    "CA",
-    "FL",
-    "GA",
-    "IL",
-    "IA",
-    "KS",
-    "KY",
-    "LA",
-    "MA",
-    "MI",
-    "NV",
-    "TX",
-    "UT"
-   ],
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Pediatric & Adult Home",
    "employer": "Maxim Healthcare Services",
    "where": "Escondido, CA",
@@ -4318,6 +4277,19 @@
    "specialty": "Oncology nurse",
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/providence/rn-oncology-ft-night?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Home Infusion - Registered Nurse",
+   "employer": "CVS Health",
+   "where": "Sacramento, CA",
+   "states": [
+    "CA",
+    "NY"
+   ],
+   "pay": "$32.01 - $68.55/hour",
+   "specialty": "Infusion nurse",
+   "posted_on": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/cvs-health/home-infusion-registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - Float Pool - Per Diem Day",
@@ -5831,17 +5803,6 @@
    "url": "https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-field-rn-home-healthcare?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "PRN Home Care Registered Nurse",
-   "employer": "Addus HomeCare",
-   "where": "Dover, DE",
-   "states": [
-    "DE"
-   ],
-   "specialty": "Home health RN",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) - Full time - Day/Night Rotations - 5A Intermediate Care",
    "employer": "ChristianaCare",
    "where": "Newark, DE",
@@ -6810,6 +6771,27 @@
    "url": "https://nursingjobs.now/jobs/encompass-health/dialysis-rn?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Registered Nurse",
+   "employer": "Sevita",
+   "where": "Pensacola, Clearwater and 6 more, FL",
+   "states": [
+    "FL",
+    "GA",
+    "IL",
+    "IA",
+    "KS",
+    "KY",
+    "LA",
+    "MA",
+    "MI",
+    "NV",
+    "TX",
+    "UT"
+   ],
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Pediatric Registered Nurse (RN)",
    "employer": "Care Options for Kids",
    "where": "Wesley Chapel, St. Petersburg and 7 more, FL",
@@ -7066,6 +7048,19 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/hospice-rn-per-diem-mederi-caretenders?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Cardiopulmonary Patient Educator - Registered Nurse",
+   "employer": "CVS Health",
+   "where": "Tampa, FL",
+   "states": [
+    "FL",
+    "MA",
+    "WA"
+   ],
+   "pay": "$60,522–$142,576/yr",
+   "posted_on": "2026-12-10",
+   "url": "https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Registered Nurse RN - Per Diem",
@@ -9004,18 +8999,6 @@
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Float Registered Nurse",
-   "employer": "CVS Health",
-   "where": "Chicago, IL",
-   "states": [
-    "IL",
-    "NY"
-   ],
-   "pay": "$66,575–$155,538/yr",
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/cvs-health/float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Hospice After Hours RN, $10,000 Bonus",
    "employer": "Residential Home Health and Hospice",
    "where": "Lisle, IL",
@@ -9026,6 +9009,18 @@
    "specialty": "Hospice nurse",
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/residential-home-health-and-hospice/hospice-after-hours-rn-10-000-bonus?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse",
+   "employer": "CVS Health",
+   "where": "Chicago and Peoria, IL",
+   "states": [
+    "IL",
+    "NC"
+   ],
+   "pay": "$54,095–$142,576/yr",
+   "posted_on": "2026-12-29",
+   "url": "https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - ICU - Nights",
@@ -9142,17 +9137,6 @@
    "pay": "$34.00 - $51.00/hour",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-dedicate-call-team?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Comprehensive Care Nurse (RN or LPN) - Southern IL",
-   "employer": "Addus HomeCare",
-   "where": "Champaign, Lisle and 2 more, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$60,000 - $65,000/year",
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/addus-homecare/comprehensive-care-nurse-rn-or-lpn-southern-il?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "ASC Registered Nurse - OR (Sign-on Bonus available)",
@@ -9776,18 +9760,6 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-med-surg-float-pool?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse (RN) - Emergency Dept",
-   "employer": "Advocate Health",
-   "where": "Chicago, IL",
-   "states": [
-    "IL"
-   ],
-   "pay": "$38.2-$57.3/hr",
-   "specialty": "ER nurse",
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-emergency-dept?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Registered Nurse (RN) Emergency Room",
    "employer": "Advocate Health",
    "where": "Elgin and Libertyville, IL",
@@ -10245,6 +10217,17 @@
    "specialty": "ER nurse",
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-ed-holdover2?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
+   "title": "Registered Nurse- Float Pool/CRU- Nights",
+   "employer": "Advocate Health",
+   "where": "Chicago, IL",
+   "states": [
+    "IL"
+   ],
+   "pay": "$38.2-$57.3/hr",
+   "posted_on": "2026-11-02",
+   "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-float-pool-cru-nights?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "Inpatient RN Emergency Medicine, SANE",
@@ -15481,6 +15464,17 @@
    "url": "https://nursingjobs.now/jobs/addus-homecare/registered-nurse-on-call?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
+   "title": "Float Registered Nurse",
+   "employer": "CVS Health",
+   "where": "Brooklyn, NY",
+   "states": [
+    "NY"
+   ],
+   "pay": "$66,575–$155,538/yr",
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/cvs-health/float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list"
+  },
+  {
    "title": "Registered Nurse (RN)",
    "employer": "Cooperstown Center",
    "where": "Cooperstown, NY",
@@ -15504,17 +15498,6 @@
    "url": "https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
-   "title": "Registered Nurse- Bilingual Spanish Preferred",
-   "employer": "CVS Health",
-   "where": "Bronx, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$72,627.00 - $155,538.00/year",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/cvs-health/registered-nurse-bilingual-spanish-preferred?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
    "title": "Home Health RN, Middle Westchester County",
    "employer": "UnitedHealth Group",
    "where": "Hawthorne, NY",
@@ -15525,18 +15508,6 @@
    "specialty": "Home health RN",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn-middle-westchester-county?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Registered Nurse Case Manager - Bilingual Spanish",
-   "employer": "CVS Health",
-   "where": "New York and Bronx, NY",
-   "states": [
-    "NY"
-   ],
-   "pay": "$72,627.00 - $155,538.00/year",
-   "specialty": "RN case manager",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-bilingual-spanish?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "In Office RN- NY Licensed",
@@ -21155,7 +21126,8 @@
    "employer": "Addus HomeCare",
    "where": "Jackson, Camden and 1 more, TN",
    "states": [
-    "TN"
+    "TN",
+    "TX"
    ],
    "specialty": "RN case manager",
    "posted_on": "2027-01-01",
@@ -22897,18 +22869,6 @@
    "pay": "$37 - $45 / per hour",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/maxim-healthcare-services/rn-adult-trach-vent-care?utm_source=github&utm_medium=rn-jobs-list"
-  },
-  {
-   "title": "Full Time Home Care Registered Nurse Supervisor",
-   "employer": "Addus HomeCare",
-   "where": "Abingdon, VA",
-   "states": [
-    "VA"
-   ],
-   "pay": "$60,000 - $65,000/year",
-   "specialty": "Nurse supervisor",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/addus-homecare/full-time-home-care-registered-nurse-supervisor?utm_source=github&utm_medium=rn-jobs-list"
   },
   {
    "title": "RN - Weekly Pay",

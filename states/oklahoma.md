@@ -15,7 +15,7 @@ Jobs whose page takes you straight to the application come first, then the newes
 
 Choose a first day of work. Confirm the onboarding deadline with the agency.
 
-- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 33 contracts
+- [Jan 1 to Jan 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-01-01&to=2027-01-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 32 contracts
 - [Jan 16 to Jan 31, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-01-16&to=2027-01-31&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 60 contracts
 - [Feb 1 to Feb 15, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-02-01&to=2027-02-15&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 7 contracts
 - [Feb 16 to Feb 28, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&state=OK&from=2027-02-16&to=2027-02-28&utm_campaign=license-starts&utm_source=github&utm_medium=rn-jobs-list) · 1 contract
@@ -24,11 +24,11 @@ One schedule from these dates
 
 - [12 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=OK&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $1,990/week across 12 distinct rates
 
-By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (27), [Tulsa](../cities/tulsa-ok.md) (14), [Ada](../cities/ada-ok.md) (9), [Lawton](../cities/lawton-ok.md) (8), [Alva](../cities/alva-ok.md) (6)
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (26), [Tulsa](../cities/tulsa-ok.md) (14), [Ada](../cities/ada-ok.md) (9), [Lawton](../cities/lawton-ok.md) (8), [Alva](../cities/alva-ok.md) (6)
 
 Every open job by city area, with pay and employers: [Oklahoma City, OK](https://nursingjobs.now/occupations/registered-nurse/in/oklahoma-city-ok?utm_source=github&utm_medium=rn-jobs-list) (663), [Tulsa, OK](https://nursingjobs.now/occupations/registered-nurse/in/tulsa-ok?utm_source=github&utm_medium=rn-jobs-list) (650), [Fort Smith, AR](https://nursingjobs.now/occupations/registered-nurse/in/fort-smith-ar?utm_source=github&utm_medium=rn-jobs-list) (130), [Enid, OK](https://nursingjobs.now/occupations/registered-nurse/in/enid-ok?utm_source=github&utm_medium=rn-jobs-list) (75).
 
-**1,758 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.37 and $64.62, with $49.56 in the middle. The 78 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
+**1,758 open in Oklahoma. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $43.37 and $64.62, with $49.56 in the middle. The 77 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/oklahoma?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,7 +43,6 @@ Every open job by city area, with pay and employers: [Oklahoma City, OK](https:/
 | Mercy | [Registered Nurse (RN) – Behavioral Health – Days / Up to $15K Sign-On Bonus](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-behavioral-health-days-up-to-15k-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 30 |
 | Mercy | [RN - ED / 1p-1a](https://nursingjobs.now/jobs/mercy/rn-ed-1p-1a?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 30 |
 | Mercy | [RN - ED / Days](https://nursingjobs.now/jobs/mercy/rn-ed-days?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 30 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [Registered Nurse (RN) – PreOp – Full Time Days](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-preop-full-time-days?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK |  | Dec 29 |
 | Mercy | [RN Care Manager II- IPCM (Exempt)](https://nursingjobs.now/jobs/mercy/rn-care-manager-ii-ipcm-exempt?utm_source=github&utm_medium=rn-jobs-list) | Oklahoma City, OK |  | Dec 29 |
 | Mercy | [RN – Emergency Department (ED) – GIG/PRN / $40/Hr + Shift Incentives](https://nursingjobs.now/jobs/mercy/rn-emergency-department-ed-gig-prn-40-hr-shift-incentives?utm_source=github&utm_medium=rn-jobs-list) | Ada, OK | $40/Hr | Dec 29 |

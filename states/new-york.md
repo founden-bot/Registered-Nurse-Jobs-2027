@@ -1,6 +1,6 @@
 ---
 title: "RN Jobs in New York (2027)"
-description: "4,590 open registered nurse jobs in New York, at CVS Health, Concentric Healthcare Solutions, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
+description: "4,590 open registered nurse jobs in New York, at Concentric Healthcare Solutions, Converdia Health Staffing, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New York (2027)
@@ -24,11 +24,11 @@ One schedule from these dates
 
 - [13 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=NY&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,529/week across 13 distinct rates
 
-By city: [Rochester](../cities/rochester-ny.md) (9), [New York](../cities/new-york-ny.md) (8), [Albany](../cities/albany-ny.md) (5)
+By city: [Rochester](../cities/rochester-ny.md) (9), [New York](../cities/new-york-ny.md) (7), [Albany](../cities/albany-ny.md) (5)
 
 Every open job by city area, with pay and employers: [New York, NY](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list) (3,486), [Rochester, NY](https://nursingjobs.now/occupations/registered-nurse/in/rochester-ny?utm_source=github&utm_medium=rn-jobs-list) (1,047), [Albany, NY](https://nursingjobs.now/occupations/registered-nurse/in/albany-ny?utm_source=github&utm_medium=rn-jobs-list) (656), [Syracuse, NY](https://nursingjobs.now/occupations/registered-nurse/in/syracuse-ny?utm_source=github&utm_medium=rn-jobs-list) (304), [Utica, NY](https://nursingjobs.now/occupations/registered-nurse/in/utica-ny?utm_source=github&utm_medium=rn-jobs-list) (209), [Binghamton, NY](https://nursingjobs.now/occupations/registered-nurse/in/binghamton-ny?utm_source=github&utm_medium=rn-jobs-list) (173), [Buffalo, NY](https://nursingjobs.now/occupations/registered-nurse/in/buffalo-ny?utm_source=github&utm_medium=rn-jobs-list) (128), [Kiryas Joel, NY](https://nursingjobs.now/occupations/registered-nurse/in/kiryas-joel-ny?utm_source=github&utm_medium=rn-jobs-list) (109), [Glens Falls, NY](https://nursingjobs.now/occupations/registered-nurse/in/glens-falls-ny?utm_source=github&utm_medium=rn-jobs-list) (82), [Watertown, NY](https://nursingjobs.now/occupations/registered-nurse/in/watertown-ny?utm_source=github&utm_medium=rn-jobs-list) (81), [Kingston, NY](https://nursingjobs.now/occupations/registered-nurse/in/kingston-ny?utm_source=github&utm_medium=rn-jobs-list) (29).
 
-**4,590 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $55.40, with $47.16 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
+**4,590 open in New York. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $45.00 and $55.40, with $47.16 in the middle. The 51 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/new-york?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -36,11 +36,10 @@ Every open job by city area, with pay and employers: [New York, NY](https://nurs
 | UnitedHealth Group | [Registered Nurse Home Health](https://nursingjobs.now/jobs/unitedhealth-group/registered-nurse-home-health?utm_source=github&utm_medium=rn-jobs-list) | Niagara Falls, NY |  | Dec 31 |
 | UnitedHealth Group | [RN Case Manager](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) | Amherst, NY |  | Dec 31 |
 | CVS Health | [Float Registered Nurse](https://nursingjobs.now/jobs/cvs-health/float-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Brooklyn, NY | $66,575-$155,538/yr | Dec 30 |
+| CVS Health | [Home Infusion - Registered Nurse](https://nursingjobs.now/jobs/cvs-health/home-infusion-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Poughkeepsie, NY | $32.01 - $68.55/hour | Dec 18 |
 | Cooperstown Center | [Registered Nurse (RN)](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $36-$40/hr | Dec 17 |
 | Cooperstown Center | [Registered Nurse (RN) Supervisor](https://nursingjobs.now/jobs/cooperstown-center/registered-nurse-rn-supervisor?utm_source=github&utm_medium=rn-jobs-list) | Cooperstown, NY | $85000-$95000/yr | Dec 17 |
-| CVS Health | [Registered Nurse- Bilingual Spanish Preferred](https://nursingjobs.now/jobs/cvs-health/registered-nurse-bilingual-spanish-preferred?utm_source=github&utm_medium=rn-jobs-list) | Bronx, NY | $72,627.00 - $155,538.00/year | Dec 17 |
 | UnitedHealth Group | [Home Health RN, Middle Westchester County](https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn-middle-westchester-county?utm_source=github&utm_medium=rn-jobs-list) | Hawthorne, NY | $41.71 - $62.57 hourly | Dec 17 |
-| CVS Health | [Registered Nurse Case Manager - Bilingual Spanish](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-bilingual-spanish?utm_source=github&utm_medium=rn-jobs-list) | New York and Bronx, NY | $72,627.00 - $155,538.00/year | Dec 15 |
 | One Medical | [In Office RN- NY Licensed](https://nursingjobs.now/jobs/one-medical/in-office-rn-ny-licensed?utm_source=github&utm_medium=rn-jobs-list) | New York, NY | $49.50 to $52.50 per hour | Dec 14 |
 | Corning Center | [Registered Nurse (RN) Supervisor Overnight](https://nursingjobs.now/jobs/corning-center/registered-nurse-rn-supervisor-overnight?utm_source=github&utm_medium=rn-jobs-list) | Corning, NY | $88500-$93600/yr | Dec 7 |
 | Everleap Fertility | [Registered Nurse - Albany, NY](https://nursingjobs.now/jobs/everleap-fertility/registered-nurse-albany-ny?utm_source=github&utm_medium=rn-jobs-list) | Albany, NY | $39-$41/hr | Oct 15 |

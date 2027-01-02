@@ -1,11 +1,11 @@
 ---
 title: "RN Case Manager Jobs (2027)"
-description: "61 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
+description: "60 open jobs whose title says RN case manager, with the place and the pay each posting states. Updated every day."
 ---
 
 # RN Case Manager Jobs (2027)
 
-**61 open jobs whose title names this work, in 43 states and Washington, DC. Updated Jan 1, 2027.**
+**60 open jobs whose title names this work, in 43 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -38,7 +38,6 @@ Every open job by city area, with pay and employers: [Los Angeles, CA](https://n
 | Intermountain Health | [RN Care Manager](https://nursingjobs.now/jobs/intermountain-health/rn-care-manager?utm_source=github&utm_medium=rn-jobs-list) | Lafayette and Denver, CO | $41.20 - $62.17/hour | Dec 20 |
 | CVS Health | [\*5K New Hire Bonus!\*Case Manager, Registered Nurse - Field (Lake County, IL)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-lake-county-il?utm_source=github&utm_medium=rn-jobs-list) | Lake Forest, IL | $66,575.00 - $142,576.00/year | Dec 15 |
 | CVS Health | [5K New Hire Bonus! Case Manager, Registered Nurse - Field (Williamson, Jackson, Union Counties)](https://nursingjobs.now/jobs/cvs-health/5k-new-hire-bonus-case-manager-registered-nurse-field-williamson-jackson-union-counties?utm_source=github&utm_medium=rn-jobs-list) | Marion, IL | $66,575.00 - $142,576.00/year | Dec 15 |
-| CVS Health | [Registered Nurse Case Manager - Bilingual Spanish](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-bilingual-spanish?utm_source=github&utm_medium=rn-jobs-list) | New York and Bronx, NY | $72,627.00 - $155,538.00/year | Dec 15 |
 | VitalCaring | [Clinical Care Manager - RN](https://nursingjobs.now/jobs/vitalcaring/clinical-care-manager-rn?utm_source=github&utm_medium=rn-jobs-list) | Crystal River, Winter Haven and 2 more, FL |  | Dec 15 |
 | CVS Health | [Care Manager Registered Nurse - Field (Cary, NC)](https://nursingjobs.now/jobs/cvs-health/care-manager-registered-nurse-field-cary-nc?utm_source=github&utm_medium=rn-jobs-list) | Raleigh, NC | $54,095.00 - $116,760.00/year | Dec 8 |
 | UnitedHealth Group | [RN Case Manager - Greenwich/Stamford](https://nursingjobs.now/jobs/unitedhealth-group/rn-case-manager-greenwich-stamford?utm_source=github&utm_medium=rn-jobs-list) | Shelton, CT | $39.90 - $59.85 hourly | Dec 8 |

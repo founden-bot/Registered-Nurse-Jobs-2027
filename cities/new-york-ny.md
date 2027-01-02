@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in New York, NY (2027)"
-description: "8 open registered nurse jobs in New York, New York, with the pay each posting states. Updated every day."
+description: "7 open registered nurse jobs in New York, New York, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in New York, NY (2027)
 
-**8 open registered nurse jobs in New York, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 3,486 registered nurse jobs in the New York, NY area](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list).
+**7 open registered nurse jobs in New York, NY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 3,486 registered nurse jobs in the New York, NY area](https://nursingjobs.now/occupations/registered-nurse/in/new-york-ny?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "8 open registered nurse jobs in New York, New York, with the pay e
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Registered Nurse Case Manager - Bilingual Spanish](https://nursingjobs.now/jobs/cvs-health/registered-nurse-case-manager-bilingual-spanish?utm_source=github&utm_medium=rn-jobs-list) | $72,627.00 - $155,538.00/year | Dec 15 |
 | One Medical | [In Office RN- NY Licensed](https://nursingjobs.now/jobs/one-medical/in-office-rn-ny-licensed?utm_source=github&utm_medium=rn-jobs-list) | $49.50 to $52.50 per hour | Dec 14 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Health Advocates Network | [RN - Case Manager](https://nursingjobs.now/jobs/health-advocates-network/rn-case-manager?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |

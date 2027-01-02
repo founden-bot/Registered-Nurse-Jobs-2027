@@ -1,11 +1,11 @@
 ---
 title: "Infusion Nurse Jobs (2027)"
-description: "16 open jobs whose title says Infusion nurse, with the place and the pay each posting states. Updated every day."
+description: "17 open jobs whose title says Infusion nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Infusion Nurse Jobs (2027)
 
-**16 open jobs whose title names this work, in 11 states and Washington, DC. Updated Jan 1, 2027.**
+**17 open jobs whose title names this work, in 13 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -19,6 +19,7 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Texas Children's | [Registered Nurse (RN) - Outpatient Infusion Clinic](https://nursingjobs.now/jobs/texas-childrens/registered-nurse-rn-outpatient-infusion-clinic?utm_source=github&utm_medium=rn-jobs-list) | Houston, TX |  | Dec 24 |
 | UVM Health | [Registered Nurse - Ambulatory Infusion Center](https://nursingjobs.now/jobs/uvm-health/registered-nurse-ambulatory-infusion-center?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 23 |
 | Wellstar Health System | [Registered Nurse - Vascular Access - Full-Time Day Shift](https://nursingjobs.now/jobs/wellstar-health-system/registered-nurse-vascular-access-full-time-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Roswell, GA |  | Dec 19 |
+| CVS Health | [Home Infusion - Registered Nurse](https://nursingjobs.now/jobs/cvs-health/home-infusion-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Sacramento, CA | $32.01 - $68.55/hour | Dec 18 |
 | Geisinger | [RN - Registered Nurse - Infusion](https://nursingjobs.now/jobs/geisinger/rn-registered-nurse-infusion?utm_source=github&utm_medium=rn-jobs-list) | Danville, PA |  | Dec 18 |
 | IU Health | [Registered Nurse - Ambulatory Procedural - OP Infusion - Paoli - PRN Days](https://nursingjobs.now/jobs/iu-health/registered-nurse-ambulatory-procedural-op-infusion-paoli-prn-days?utm_source=github&utm_medium=rn-jobs-list) | Paoli, IN |  | Dec 15 |
 | UVM Health | [Registered Nurse - Vascular Access](https://nursingjobs.now/jobs/uvm-health/registered-nurse-vascular-access?utm_source=github&utm_medium=rn-jobs-list) | Burlington, VT | $41.39 - $69.14/hour | Dec 15 |

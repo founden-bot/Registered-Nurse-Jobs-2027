@@ -23,17 +23,16 @@ One schedule from these dates
 
 - [8 RN contracts starting Jan 10, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-10&hours=36&state=KS&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,111/week across 8 distinct rates
 
-By city: [Wichita](../cities/wichita-ks.md) (22), [Topeka](../cities/topeka-ks.md) (11), [Olathe](../cities/olathe-ks.md) (6), [Overland Park](../cities/overland-park-ks.md) (6), [Kansas City](../cities/kansas-city-ks.md) (5), [Pittsburg](../cities/pittsburg-ks.md) (5)
+By city: [Wichita](../cities/wichita-ks.md) (22), [Topeka](../cities/topeka-ks.md) (10), [Olathe](../cities/olathe-ks.md) (6), [Overland Park](../cities/overland-park-ks.md) (6), [Kansas City](../cities/kansas-city-ks.md) (5), [Pittsburg](../cities/pittsburg-ks.md) (5)
 
 Every open job by city area, with pay and employers: [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,280), [Wichita, KS](https://nursingjobs.now/occupations/registered-nurse/in/wichita-ks?utm_source=github&utm_medium=rn-jobs-list) (483), [Topeka, KS](https://nursingjobs.now/occupations/registered-nurse/in/topeka-ks?utm_source=github&utm_medium=rn-jobs-list) (211), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (110), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (72), [Lawrence, KS](https://nursingjobs.now/occupations/registered-nurse/in/lawrence-ks?utm_source=github&utm_medium=rn-jobs-list) (66), [Manhattan, KS](https://nursingjobs.now/occupations/registered-nurse/in/manhattan-ks?utm_source=github&utm_medium=rn-jobs-list) (57).
 
-**1,818 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.62 and $48.71, with $46.94 in the middle. The 53 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
+**1,818 open in Kansas. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.62 and $48.71, with $46.94 in the middle. The 52 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/kansas?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Sevita | [Registered Nurse](https://nursingjobs.now/jobs/sevita/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Kansas City, KS |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare?utm_source=github&utm_medium=rn-jobs-list) | Topeka and Fort Riley North, KS |  | Dec 31 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Topeka, KS | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [RN ICU (Nights)](https://nursingjobs.now/jobs/mercy/rn-icu-nights?utm_source=github&utm_medium=rn-jobs-list) | Pittsburg, KS |  | Dec 29 |
 | Sanford Health | [RN/LPN - Hoeger House- FT Days- Straight Weekend](https://nursingjobs.now/jobs/sanford-health/rn-lpn-hoeger-house-ft-days-straight-weekend?utm_source=github&utm_medium=rn-jobs-list) | Olathe, KS | $26.00 - $48.00/hour | Dec 23 |
 | VITAS Healthcare | [Hospice Registered Nurse (RN)](https://nursingjobs.now/jobs/vitas-healthcare/hospice-registered-nurse-rn?utm_source=github&utm_medium=rn-jobs-list) | Kansas City and Lenexa, KS |  | Dec 15 |

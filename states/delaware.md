@@ -22,11 +22,11 @@ One schedule from these dates
 
 - [2 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=DE&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results)
 
-By city: [Newark](../cities/newark-de.md) (38), [Wilmington](../cities/wilmington-de.md) (15), [Dover](../cities/dover-de.md) (9), [Lewes](../cities/lewes-de.md) (9)
+By city: [Newark](../cities/newark-de.md) (38), [Wilmington](../cities/wilmington-de.md) (15), [Lewes](../cities/lewes-de.md) (9), [Dover](../cities/dover-de.md) (8)
 
 Every open job by city area, with pay and employers: [Philadelphia, PA](https://nursingjobs.now/occupations/registered-nurse/in/philadelphia-pa?utm_source=github&utm_medium=rn-jobs-list) (1,813), [Dover, DE](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list) (104).
 
-**419 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.63 and $54.74, with $54.74 in the middle. The 72 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
+**419 open in Delaware. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $44.63 and $54.74, with $54.74 in the middle. The 71 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/delaware?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -43,7 +43,6 @@ Every open job by city area, with pay and employers: [Philadelphia, PA](https://
 | ChristianaCare | [Registered Nurse (RN) Supervisor / Home Healthcare](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-supervisor-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Smyrna, DE | $42.11 - $67.37/hour | Dec 21 |
 | ChristianaCare | [RN Case Manager - Day Shift - Sign-on Bonus](https://nursingjobs.now/jobs/christianacare/rn-case-manager-day-shift-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 21 |
 | ChristianaCare | [Registered Nurse (RN) Field RN / Home Healthcare](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-field-rn-home-healthcare?utm_source=github&utm_medium=rn-jobs-list) | Wilmington and Millsboro, DE | $30.95-$57.76/hr | Dec 20 |
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE |  | Dec 17 |
 | ChristianaCare | [Registered Nurse (RN) - Full time - Day/Night Rotations - 5A Intermediate Care](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-full-time-day-night-rotations-5a-intermediate-care?utm_source=github&utm_medium=rn-jobs-list) | Newark, DE | $42.11 - $67.37/hour | Dec 16 |
 | ChristianaCare | [Registered Nurse - Field Nurse - ChristianaCare Home Health](https://nursingjobs.now/jobs/christianacare/registered-nurse-field-nurse-christianacare-home-health?utm_source=github&utm_medium=rn-jobs-list) | Wilmington, DE | $36.10 - $57.76/hour | Dec 15 |
 | ChristianaCare | [Registered Nurse (RN) - Medical Telemetry - Day Shift](https://nursingjobs.now/jobs/christianacare/registered-nurse-rn-medical-telemetry-day-shift?utm_source=github&utm_medium=rn-jobs-list) | Newark and Wilmington, DE | $42.11 - $67.37/hour | Dec 12 |

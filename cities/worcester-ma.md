@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Worcester, MA (2027)"
-description: "5 open registered nurse jobs in Worcester, Massachusetts, with the pay each posting states. Updated every day."
+description: "6 open registered nurse jobs in Worcester, Massachusetts, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Worcester, MA (2027)
 
-**5 open registered nurse jobs in Worcester, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 593 registered nurse jobs in the Worcester, MA area](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list).
+**6 open registered nurse jobs in Worcester, MA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 593 registered nurse jobs in the Worcester, MA area](https://nursingjobs.now/occupations/registered-nurse/in/worcester-ma?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,6 +15,7 @@ description: "5 open registered nurse jobs in Worcester, Massachusetts, with the
 |---|---|---|---|
 | Encompass Health | [Registered Nurse](https://nursingjobs.now/jobs/encompass-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 31 |
 | Maxim Healthcare Services | [RN Homecare - Weekend - Day Shifts](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekend-day-shifts?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 16 |
+| CVS Health | [Cardiopulmonary Patient Educator - Registered Nurse](https://nursingjobs.now/jobs/cvs-health/cardiopulmonary-patient-educator-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $60,522-$142,576/yr | Dec 10 |
 | Maxim Healthcare Services | [New Graduate Registered Nurse (RN) – Homecare / Worcester, MA / $45-$50/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/new-graduate-registered-nurse-rn-homecare-worcester-ma-45-50-hr?utm_source=github&utm_medium=rn-jobs-list) | $45-$50/hr | Dec 8 |
 | Maxim Healthcare Services | [RN - Pediatric Homecare - Afternoons - $50-$55/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-pediatric-homecare-afternoons-50-55-hr?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |
 | Maxim Healthcare Services | [Registered Nurse (RN) – Homecare - $50-$55/hr](https://nursingjobs.now/jobs/maxim-healthcare-services/registered-nurse-rn-homecare-50-55-hr?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 8 |

@@ -23,11 +23,11 @@ One schedule from these dates
 
 - [33 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=rn-jobs-list#results) · Median package $2,026/week across 32 distinct rates
 
-By city: [St. Louis](../cities/st-louis-mo.md) (28), [Kansas City](../cities/kansas-city-mo.md) (13), [Springfield](../cities/springfield-mo.md) (7), [Columbia](../cities/columbia-mo.md) (6), [Festus](../cities/festus-mo.md) (6)
+By city: [St. Louis](../cities/st-louis-mo.md) (27), [Kansas City](../cities/kansas-city-mo.md) (13), [Springfield](../cities/springfield-mo.md) (7), [Columbia](../cities/columbia-mo.md) (6), [Festus](../cities/festus-mo.md) (6)
 
 Every open job by city area, with pay and employers: [St. Louis, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-louis-mo?utm_source=github&utm_medium=rn-jobs-list) (1,637), [Kansas City, MO](https://nursingjobs.now/occupations/registered-nurse/in/kansas-city-mo?utm_source=github&utm_medium=rn-jobs-list) (1,280), [Springfield, MO](https://nursingjobs.now/occupations/registered-nurse/in/springfield-mo?utm_source=github&utm_medium=rn-jobs-list) (449), [Columbia, MO](https://nursingjobs.now/occupations/registered-nurse/in/columbia-mo?utm_source=github&utm_medium=rn-jobs-list) (358), [Cape Girardeau, MO](https://nursingjobs.now/occupations/registered-nurse/in/cape-girardeau-mo?utm_source=github&utm_medium=rn-jobs-list) (155), [Joplin, MO](https://nursingjobs.now/occupations/registered-nurse/in/joplin-mo?utm_source=github&utm_medium=rn-jobs-list) (110), [St. Joseph, MO](https://nursingjobs.now/occupations/registered-nurse/in/st-joseph-mo?utm_source=github&utm_medium=rn-jobs-list) (72), [Jefferson City, MO](https://nursingjobs.now/occupations/registered-nurse/in/jefferson-city-mo?utm_source=github&utm_medium=rn-jobs-list) (67).
 
-**3,642 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 86 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
+**3,642 open in Missouri. Updated Jan 1, 2027.** Half of the hourly pay in these postings is between $40.14 and $42.74, with $40.14 in the middle. The 85 below are some of them: [all of them, with filters](https://nursingjobs.now/occupations/registered-nurse/missouri?utm_source=github&utm_medium=rn-jobs-list).
 
 | Employer | Job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
@@ -52,7 +52,6 @@ Every open job by city area, with pay and employers: [St. Louis, MO](https://nur
 | Mercy | [RN- Neuro Stepdown- PT Days](https://nursingjobs.now/jobs/mercy/rn-neuro-stepdown-pt-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
 | Mercy | [RN-Weekend 7D Medical Telemetry Full Time Nights](https://nursingjobs.now/jobs/mercy/rn-weekend-7d-medical-telemetry-full-time-nights?utm_source=github&utm_medium=rn-jobs-list) | Springfield, MO |  | Dec 30 |
 | Mercy | [RN WEO- Med Stepdown- FT Days](https://nursingjobs.now/jobs/mercy/rn-weo-med-stepdown-ft-days?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 30 |
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO | $54,095-$142,576/yr | Dec 29 |
 | Mercy | [Primary Care RN or LPN - Mercy Clinic Washington, FLOAT](https://nursingjobs.now/jobs/mercy/primary-care-rn-or-lpn-mercy-clinic-washington-float?utm_source=github&utm_medium=rn-jobs-list) | Washington, MO |  | Dec 29 |
 | Mercy | [Registered Nurse (Non-Exempt) (11011N)](https://nursingjobs.now/jobs/mercy/registered-nurse-non-exempt-11011n?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |
 | Mercy | [Registered Nurse, RN, PT, Day](https://nursingjobs.now/jobs/mercy/registered-nurse-rn-pt-day?utm_source=github&utm_medium=rn-jobs-list) | St. Louis, MO |  | Dec 29 |

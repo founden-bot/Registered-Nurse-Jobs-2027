@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Dover, DE (2027)"
-description: "9 open registered nurse jobs in Dover, Delaware, with the pay each posting states. Updated every day."
+description: "8 open registered nurse jobs in Dover, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Dover, DE (2027)
 
-**9 open registered nurse jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 104 registered nurse jobs in the Dover, DE area](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list).
+**8 open registered nurse jobs in Dover, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 104 registered nurse jobs in the Dover, DE area](https://nursingjobs.now/occupations/registered-nurse/in/dover-de?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -14,7 +14,6 @@ description: "9 open registered nurse jobs in Dover, Delaware, with the pay each
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
 | ChristianaCare | [Home Health RN-Full Time Time-Smyrna/Townsend, Frederica](https://nursingjobs.now/jobs/christianacare/home-health-rn-full-time-time-smyrna-townsend-frederica?utm_source=github&utm_medium=rn-jobs-list) | $36.10 - $57.76/hour | Dec 21 |
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 17 |
 | AMN Healthcare | [Registered Nurse – Emergency Room](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | Concentric Healthcare Solutions | [Registered Nurse - CVICU](https://nursingjobs.now/jobs/concentric-healthcare-solutions/registered-nurse-cvicu?utm_source=github&utm_medium=rn-jobs-list) |  | Jan 1 |
 | AMN Healthcare | [Registered Nurse – Progressive Care](https://nursingjobs.now/jobs/amn-healthcare/registered-nurse-progressive-care?utm_source=github&utm_medium=rn-jobs-list) | $1,393-$3,854/wk | Dec 31 |

@@ -1,11 +1,11 @@
 ---
 title: "ER Nurse Jobs (2027)"
-description: "143 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "142 open jobs whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # ER Nurse Jobs (2027)
 
-**143 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
+**142 open jobs whose title names this work, in 50 states and Washington, DC. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -88,7 +88,6 @@ Every open job by city area, with pay and employers: [Atlanta, GA](https://nursi
 | Advocate Health | [Registered Nurse Emergency Room](https://nursingjobs.now/jobs/advocate-health/registered-nurse-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Barrington, IL | $38.2-$57.3/hr | Dec 2 |
 | Sanford Health | [Registered Nurse, Inpatient - Emergency Services](https://nursingjobs.now/jobs/sanford-health/registered-nurse-inpatient-emergency-services?utm_source=github&utm_medium=rn-jobs-list) | Iron Mountain, MI |  | Dec 1 |
 | Central Vermont Medical Center | [Registered Nurse - Emergency Department](https://nursingjobs.now/jobs/central-vermont-medical-center/registered-nurse-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Berlin, VT | $37.14-$58.79/hr | Nov 24 |
-| Advocate Health | [Registered Nurse (RN) - Emergency Dept](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-emergency-dept?utm_source=github&utm_medium=rn-jobs-list) | Chicago, IL | $38.2-$57.3/hr | Nov 20 |
 | Advocate Health | [Registered Nurse (RN) Emergency Room](https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-emergency-room?utm_source=github&utm_medium=rn-jobs-list) | Elgin and Libertyville, IL | $38.2-$57.3/hr | Nov 20 |
 | Sanford Health | [RN Inpatient - Emergency Department](https://nursingjobs.now/jobs/sanford-health/rn-inpatient-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Rice Lake, WI |  | Nov 17 |
 | Hospital Sisters Health System | [PRN SANE Registered Nurse (RN), Emergency Department](https://nursingjobs.now/jobs/hospital-sisters-health-system/prn-sane-registered-nurse-rn-emergency-department?utm_source=github&utm_medium=rn-jobs-list) | Springfield, IL | $34.00 - $51.00/hour | Nov 16 |

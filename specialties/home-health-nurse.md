@@ -1,11 +1,11 @@
 ---
 title: "Home Health RN Jobs (2027)"
-description: "163 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
+description: "162 open jobs whose title says Home health RN, with the place and the pay each posting states. Updated every day."
 ---
 
 # Home Health RN Jobs (2027)
 
-**163 open jobs whose title names this work, in 44 states. Updated Jan 1, 2027.**
+**162 open jobs whose title names this work, in 44 states. Updated Jan 1, 2027.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -79,7 +79,6 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Maxim Healthcare Services | [RN Homecare - Veteran Patient](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-veteran-patient?utm_source=github&utm_medium=rn-jobs-list) | Waupun, WI | $45 - $50 / hour | Dec 18 |
 | Residential Home Health and Hospice | [Home Health RN $20,000 Bonus](https://nursingjobs.now/jobs/residential-home-health-and-hospice/home-health-rn-20-000-bonus?utm_source=github&utm_medium=rn-jobs-list) | Alpena, MI |  | Dec 18 |
 | Sanford Health | [RN Case Manager, Home Health](https://nursingjobs.now/jobs/sanford-health/rn-case-manager-home-health?utm_source=github&utm_medium=rn-jobs-list) | Loveland, CO | $34-$53.75/hr | Dec 18 |
-| Addus HomeCare | [PRN Home Care Registered Nurse](https://nursingjobs.now/jobs/addus-homecare/prn-home-care-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Dover, DE |  | Dec 17 |
 | Maxim Healthcare Services | [RN Homecare weekends](https://nursingjobs.now/jobs/maxim-healthcare-services/rn-homecare-weekends?utm_source=github&utm_medium=rn-jobs-list) | Prattville, AL | $30-$45/hr | Dec 17 |
 | UnitedHealth Group | [Home Health RN, Middle Westchester County](https://nursingjobs.now/jobs/unitedhealth-group/home-health-rn-middle-westchester-county?utm_source=github&utm_medium=rn-jobs-list) | Hawthorne, NY | $41.71 - $62.57 hourly | Dec 17 |
 | UnitedHealth Group | [Home Health Registered Nurse](https://nursingjobs.now/jobs/unitedhealth-group/home-health-registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | Pulaski, VA | $32.65-$51.69/hr | Dec 17 |
@@ -165,3 +164,4 @@ Every open job by city area, with pay and employers: [Boston, MA](https://nursin
 | Care Options for Kids | [Homecare Registered Nurse - $1000 Sign-On Bonus](https://nursingjobs.now/jobs/care-options-for-kids/homecare-registered-nurse-1000-sign-on-bonus?utm_source=github&utm_medium=rn-jobs-list) | Apopka and Christmas, FL | $32-$37/hr | Nov 5 |
 | Care Options for Kids | [Homecare Registered Nurse - $2500 Sign-On Bonus Ventilator Care](https://nursingjobs.now/jobs/care-options-for-kids/homecare-registered-nurse-2500-sign-on-bonus-ventilator-care?utm_source=github&utm_medium=rn-jobs-list) | Kissimmee, FL | $30.00 - $36.00 / hour | Nov 5 |
 | Care Options for Kids | [Homecare Registered Nurse: SIGN-ON BONUS $2500 : Ventilator Care](https://nursingjobs.now/jobs/care-options-for-kids/homecare-registered-nurse-sign-on-bonus-2500-ventilator-care?utm_source=github&utm_medium=rn-jobs-list) | Boca Raton, FL | $35.00 - $35.00 / hour | Nov 5 |
+| Care Options for Kids | [Homecare Registered Nurse: SIGN-ON BONUS: Ventilator Care](https://nursingjobs.now/jobs/care-options-for-kids/homecare-registered-nurse-sign-on-bonus-ventilator-care?utm_source=github&utm_medium=rn-jobs-list) | Pompano Beach, FL | $30.00 - $35.00 / hour | Nov 5 |

@@ -1,11 +1,11 @@
 ---
 title: "RN Jobs in Charleston, SC (2027)"
-description: "14 open registered nurse jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
+description: "13 open registered nurse jobs in Charleston, South Carolina, with the pay each posting states. Updated every day."
 ---
 
 # RN Jobs in Charleston, SC (2027)
 
-**14 open registered nurse jobs in Charleston, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 599 registered nurse jobs in the Charleston, SC area](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list).
+**13 open registered nurse jobs in Charleston, SC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all 599 registered nurse jobs in the Charleston, SC area](https://nursingjobs.now/occupations/registered-nurse/in/charleston-sc?utm_source=github&utm_medium=rn-jobs-list).
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -13,7 +13,6 @@ description: "14 open registered nurse jobs in Charleston, South Carolina, with 
 
 | Employer | Job | Pay in the posting | Posted on |
 |---|---|---|---|
-| CVS Health | [Registered Nurse](https://nursingjobs.now/jobs/cvs-health/registered-nurse?utm_source=github&utm_medium=rn-jobs-list) | $54,095-$142,576/yr | Dec 29 |
 | MUSC Health | [Registered Nurse II - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-10e-orthopedics?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | MUSC Health | [Registered Nurse II - 6E Stepdown Transplant](https://nursingjobs.now/jobs/musc-health/registered-nurse-ii-6e-stepdown-transplant?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 18 |
 | MUSC Health | [Registered Nurse - Adult Acute Care - Float Team](https://nursingjobs.now/jobs/musc-health/registered-nurse-adult-acute-care-float-team?utm_source=github&utm_medium=rn-jobs-list) |  | Dec 2 |
